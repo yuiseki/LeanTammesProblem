@@ -3,6 +3,11 @@
 Each point gets a spherical cap of angular radius ``theta/2`` (``theta`` the
 configuration's minimum angle), so touching caps mark contacts.  Two
 orthographic views (looking down +z and -z) are drawn side by side.
+Caps are coloured by the point's degree in the spherical Delaunay
+triangulation (convex hull): 5 (pentagonal defect) red, 6 grey, 7
+(heptagonal defect) blue, others purple; for large N this shows the defect
+structure that decides the quality of a configuration.  Contacts and degrees
+use neighbour lists, so N in the tens of thousands is fine.
 SVG is hand-written; PNG is rasterised per pixel with NumPy and encoded with
 zlib (no plotting library).  Same input -> byte-identical output.
 """
@@ -14,7 +19,23 @@ import zlib
 
 import numpy as np
 
-from .geometry import contact_graph, max_dot, normalize
+from .geometry import max_dot, normalize
+from .sparse import max_dot_sparse, pairs_above
+
+
+def delaunay_degrees(X: np.ndarray) -> np.ndarray:
+    """Vertex degrees of the convex hull of the points (= spherical Delaunay
+    triangulation).  Requires N >= 4 points in general position."""
+    from scipy.spatial import ConvexHull
+    n = len(X)
+    if n < 4:
+        return np.full(n, n - 1)
+    S = ConvexHull(X).simplices
+    E = np.unique(np.sort(np.vstack([S[:, [0, 1]], S[:, [1, 2]], S[:, [0, 2]]]), axis=1), axis=0)
+    return np.bincount(E.ravel(), minlength=n)
+
+
+_DEG_FILL = {5: "#d6402c", 6: "#9aa3ad", 7: "#2a6fdb"}
 
 
 def _basis(view: np.ndarray):
@@ -37,15 +58,23 @@ def _cap_circle(p: np.ndarray, rho: float, k: int = 96) -> np.ndarray:
 
 def render_svg(X: np.ndarray, title: str = "", size: int = 360) -> str:
     X = normalize(X)
-    theta = float(np.arccos(np.clip(max_dot(X), -1, 1)))
+    n = len(X)
+    m = max_dot_sparse(X)
+    theta = float(np.arccos(np.clip(m, -1, 1)))
     rho = theta / 2
-    edges = contact_graph(X, 1e-7)
+    ei, ej, _ = pairs_above(X, m - 1e-7)
+    edges = list(zip(ei.tolist(), ej.tolist()))
+    degs = delaunay_degrees(X)
+    small = n <= 200
+    k_circ = 96 if small else 20
+    sw = 1.2 if small else 0.4
     R = size * 0.45
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{2 * size}" height="{size + 40}" '
            f'viewBox="0 0 {2 * size} {size + 40}">',
            f'<rect width="100%" height="100%" fill="#ffffff"/>',
            f'<text x="{size}" y="22" text-anchor="middle" font-family="sans-serif" font-size="15">'
-           f'{title} N={len(X)} theta={np.degrees(theta):.8f} deg, caps of radius theta/2</text>']
+           f'{title} N={n} theta={np.degrees(theta):.8f} deg, caps of radius theta/2; '
+           f'Delaunay degree 5 red, 6 grey, 7 blue (#5={int(np.sum(degs == 5))}, #7={int(np.sum(degs == 7))})</text>']
     for vi, view in enumerate([np.array([0, 0, 1.0]), np.array([0, 0, -1.0])]):
         v, u, w = _basis(view)
         cx, cy = size * vi + size / 2, 40 + size / 2
@@ -55,7 +84,8 @@ def render_svg(X: np.ndarray, title: str = "", size: int = 360) -> str:
 
         out.append(f'<circle cx="{cx:.3f}" cy="{cy:.3f}" r="{R:.3f}" fill="#f4f6fa" stroke="#333" stroke-width="1"/>')
         for i, p in enumerate(X):
-            C = _cap_circle(p, rho)
+            C = _cap_circle(p, rho, k_circ)
+            col = _DEG_FILL.get(int(degs[i]), "#8e44ad")
             vis = C @ v >= 0
             xs, ys = proj(C)
             seg = []
@@ -63,21 +93,23 @@ def render_svg(X: np.ndarray, title: str = "", size: int = 360) -> str:
                 if vis[k]:
                     seg.append(f"{xs[k]:.3f},{ys[k]:.3f}")
                 elif seg:
-                    out.append(f'<polyline points="{" ".join(seg)}" fill="none" stroke="#2a6fdb" stroke-width="1.2"/>')
+                    out.append(f'<polyline points="{" ".join(seg)}" fill="none" stroke="{col}" stroke-width="{sw}"/>')
                     seg = []
             if seg:
                 closed = vis.all()
                 tag = "polygon" if closed else "polyline"
-                fill = "#2a6fdb33" if closed else "none"
-                out.append(f'<{tag} points="{" ".join(seg)}" fill="{fill}" stroke="#2a6fdb" stroke-width="1.2"/>')
+                fill = f'{col}55' if closed else "none"
+                out.append(f'<{tag} points="{" ".join(seg)}" fill="{fill}" stroke="{col}" stroke-width="{sw}"/>')
         for a, b in edges:  # contact edges as great-circle arcs on the visible side
             t = np.linspace(0, 1, 24)[:, None]
             P = normalize((1 - t) * X[a] + t * X[b])
             if np.all(P @ v >= 0):
                 xs, ys = proj(P)
                 out.append('<polyline points="' + " ".join(f"{x:.3f},{y:.3f}" for x, y in zip(xs, ys))
-                           + '" fill="none" stroke="#d33" stroke-width="0.8"/>')
+                           + f'" fill="none" stroke="#111" stroke-width="{0.8 if small else 0.25}"/>')
         for i, p in enumerate(X):
+            if not small:
+                break
             if p @ v >= 0:
                 x, y = proj(p[None, :])
                 out.append(f'<circle cx="{x[0]:.3f}" cy="{y[0]:.3f}" r="2.5" fill="#111"/>')
