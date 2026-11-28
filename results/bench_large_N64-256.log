@@ -19,3 +19,4 @@ N= 128 bh         seed=2 theta=18.61470290 succ=False t=14.31s sweeps=20000
 N= 256 lse        seed=0 theta=13.18204071 succ=False t=64.70s sweeps=20000
 N= 256 lse        seed=1 theta=13.19708759 succ=False t=68.67s sweeps=20000
 N= 256 lse        seed=2 theta=13.19326982 succ=False t=75.25s sweeps=20000
+N= 256 riesz      seed=0 theta=13.18365080 succ=False t=126.58s sweeps=20000
