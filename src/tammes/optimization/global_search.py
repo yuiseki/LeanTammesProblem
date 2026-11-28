@@ -29,7 +29,7 @@ class SearchTrace:
         self.local_optima.append(f)
         if f < self.best_f - 1e-15:
             self.best_f, self.best_X = f, X.copy()
-            self.history.append((counter.sweeps, f))
+            self.history.append((counter.sweeps, f, counter.elapsed()))
             return True
         return False
 

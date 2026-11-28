@@ -50,17 +50,17 @@ def run_one(n, method, seed, max_sweeps, params=None, max_time=None):
     deg = float(np.degrees(np.arccos(np.clip(md, -1.0, 1.0))))
     # sweeps needed to first reach the best-known value (within 1e-6 deg)
     best = best_known_deg(n)
-    hit = None
+    hit = hit_t = None
     if best is not None:
-        for sw, f in trace.history:
+        for sw, f, el in trace.history:
             if np.degrees(np.arccos(np.clip(f, -1.0, 1.0))) >= best - 1e-6:
-                hit = sw
+                hit, hit_t = sw, el
                 break
     p_hit = None
     if best is not None and trace.local_optima:
         p_hit = float(np.mean([np.degrees(np.arccos(np.clip(f, -1.0, 1.0))) >= best - 1e-6 for f in trace.local_optima]))
     return {"n": n, "method": method, "seed": seed, "theta_deg": deg, "p_hit_local": p_hit, "max_dot": md, "time_s": dt,
-            "counts": counter.as_dict(), "n_local": len(trace.local_optima), "sweeps_to_best": hit,
+            "counts": counter.as_dict(), "n_local": len(trace.local_optima), "sweeps_to_best": hit, "time_to_best": hit_t,
             "success": success(deg, best), "points": X.tolist()}
 
 
@@ -81,6 +81,8 @@ def aggregate(runs):
                      "mean_sweeps": statistics.mean(r["counts"]["sweeps"] for r in rs),
                      "mean_p_hit_local": (statistics.mean([r["p_hit_local"] for r in rs if r.get("p_hit_local") is not None])
                                           if any(r.get("p_hit_local") is not None for r in rs) else None),
+                     "median_time_to_best": (statistics.median([r["time_to_best"] for r in rs if r.get("time_to_best") is not None])
+                                             if any(r.get("time_to_best") is not None for r in rs) else None),
                      "median_sweeps_to_best": (statistics.median([r["sweeps_to_best"] for r in rs if r["sweeps_to_best"] is not None])
                                                if any(r["sweeps_to_best"] is not None for r in rs) else None)})
     return rows

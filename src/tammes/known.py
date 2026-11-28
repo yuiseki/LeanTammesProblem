@@ -26,6 +26,10 @@ def _load_table() -> tuple[dict[int, float], dict[int, float], dict[int, str]]:
         deg[n] = float(r["deg"])
         cos[n] = float(r["cos"])
         src[n] = r["source"].strip()
+    # N = 11 is absent from Cohn's /plain list (present on the HTML page): T(11) = T(12) = arctan(2)
+    deg.setdefault(11, math.degrees(math.acos(1 / math.sqrt(5))))
+    cos.setdefault(11, 1 / math.sqrt(5))
+    src.setdefault(11, "Danzer 1986 (value = T(12))")
     return deg, cos, src
 
 

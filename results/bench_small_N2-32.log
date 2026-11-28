@@ -930,3 +930,1119 @@ N=  17 riesz      seed=8 theta=51.09032855 succ=True t=7.63s sweeps=20000
 N=  17 riesz      seed=9 theta=51.09032855 succ=True t=7.74s sweeps=20000
 N=  17 slsqp      seed=0 theta=51.09032855 succ=True t=9.80s sweeps=20000
 N=  17 slsqp      seed=1 theta=51.09032855 succ=True t=9.86s sweeps=20000
+N=  17 slsqp      seed=2 theta=51.09032855 succ=True t=10.16s sweeps=20000
+N=  17 slsqp      seed=3 theta=51.09032855 succ=True t=10.07s sweeps=20000
+N=  17 slsqp      seed=4 theta=51.09032855 succ=True t=10.20s sweeps=20000
+N=  17 slsqp      seed=5 theta=51.09032855 succ=True t=9.99s sweeps=20000
+N=  17 slsqp      seed=6 theta=51.09032855 succ=True t=10.05s sweeps=20000
+N=  17 slsqp      seed=7 theta=51.09032855 succ=True t=10.08s sweeps=20000
+N=  17 slsqp      seed=8 theta=51.09032855 succ=True t=10.24s sweeps=20000
+N=  17 slsqp      seed=9 theta=51.09032855 succ=True t=10.05s sweeps=20000
+N=  17 bh         seed=0 theta=51.09032855 succ=True t=2.55s sweeps=20000
+N=  17 bh         seed=1 theta=51.09032855 succ=True t=2.65s sweeps=20000
+N=  17 bh         seed=2 theta=51.09032855 succ=True t=2.60s sweeps=20000
+N=  17 bh         seed=3 theta=51.09032855 succ=True t=2.64s sweeps=20000
+N=  17 bh         seed=4 theta=51.09032855 succ=True t=2.65s sweeps=20000
+N=  17 bh         seed=5 theta=51.09032855 succ=True t=2.60s sweeps=20000
+N=  17 bh         seed=6 theta=51.09032855 succ=True t=2.67s sweeps=20000
+N=  17 bh         seed=7 theta=51.09032855 succ=True t=2.36s sweeps=20000
+N=  17 bh         seed=8 theta=51.09032855 succ=True t=2.49s sweeps=20000
+N=  17 bh         seed=9 theta=51.09032855 succ=True t=2.57s sweeps=20000
+N=  17 sa         seed=0 theta=51.09032855 succ=True t=3.15s sweeps=18095
+N=  17 sa         seed=1 theta=51.09032855 succ=True t=3.19s sweeps=18091
+N=  17 sa         seed=2 theta=51.09032855 succ=True t=3.12s sweeps=18091
+N=  17 sa         seed=3 theta=51.09032855 succ=True t=3.19s sweeps=18097
+N=  17 sa         seed=4 theta=51.09032855 succ=True t=3.18s sweeps=18091
+N=  17 sa         seed=5 theta=51.09032855 succ=True t=3.17s sweeps=18097
+N=  17 sa         seed=6 theta=51.09032855 succ=True t=3.30s sweeps=18095
+N=  17 sa         seed=7 theta=51.09032855 succ=True t=3.22s sweeps=18101
+N=  17 sa         seed=8 theta=51.09032855 succ=True t=3.24s sweeps=18101
+N=  17 sa         seed=9 theta=51.09032855 succ=True t=3.18s sweeps=18091
+N=  18 lse        seed=0 theta=49.55665477 succ=True t=2.48s sweeps=20000
+N=  18 lse        seed=1 theta=49.55665477 succ=True t=2.45s sweeps=20000
+N=  18 lse        seed=2 theta=49.55665477 succ=True t=2.45s sweeps=20000
+N=  18 lse        seed=3 theta=49.55665477 succ=True t=2.51s sweeps=20000
+N=  18 lse        seed=4 theta=49.55665477 succ=True t=2.43s sweeps=20000
+N=  18 lse        seed=5 theta=49.55665477 succ=True t=2.49s sweeps=20000
+N=  18 lse        seed=6 theta=49.55665477 succ=True t=2.40s sweeps=20000
+N=  18 lse        seed=7 theta=49.55665477 succ=True t=2.29s sweeps=20000
+N=  18 lse        seed=8 theta=49.55665477 succ=True t=2.48s sweeps=20000
+N=  18 lse        seed=9 theta=49.55665477 succ=True t=2.45s sweeps=20000
+N=  18 rgd        seed=0 theta=48.71115806 succ=False t=0.39s sweeps=20000
+N=  18 rgd        seed=1 theta=49.55665477 succ=True t=0.41s sweeps=20000
+N=  18 rgd        seed=2 theta=49.49732197 succ=False t=0.40s sweeps=20000
+N=  18 rgd        seed=3 theta=49.49732197 succ=False t=0.45s sweeps=20000
+N=  18 rgd        seed=4 theta=49.52504215 succ=False t=0.39s sweeps=20000
+N=  18 rgd        seed=5 theta=49.55665477 succ=True t=0.36s sweeps=20000
+N=  18 rgd        seed=6 theta=49.55665477 succ=True t=0.39s sweeps=20000
+N=  18 rgd        seed=7 theta=49.55665477 succ=True t=0.46s sweeps=20000
+N=  18 rgd        seed=8 theta=49.55665477 succ=True t=0.46s sweeps=20000
+N=  18 rgd        seed=9 theta=49.55665477 succ=True t=0.39s sweeps=20000
+N=  18 riesz      seed=0 theta=49.55665477 succ=True t=7.40s sweeps=20000
+N=  18 riesz      seed=1 theta=49.55665477 succ=True t=7.63s sweeps=20000
+N=  18 riesz      seed=2 theta=49.55665477 succ=True t=7.59s sweeps=20000
+N=  18 riesz      seed=3 theta=49.55665477 succ=True t=7.30s sweeps=20000
+N=  18 riesz      seed=4 theta=49.55665477 succ=True t=7.42s sweeps=20000
+N=  18 riesz      seed=5 theta=49.55665477 succ=True t=7.64s sweeps=20000
+N=  18 riesz      seed=6 theta=49.55665477 succ=True t=7.64s sweeps=20000
+N=  18 riesz      seed=7 theta=49.55665477 succ=True t=7.38s sweeps=20000
+N=  18 riesz      seed=8 theta=49.55665477 succ=True t=7.72s sweeps=20000
+N=  18 riesz      seed=9 theta=49.55665477 succ=True t=7.77s sweeps=20000
+N=  18 slsqp      seed=0 theta=49.55665477 succ=True t=10.74s sweeps=20000
+N=  18 slsqp      seed=1 theta=49.55665477 succ=True t=11.44s sweeps=20000
+N=  18 slsqp      seed=2 theta=49.55665477 succ=True t=11.37s sweeps=20000
+N=  18 slsqp      seed=3 theta=49.55665477 succ=True t=11.75s sweeps=20000
+N=  18 slsqp      seed=4 theta=49.55665477 succ=True t=11.10s sweeps=20000
+N=  18 slsqp      seed=5 theta=49.55665477 succ=True t=11.28s sweeps=20000
+N=  18 slsqp      seed=6 theta=49.55665477 succ=True t=11.70s sweeps=20000
+N=  18 slsqp      seed=7 theta=49.55665477 succ=True t=11.69s sweeps=20000
+N=  18 slsqp      seed=8 theta=49.55665477 succ=True t=11.53s sweeps=20000
+N=  18 slsqp      seed=9 theta=49.55665477 succ=True t=11.72s sweeps=20000
+N=  18 bh         seed=0 theta=49.55665477 succ=True t=2.66s sweeps=20000
+N=  18 bh         seed=1 theta=49.55665477 succ=True t=2.74s sweeps=20000
+N=  18 bh         seed=2 theta=49.55665477 succ=True t=2.64s sweeps=20000
+N=  18 bh         seed=3 theta=49.55665477 succ=True t=2.75s sweeps=20000
+N=  18 bh         seed=4 theta=49.55665477 succ=True t=2.73s sweeps=20000
+N=  18 bh         seed=5 theta=49.55665477 succ=True t=2.61s sweeps=20000
+N=  18 bh         seed=6 theta=49.55665477 succ=True t=2.70s sweeps=20000
+N=  18 bh         seed=7 theta=49.55665477 succ=True t=2.73s sweeps=20000
+N=  18 bh         seed=8 theta=49.55665477 succ=True t=2.82s sweeps=20000
+N=  18 bh         seed=9 theta=49.55665477 succ=True t=2.79s sweeps=20000
+N=  18 sa         seed=0 theta=49.55665477 succ=True t=3.58s sweeps=18095
+N=  18 sa         seed=1 theta=49.55665477 succ=True t=3.67s sweeps=18091
+N=  18 sa         seed=2 theta=49.55665477 succ=True t=3.51s sweeps=18095
+N=  18 sa         seed=3 theta=49.55665477 succ=True t=3.58s sweeps=18091
+N=  18 sa         seed=4 theta=49.55665477 succ=True t=3.61s sweeps=18095
+N=  18 sa         seed=5 theta=49.55665477 succ=True t=3.66s sweeps=18097
+N=  18 sa         seed=6 theta=49.55665477 succ=True t=3.57s sweeps=18095
+N=  18 sa         seed=7 theta=49.55665477 succ=True t=3.64s sweeps=18091
+N=  18 sa         seed=8 theta=49.55665477 succ=True t=3.56s sweeps=18095
+N=  18 sa         seed=9 theta=49.55665477 succ=True t=3.73s sweeps=18091
+N=  19 lse        seed=0 theta=47.69191411 succ=True t=2.48s sweeps=20000
+N=  19 lse        seed=1 theta=47.69191411 succ=True t=2.55s sweeps=20000
+N=  19 lse        seed=2 theta=47.69191411 succ=True t=2.57s sweeps=20000
+N=  19 lse        seed=3 theta=47.69191411 succ=True t=2.57s sweeps=20000
+N=  19 lse        seed=4 theta=47.69191411 succ=True t=2.54s sweeps=20000
+N=  19 lse        seed=5 theta=47.69191411 succ=True t=2.57s sweeps=20000
+N=  19 lse        seed=6 theta=47.69191411 succ=True t=2.52s sweeps=20000
+N=  19 lse        seed=7 theta=47.69191411 succ=True t=2.45s sweeps=20000
+N=  19 lse        seed=8 theta=47.69191411 succ=True t=2.42s sweeps=20000
+N=  19 lse        seed=9 theta=47.69191411 succ=True t=2.28s sweeps=20000
+N=  19 rgd        seed=0 theta=47.37851055 succ=False t=0.49s sweeps=20000
+N=  19 rgd        seed=1 theta=47.41443611 succ=False t=0.42s sweeps=20000
+N=  19 rgd        seed=2 theta=47.62525728 succ=False t=0.40s sweeps=20000
+N=  19 rgd        seed=3 theta=47.69191411 succ=True t=0.39s sweeps=20000
+N=  19 rgd        seed=4 theta=47.44972088 succ=False t=0.42s sweeps=20000
+N=  19 rgd        seed=5 theta=47.44910166 succ=False t=0.40s sweeps=20000
+N=  19 rgd        seed=6 theta=47.66256670 succ=False t=0.46s sweeps=20000
+N=  19 rgd        seed=7 theta=47.69191411 succ=True t=0.43s sweeps=20000
+N=  19 rgd        seed=8 theta=47.67427289 succ=False t=0.44s sweeps=20000
+N=  19 rgd        seed=9 theta=47.67427289 succ=False t=0.45s sweeps=20000
+N=  19 riesz      seed=0 theta=47.36084919 succ=False t=6.77s sweeps=20000
+N=  19 riesz      seed=1 theta=47.36084919 succ=False t=6.81s sweeps=20000
+N=  19 riesz      seed=2 theta=47.36084919 succ=False t=6.82s sweeps=20000
+N=  19 riesz      seed=3 theta=47.36084919 succ=False t=6.91s sweeps=20000
+N=  19 riesz      seed=4 theta=47.36084919 succ=False t=6.82s sweeps=20000
+N=  19 riesz      seed=5 theta=47.36084919 succ=False t=6.84s sweeps=20000
+N=  19 riesz      seed=6 theta=47.36084919 succ=False t=6.89s sweeps=20000
+N=  19 riesz      seed=7 theta=47.36084919 succ=False t=6.84s sweeps=20000
+N=  19 riesz      seed=8 theta=47.36084919 succ=False t=6.73s sweeps=20000
+N=  19 riesz      seed=9 theta=47.36084919 succ=False t=6.87s sweeps=20000
+N=  19 slsqp      seed=0 theta=47.69191411 succ=True t=12.86s sweeps=20000
+N=  19 slsqp      seed=1 theta=47.69191411 succ=True t=12.01s sweeps=20000
+N=  19 slsqp      seed=2 theta=47.69191411 succ=True t=12.30s sweeps=20000
+N=  19 slsqp      seed=3 theta=47.69191411 succ=True t=12.97s sweeps=20000
+N=  19 slsqp      seed=4 theta=47.69191411 succ=True t=12.67s sweeps=20000
+N=  19 slsqp      seed=5 theta=47.69191411 succ=True t=12.94s sweeps=20000
+N=  19 slsqp      seed=6 theta=47.69191411 succ=True t=12.60s sweeps=20000
+N=  19 slsqp      seed=7 theta=47.69191411 succ=True t=12.99s sweeps=20000
+N=  19 slsqp      seed=8 theta=47.69191411 succ=True t=13.08s sweeps=20000
+N=  19 slsqp      seed=9 theta=47.69191411 succ=True t=13.02s sweeps=20000
+N=  19 bh         seed=0 theta=47.69191411 succ=True t=2.59s sweeps=20000
+N=  19 bh         seed=1 theta=47.69191411 succ=True t=2.58s sweeps=20000
+N=  19 bh         seed=2 theta=47.69191411 succ=True t=2.72s sweeps=20000
+N=  19 bh         seed=3 theta=47.69191411 succ=True t=2.62s sweeps=20000
+N=  19 bh         seed=4 theta=47.69191411 succ=True t=2.52s sweeps=20000
+N=  19 bh         seed=5 theta=47.69191411 succ=True t=2.52s sweeps=20000
+N=  19 bh         seed=6 theta=47.69191411 succ=True t=2.63s sweeps=20000
+N=  19 bh         seed=7 theta=47.69191411 succ=True t=2.45s sweeps=20000
+N=  19 bh         seed=8 theta=47.69191411 succ=True t=2.48s sweeps=20000
+N=  19 bh         seed=9 theta=47.69191411 succ=True t=2.64s sweeps=20000
+N=  19 sa         seed=0 theta=47.48405841 succ=False t=3.98s sweeps=18097
+N=  19 sa         seed=1 theta=47.67427289 succ=False t=3.77s sweeps=18091
+N=  19 sa         seed=2 theta=47.48405841 succ=False t=3.87s sweeps=18091
+N=  19 sa         seed=3 theta=47.67427289 succ=False t=3.70s sweeps=18091
+N=  19 sa         seed=4 theta=47.67427289 succ=False t=3.84s sweeps=18091
+N=  19 sa         seed=5 theta=47.69191411 succ=True t=3.84s sweeps=18091
+N=  19 sa         seed=6 theta=47.69191411 succ=True t=3.91s sweeps=18091
+N=  19 sa         seed=7 theta=47.67427289 succ=False t=3.73s sweeps=18095
+N=  19 sa         seed=8 theta=47.67427289 succ=False t=3.63s sweeps=18095
+N=  19 sa         seed=9 theta=47.67427289 succ=False t=3.72s sweeps=18091
+N=  20 lse        seed=0 theta=47.43103623 succ=True t=2.60s sweeps=20000
+N=  20 lse        seed=1 theta=47.43103623 succ=True t=2.76s sweeps=20000
+N=  20 lse        seed=2 theta=47.43103623 succ=True t=2.69s sweeps=20000
+N=  20 lse        seed=3 theta=47.43103623 succ=True t=2.77s sweeps=20000
+N=  20 lse        seed=4 theta=47.43103623 succ=True t=2.79s sweeps=20000
+N=  20 lse        seed=5 theta=47.43103623 succ=True t=2.90s sweeps=20000
+N=  20 lse        seed=6 theta=47.43103623 succ=True t=2.95s sweeps=20000
+N=  20 lse        seed=7 theta=47.43103623 succ=True t=2.82s sweeps=20000
+N=  20 lse        seed=8 theta=47.43103623 succ=True t=2.84s sweeps=20000
+N=  20 lse        seed=9 theta=47.43103623 succ=True t=2.75s sweeps=20000
+N=  20 rgd        seed=0 theta=47.43103623 succ=True t=0.45s sweeps=20000
+N=  20 rgd        seed=1 theta=47.43103623 succ=True t=0.39s sweeps=20000
+N=  20 rgd        seed=2 theta=47.43103623 succ=True t=0.50s sweeps=20000
+N=  20 rgd        seed=3 theta=47.43103623 succ=True t=0.48s sweeps=20000
+N=  20 rgd        seed=4 theta=47.43103623 succ=True t=0.40s sweeps=20000
+N=  20 rgd        seed=5 theta=47.43103623 succ=True t=0.44s sweeps=20000
+N=  20 rgd        seed=6 theta=47.43103623 succ=True t=0.47s sweeps=20000
+N=  20 rgd        seed=7 theta=47.43103623 succ=True t=0.46s sweeps=20000
+N=  20 rgd        seed=8 theta=47.43103623 succ=True t=0.53s sweeps=20000
+N=  20 rgd        seed=9 theta=47.43103623 succ=True t=0.49s sweeps=20000
+N=  20 riesz      seed=0 theta=47.43103623 succ=True t=8.41s sweeps=20000
+N=  20 riesz      seed=1 theta=47.43103623 succ=True t=8.25s sweeps=20000
+N=  20 riesz      seed=2 theta=47.43103623 succ=True t=8.29s sweeps=20000
+N=  20 riesz      seed=3 theta=47.43103623 succ=True t=8.33s sweeps=20000
+N=  20 riesz      seed=4 theta=47.43103623 succ=True t=8.21s sweeps=20000
+N=  20 riesz      seed=5 theta=47.43103623 succ=True t=8.39s sweeps=20000
+N=  20 riesz      seed=6 theta=47.43103623 succ=True t=8.20s sweeps=20000
+N=  20 riesz      seed=7 theta=47.43103623 succ=True t=8.33s sweeps=20000
+N=  20 riesz      seed=8 theta=47.43103623 succ=True t=8.27s sweeps=20000
+N=  20 riesz      seed=9 theta=47.43103623 succ=True t=8.24s sweeps=20000
+N=  20 slsqp      seed=0 theta=47.43103623 succ=True t=13.80s sweeps=20000
+N=  20 slsqp      seed=1 theta=47.43103623 succ=True t=13.91s sweeps=20000
+N=  20 slsqp      seed=2 theta=47.43103623 succ=True t=14.27s sweeps=20000
+N=  20 slsqp      seed=3 theta=47.43103623 succ=True t=14.07s sweeps=20000
+N=  20 slsqp      seed=4 theta=47.43103623 succ=True t=14.12s sweeps=20000
+N=  20 slsqp      seed=5 theta=47.43103623 succ=True t=13.87s sweeps=20000
+N=  20 slsqp      seed=6 theta=47.43103623 succ=True t=14.07s sweeps=20000
+N=  20 slsqp      seed=7 theta=47.43103623 succ=True t=14.06s sweeps=20000
+N=  20 slsqp      seed=8 theta=47.43103623 succ=True t=13.77s sweeps=20000
+N=  20 slsqp      seed=9 theta=47.43103623 succ=True t=14.11s sweeps=20000
+N=  20 bh         seed=0 theta=47.43103623 succ=True t=2.89s sweeps=20000
+N=  20 bh         seed=1 theta=47.43103623 succ=True t=2.81s sweeps=20000
+N=  20 bh         seed=2 theta=47.43103623 succ=True t=3.00s sweeps=20000
+N=  20 bh         seed=3 theta=47.43103623 succ=True t=2.95s sweeps=20000
+N=  20 bh         seed=4 theta=47.43103623 succ=True t=2.99s sweeps=20000
+N=  20 bh         seed=5 theta=47.43103623 succ=True t=2.95s sweeps=20000
+N=  20 bh         seed=6 theta=47.43103623 succ=True t=2.99s sweeps=20000
+N=  20 bh         seed=7 theta=47.43103623 succ=True t=2.91s sweeps=20000
+N=  20 bh         seed=8 theta=47.43103623 succ=True t=2.97s sweeps=20000
+N=  20 bh         seed=9 theta=47.43103623 succ=True t=2.75s sweeps=20000
+N=  20 sa         seed=0 theta=47.43103623 succ=True t=4.02s sweeps=18085
+N=  20 sa         seed=1 theta=47.43103623 succ=True t=4.13s sweeps=18095
+N=  20 sa         seed=2 theta=47.43103623 succ=True t=4.00s sweeps=18091
+N=  20 sa         seed=3 theta=47.43103623 succ=True t=3.98s sweeps=18095
+N=  20 sa         seed=4 theta=47.43103623 succ=True t=3.81s sweeps=18095
+N=  20 sa         seed=5 theta=47.43103623 succ=True t=4.00s sweeps=18095
+N=  20 sa         seed=6 theta=47.43103623 succ=True t=4.05s sweeps=18089
+N=  20 sa         seed=7 theta=47.43103623 succ=True t=3.91s sweeps=18095
+N=  20 sa         seed=8 theta=47.43103623 succ=True t=3.91s sweeps=18079
+N=  20 sa         seed=9 theta=47.43103623 succ=True t=3.90s sweeps=18091
+N=  21 lse        seed=0 theta=45.61322311 succ=True t=2.47s sweeps=20000
+N=  21 lse        seed=1 theta=45.61322311 succ=True t=2.42s sweeps=20000
+N=  21 lse        seed=2 theta=45.61322311 succ=True t=2.52s sweeps=20000
+N=  21 lse        seed=3 theta=45.61322311 succ=True t=2.55s sweeps=20000
+N=  21 lse        seed=4 theta=45.61322311 succ=True t=2.54s sweeps=20000
+N=  21 lse        seed=5 theta=45.61322311 succ=True t=2.43s sweeps=20000
+N=  21 lse        seed=6 theta=45.61322311 succ=True t=2.50s sweeps=20000
+N=  21 lse        seed=7 theta=45.61322311 succ=True t=2.47s sweeps=20000
+N=  21 lse        seed=8 theta=45.61322311 succ=True t=2.51s sweeps=20000
+N=  21 lse        seed=9 theta=45.61322311 succ=True t=2.46s sweeps=20000
+N=  21 rgd        seed=0 theta=45.61322311 succ=True t=0.40s sweeps=20000
+N=  21 rgd        seed=1 theta=45.61132422 succ=False t=0.42s sweeps=20000
+N=  21 rgd        seed=2 theta=45.55414064 succ=False t=0.41s sweeps=20000
+N=  21 rgd        seed=3 theta=45.50855683 succ=False t=0.45s sweeps=20000
+N=  21 rgd        seed=4 theta=45.59209831 succ=False t=0.46s sweeps=20000
+N=  21 rgd        seed=5 theta=45.61322311 succ=True t=0.43s sweeps=20000
+N=  21 rgd        seed=6 theta=45.61132422 succ=False t=0.43s sweeps=20000
+N=  21 rgd        seed=7 theta=45.55458065 succ=False t=0.41s sweeps=20000
+N=  21 rgd        seed=8 theta=45.18704537 succ=False t=0.43s sweeps=20000
+N=  21 rgd        seed=9 theta=45.58598238 succ=False t=0.44s sweeps=20000
+N=  21 riesz      seed=0 theta=45.58924066 succ=False t=7.46s sweeps=20000
+N=  21 riesz      seed=1 theta=45.58924066 succ=False t=7.49s sweeps=20000
+N=  21 riesz      seed=2 theta=45.58924066 succ=False t=7.50s sweeps=20000
+N=  21 riesz      seed=3 theta=45.58924066 succ=False t=7.51s sweeps=20000
+N=  21 riesz      seed=4 theta=45.58924066 succ=False t=7.57s sweeps=20000
+N=  21 riesz      seed=5 theta=45.58924066 succ=False t=7.59s sweeps=20000
+N=  21 riesz      seed=6 theta=45.58924066 succ=False t=7.42s sweeps=20000
+N=  21 riesz      seed=7 theta=45.58924066 succ=False t=7.54s sweeps=20000
+N=  21 riesz      seed=8 theta=45.58924066 succ=False t=7.39s sweeps=20000
+N=  21 riesz      seed=9 theta=45.58924066 succ=False t=7.49s sweeps=20000
+N=  21 slsqp      seed=0 theta=45.61322311 succ=True t=14.50s sweeps=20000
+N=  21 slsqp      seed=1 theta=45.61322311 succ=True t=15.55s sweeps=20000
+N=  21 slsqp      seed=2 theta=45.61322311 succ=True t=14.96s sweeps=20000
+N=  21 slsqp      seed=3 theta=45.61322311 succ=True t=15.62s sweeps=20000
+N=  21 slsqp      seed=4 theta=45.61322311 succ=True t=15.95s sweeps=20000
+N=  21 slsqp      seed=5 theta=45.61322311 succ=True t=15.60s sweeps=20000
+N=  21 slsqp      seed=6 theta=45.61322311 succ=True t=15.69s sweeps=20000
+N=  21 slsqp      seed=7 theta=45.61322311 succ=True t=15.38s sweeps=20000
+N=  21 slsqp      seed=8 theta=45.61322311 succ=True t=15.74s sweeps=20000
+N=  21 slsqp      seed=9 theta=45.61322311 succ=True t=15.77s sweeps=20000
+N=  21 bh         seed=0 theta=45.61322311 succ=True t=2.65s sweeps=20000
+N=  21 bh         seed=1 theta=45.61322311 succ=True t=2.80s sweeps=20000
+N=  21 bh         seed=2 theta=45.61322311 succ=True t=2.58s sweeps=20000
+N=  21 bh         seed=3 theta=45.61322311 succ=True t=2.69s sweeps=20000
+N=  21 bh         seed=4 theta=45.61322311 succ=True t=2.57s sweeps=20000
+N=  21 bh         seed=5 theta=45.61322311 succ=True t=2.61s sweeps=20000
+N=  21 bh         seed=6 theta=45.61322311 succ=True t=2.55s sweeps=20000
+N=  21 bh         seed=7 theta=45.61322311 succ=True t=2.48s sweeps=20000
+N=  21 bh         seed=8 theta=45.61322311 succ=True t=2.65s sweeps=20000
+N=  21 bh         seed=9 theta=45.61322311 succ=True t=2.55s sweeps=20000
+N=  21 sa         seed=0 theta=45.58530895 succ=False t=4.18s sweeps=18095
+N=  21 sa         seed=1 theta=45.61132422 succ=False t=4.18s sweeps=18095
+N=  21 sa         seed=2 theta=45.59209831 succ=False t=4.23s sweeps=18091
+N=  21 sa         seed=3 theta=45.61132422 succ=False t=4.29s sweeps=18095
+N=  21 sa         seed=4 theta=45.57649079 succ=False t=4.14s sweeps=18089
+N=  21 sa         seed=5 theta=45.61322311 succ=True t=4.22s sweeps=18091
+N=  21 sa         seed=6 theta=45.61293467 succ=False t=4.14s sweeps=18091
+N=  21 sa         seed=7 theta=45.61132422 succ=False t=4.05s sweeps=18091
+N=  21 sa         seed=8 theta=45.61293467 succ=False t=3.99s sweeps=18095
+N=  21 sa         seed=9 theta=45.61132422 succ=False t=4.12s sweeps=18095
+N=  22 lse        seed=0 theta=44.74016117 succ=True t=2.46s sweeps=20000
+N=  22 lse        seed=1 theta=44.74016117 succ=True t=2.57s sweeps=20000
+N=  22 lse        seed=2 theta=44.74016117 succ=True t=2.55s sweeps=20000
+N=  22 lse        seed=3 theta=44.74016117 succ=True t=2.59s sweeps=20000
+N=  22 lse        seed=4 theta=44.74016117 succ=True t=2.36s sweeps=20000
+N=  22 lse        seed=5 theta=44.74016117 succ=True t=2.51s sweeps=20000
+N=  22 lse        seed=6 theta=44.74016117 succ=True t=2.56s sweeps=20000
+N=  22 lse        seed=7 theta=44.74016117 succ=True t=2.64s sweeps=20000
+N=  22 lse        seed=8 theta=44.74016117 succ=True t=2.69s sweeps=20000
+N=  22 lse        seed=9 theta=44.74016117 succ=True t=2.51s sweeps=20000
+N=  22 rgd        seed=0 theta=44.72965538 succ=False t=0.44s sweeps=20000
+N=  22 rgd        seed=1 theta=44.72965538 succ=False t=0.46s sweeps=20000
+N=  22 rgd        seed=2 theta=44.73351628 succ=False t=0.43s sweeps=20000
+N=  22 rgd        seed=3 theta=44.72965538 succ=False t=0.41s sweeps=20000
+N=  22 rgd        seed=4 theta=43.95992334 succ=False t=0.43s sweeps=20000
+N=  22 rgd        seed=5 theta=44.73351628 succ=False t=0.44s sweeps=20000
+N=  22 rgd        seed=6 theta=44.73351628 succ=False t=0.50s sweeps=20000
+N=  22 rgd        seed=7 theta=44.74016117 succ=True t=0.47s sweeps=20000
+N=  22 rgd        seed=8 theta=44.65450105 succ=False t=0.41s sweeps=20000
+N=  22 rgd        seed=9 theta=44.53664734 succ=False t=0.42s sweeps=20000
+N=  22 riesz      seed=0 theta=44.74016117 succ=True t=8.22s sweeps=20000
+N=  22 riesz      seed=1 theta=44.74016117 succ=True t=8.01s sweeps=20000
+N=  22 riesz      seed=2 theta=44.74016117 succ=True t=8.18s sweeps=20000
+N=  22 riesz      seed=3 theta=44.74016117 succ=True t=8.14s sweeps=20000
+N=  22 riesz      seed=4 theta=44.74016117 succ=True t=8.07s sweeps=20000
+N=  22 riesz      seed=5 theta=44.74016117 succ=True t=8.05s sweeps=20000
+N=  22 riesz      seed=6 theta=44.74016117 succ=True t=8.37s sweeps=20000
+N=  22 riesz      seed=7 theta=44.74016117 succ=True t=8.15s sweeps=20000
+N=  22 riesz      seed=8 theta=44.74016117 succ=True t=8.18s sweeps=20000
+N=  22 riesz      seed=9 theta=44.74016117 succ=True t=8.11s sweeps=20000
+N=  22 slsqp      seed=0 theta=44.74016117 succ=True t=16.42s sweeps=20000
+N=  22 slsqp      seed=1 theta=44.74016117 succ=True t=17.31s sweeps=20000
+N=  22 slsqp      seed=2 theta=44.74016117 succ=True t=17.40s sweeps=20000
+N=  22 slsqp      seed=3 theta=44.74016117 succ=True t=17.17s sweeps=20000
+N=  22 slsqp      seed=4 theta=44.74016117 succ=True t=17.27s sweeps=20000
+N=  22 slsqp      seed=5 theta=44.74016117 succ=True t=16.60s sweeps=20000
+N=  22 slsqp      seed=6 theta=44.74016117 succ=True t=17.47s sweeps=20000
+N=  22 slsqp      seed=7 theta=44.74016117 succ=True t=17.37s sweeps=20000
+N=  22 slsqp      seed=8 theta=44.74016117 succ=True t=16.80s sweeps=20000
+N=  22 slsqp      seed=9 theta=44.74016117 succ=True t=16.87s sweeps=20000
+N=  22 bh         seed=0 theta=44.74016117 succ=True t=2.69s sweeps=20000
+N=  22 bh         seed=1 theta=44.74016117 succ=True t=2.71s sweeps=20000
+N=  22 bh         seed=2 theta=44.74016117 succ=True t=2.89s sweeps=20000
+N=  22 bh         seed=3 theta=44.74016117 succ=True t=2.68s sweeps=20000
+N=  22 bh         seed=4 theta=44.74016117 succ=True t=2.82s sweeps=20000
+N=  22 bh         seed=5 theta=44.74016117 succ=True t=2.66s sweeps=20000
+N=  22 bh         seed=6 theta=44.74016117 succ=True t=2.60s sweeps=20000
+N=  22 bh         seed=7 theta=44.74016117 succ=True t=2.60s sweeps=20000
+N=  22 bh         seed=8 theta=44.74016117 succ=True t=2.67s sweeps=20000
+N=  22 bh         seed=9 theta=44.74016117 succ=True t=2.65s sweeps=20000
+N=  22 sa         seed=0 theta=44.73351628 succ=False t=4.47s sweeps=18097
+N=  22 sa         seed=1 theta=44.72964376 succ=False t=4.46s sweeps=18097
+N=  22 sa         seed=2 theta=44.72964376 succ=False t=4.39s sweeps=18089
+N=  22 sa         seed=3 theta=44.73371376 succ=False t=4.36s sweeps=18091
+N=  22 sa         seed=4 theta=44.74016117 succ=True t=4.24s sweeps=18097
+N=  22 sa         seed=5 theta=44.73351628 succ=False t=4.30s sweeps=18091
+N=  22 sa         seed=6 theta=44.74016117 succ=True t=4.27s sweeps=18107
+N=  22 sa         seed=7 theta=44.74016117 succ=True t=4.21s sweeps=18095
+N=  22 sa         seed=8 theta=44.74016117 succ=True t=4.16s sweeps=18091
+N=  22 sa         seed=9 theta=44.74016117 succ=True t=4.27s sweeps=18091
+N=  23 lse        seed=0 theta=43.70996421 succ=True t=2.84s sweeps=20000
+N=  23 lse        seed=1 theta=43.70996421 succ=True t=2.95s sweeps=20000
+N=  23 lse        seed=2 theta=43.70996421 succ=True t=2.99s sweeps=20000
+N=  23 lse        seed=3 theta=43.70996421 succ=True t=2.85s sweeps=20000
+N=  23 lse        seed=4 theta=43.70996421 succ=True t=2.89s sweeps=20000
+N=  23 lse        seed=5 theta=43.70996421 succ=True t=2.96s sweeps=20000
+N=  23 lse        seed=6 theta=43.70996421 succ=True t=2.77s sweeps=20000
+N=  23 lse        seed=7 theta=43.70996421 succ=True t=2.91s sweeps=20000
+N=  23 lse        seed=8 theta=43.70996421 succ=True t=2.73s sweeps=20000
+N=  23 lse        seed=9 theta=43.70996421 succ=True t=2.87s sweeps=20000
+N=  23 rgd        seed=0 theta=43.70996421 succ=True t=0.51s sweeps=20000
+N=  23 rgd        seed=1 theta=43.65097589 succ=False t=0.42s sweeps=20000
+N=  23 rgd        seed=2 theta=43.70996421 succ=True t=0.43s sweeps=20000
+N=  23 rgd        seed=3 theta=43.70996421 succ=True t=0.51s sweeps=20000
+N=  23 rgd        seed=4 theta=43.69076711 succ=False t=0.52s sweeps=20000
+N=  23 rgd        seed=5 theta=43.70996421 succ=True t=0.50s sweeps=20000
+N=  23 rgd        seed=6 theta=43.70996421 succ=True t=0.48s sweeps=20000
+N=  23 rgd        seed=7 theta=43.70996421 succ=True t=0.44s sweeps=20000
+N=  23 rgd        seed=8 theta=43.65180716 succ=False t=0.47s sweeps=20000
+N=  23 rgd        seed=9 theta=43.69076711 succ=False t=0.54s sweeps=20000
+N=  23 riesz      seed=0 theta=43.70996421 succ=True t=7.46s sweeps=20000
+N=  23 riesz      seed=1 theta=43.70996421 succ=True t=7.30s sweeps=20000
+N=  23 riesz      seed=2 theta=43.70996421 succ=True t=7.33s sweeps=20000
+N=  23 riesz      seed=3 theta=43.70996421 succ=True t=7.22s sweeps=20000
+N=  23 riesz      seed=4 theta=43.70996421 succ=True t=7.43s sweeps=20000
+N=  23 riesz      seed=5 theta=43.70996421 succ=True t=7.17s sweeps=20000
+N=  23 riesz      seed=6 theta=43.70996421 succ=True t=7.29s sweeps=20000
+N=  23 riesz      seed=7 theta=43.70996421 succ=True t=7.13s sweeps=20000
+N=  23 riesz      seed=8 theta=43.70996421 succ=True t=7.12s sweeps=20000
+N=  23 riesz      seed=9 theta=43.70996421 succ=True t=7.36s sweeps=20000
+N=  23 slsqp      seed=0 theta=43.70996421 succ=True t=18.74s sweeps=20000
+N=  23 slsqp      seed=1 theta=43.70996421 succ=True t=19.40s sweeps=20000
+N=  23 slsqp      seed=2 theta=43.70996421 succ=True t=18.93s sweeps=20000
+N=  23 slsqp      seed=3 theta=43.70996421 succ=True t=18.87s sweeps=20000
+N=  23 slsqp      seed=4 theta=43.70996421 succ=True t=19.19s sweeps=20000
+N=  23 slsqp      seed=5 theta=43.70996421 succ=True t=18.75s sweeps=20000
+N=  23 slsqp      seed=6 theta=43.70996421 succ=True t=18.90s sweeps=20000
+N=  23 slsqp      seed=7 theta=43.70996421 succ=True t=19.30s sweeps=20000
+N=  23 slsqp      seed=8 theta=43.70996421 succ=True t=19.03s sweeps=20000
+N=  23 slsqp      seed=9 theta=43.70996421 succ=True t=19.19s sweeps=20000
+N=  23 bh         seed=0 theta=43.70996421 succ=True t=3.11s sweeps=20000
+N=  23 bh         seed=1 theta=43.70996421 succ=True t=2.87s sweeps=20000
+N=  23 bh         seed=2 theta=43.70996421 succ=True t=3.10s sweeps=20000
+N=  23 bh         seed=3 theta=43.70996421 succ=True t=3.20s sweeps=20000
+N=  23 bh         seed=4 theta=43.70996421 succ=True t=3.07s sweeps=20000
+N=  23 bh         seed=5 theta=43.70996421 succ=True t=3.10s sweeps=20000
+N=  23 bh         seed=6 theta=43.70996421 succ=True t=3.34s sweeps=20000
+N=  23 bh         seed=7 theta=43.70996421 succ=True t=3.16s sweeps=20000
+N=  23 bh         seed=8 theta=43.70996421 succ=True t=3.06s sweeps=20000
+N=  23 bh         seed=9 theta=43.70996421 succ=True t=3.12s sweeps=20000
+N=  23 sa         seed=0 theta=43.70996421 succ=True t=4.54s sweeps=18089
+N=  23 sa         seed=1 theta=43.70996421 succ=True t=4.47s sweeps=18091
+N=  23 sa         seed=2 theta=43.70996421 succ=True t=4.49s sweeps=18089
+N=  23 sa         seed=3 theta=43.70996421 succ=True t=4.49s sweeps=18091
+N=  23 sa         seed=4 theta=43.70996421 succ=True t=4.44s sweeps=18091
+N=  23 sa         seed=5 theta=43.70996421 succ=True t=4.48s sweeps=18091
+N=  23 sa         seed=6 theta=43.70996421 succ=True t=4.45s sweeps=18085
+N=  23 sa         seed=7 theta=43.70996421 succ=True t=4.36s sweeps=18095
+N=  23 sa         seed=8 theta=43.70996421 succ=True t=4.43s sweeps=18089
+N=  23 sa         seed=9 theta=43.70996421 succ=True t=4.52s sweeps=18091
+N=  24 lse        seed=0 theta=43.69076711 succ=True t=2.86s sweeps=20000
+N=  24 lse        seed=1 theta=43.69076711 succ=True t=2.71s sweeps=20000
+N=  24 lse        seed=2 theta=43.69076711 succ=True t=2.87s sweeps=20000
+N=  24 lse        seed=3 theta=43.69076711 succ=True t=2.64s sweeps=20000
+N=  24 lse        seed=4 theta=43.69076711 succ=True t=2.71s sweeps=20000
+N=  24 lse        seed=5 theta=43.69076711 succ=True t=2.81s sweeps=20000
+N=  24 lse        seed=6 theta=43.69076711 succ=True t=2.96s sweeps=20000
+N=  24 lse        seed=7 theta=43.69076711 succ=True t=2.79s sweeps=20000
+N=  24 lse        seed=8 theta=43.69076711 succ=True t=2.98s sweeps=20000
+N=  24 lse        seed=9 theta=43.69076711 succ=True t=2.70s sweeps=20000
+N=  24 rgd        seed=0 theta=43.69076711 succ=True t=0.52s sweeps=20000
+N=  24 rgd        seed=1 theta=43.69076711 succ=True t=0.51s sweeps=20000
+N=  24 rgd        seed=2 theta=43.69076711 succ=True t=0.50s sweeps=20000
+N=  24 rgd        seed=3 theta=43.69076711 succ=True t=0.53s sweeps=20000
+N=  24 rgd        seed=4 theta=43.69076711 succ=True t=0.63s sweeps=20000
+N=  24 rgd        seed=5 theta=43.69076711 succ=True t=0.56s sweeps=20000
+N=  24 rgd        seed=6 theta=43.69076711 succ=True t=0.49s sweeps=20000
+N=  24 rgd        seed=7 theta=43.69076711 succ=True t=0.50s sweeps=20000
+N=  24 rgd        seed=8 theta=43.69076711 succ=True t=0.53s sweeps=20000
+N=  24 rgd        seed=9 theta=43.69076711 succ=True t=0.48s sweeps=20000
+N=  24 riesz      seed=0 theta=43.69076711 succ=True t=8.95s sweeps=20000
+N=  24 riesz      seed=1 theta=43.69076711 succ=True t=8.88s sweeps=20000
+N=  24 riesz      seed=2 theta=43.69076711 succ=True t=8.95s sweeps=20000
+N=  24 riesz      seed=3 theta=43.69076711 succ=True t=8.95s sweeps=20000
+N=  24 riesz      seed=4 theta=43.69076711 succ=True t=8.83s sweeps=20000
+N=  24 riesz      seed=5 theta=43.69076711 succ=True t=9.01s sweeps=20000
+N=  24 riesz      seed=6 theta=43.69076711 succ=True t=8.92s sweeps=20000
+N=  24 riesz      seed=7 theta=43.69076711 succ=True t=8.97s sweeps=20000
+N=  24 riesz      seed=8 theta=43.69076711 succ=True t=9.00s sweeps=20000
+N=  24 riesz      seed=9 theta=43.69076711 succ=True t=9.00s sweeps=20000
+N=  24 slsqp      seed=0 theta=43.69076711 succ=True t=19.40s sweeps=20000
+N=  24 slsqp      seed=1 theta=43.69076711 succ=True t=19.30s sweeps=20000
+N=  24 slsqp      seed=2 theta=43.69076711 succ=True t=19.21s sweeps=20000
+N=  24 slsqp      seed=3 theta=43.69076711 succ=True t=19.14s sweeps=20000
+N=  24 slsqp      seed=4 theta=43.69076711 succ=True t=18.98s sweeps=20000
+N=  24 slsqp      seed=5 theta=43.69076711 succ=True t=19.34s sweeps=20000
+N=  24 slsqp      seed=6 theta=43.69076711 succ=True t=19.22s sweeps=20000
+N=  24 slsqp      seed=7 theta=43.69076711 succ=True t=19.19s sweeps=20000
+N=  24 slsqp      seed=8 theta=43.69076711 succ=True t=18.76s sweeps=20000
+N=  24 slsqp      seed=9 theta=43.69076711 succ=True t=19.13s sweeps=20000
+N=  24 bh         seed=0 theta=43.69076711 succ=True t=2.94s sweeps=20000
+N=  24 bh         seed=1 theta=43.69076711 succ=True t=2.81s sweeps=20000
+N=  24 bh         seed=2 theta=43.69076711 succ=True t=2.60s sweeps=20000
+N=  24 bh         seed=3 theta=43.69076711 succ=True t=2.71s sweeps=20000
+N=  24 bh         seed=4 theta=43.69076711 succ=True t=2.98s sweeps=20000
+N=  24 bh         seed=5 theta=43.69076711 succ=True t=2.77s sweeps=20000
+N=  24 bh         seed=6 theta=43.69076711 succ=True t=2.71s sweeps=20000
+N=  24 bh         seed=7 theta=43.69076711 succ=True t=2.87s sweeps=20000
+N=  24 bh         seed=8 theta=43.69076711 succ=True t=2.90s sweeps=20000
+N=  24 bh         seed=9 theta=43.69076711 succ=True t=2.76s sweeps=20000
+N=  24 sa         seed=0 theta=43.69076711 succ=True t=4.55s sweeps=18089
+N=  24 sa         seed=1 theta=43.69076711 succ=True t=4.49s sweeps=18085
+N=  24 sa         seed=2 theta=43.69076711 succ=True t=4.50s sweeps=18085
+N=  24 sa         seed=3 theta=43.69076711 succ=True t=4.54s sweeps=18091
+N=  24 sa         seed=4 theta=43.69076711 succ=True t=4.41s sweeps=18083
+N=  24 sa         seed=5 theta=43.69076711 succ=True t=4.30s sweeps=18089
+N=  24 sa         seed=6 theta=43.69076711 succ=True t=4.30s sweeps=18091
+N=  24 sa         seed=7 theta=43.69076711 succ=True t=4.34s sweeps=18091
+N=  24 sa         seed=8 theta=43.69076711 succ=True t=4.33s sweeps=18089
+N=  24 sa         seed=9 theta=43.69076711 succ=True t=4.29s sweeps=18089
+N=  25 lse        seed=0 theta=41.62508935 succ=False t=2.16s sweeps=20000
+N=  25 lse        seed=1 theta=41.63446126 succ=True t=2.15s sweeps=20000
+N=  25 lse        seed=2 theta=41.62508935 succ=False t=2.28s sweeps=20000
+N=  25 lse        seed=3 theta=41.60447135 succ=False t=2.32s sweeps=20000
+N=  25 lse        seed=4 theta=41.63446126 succ=True t=2.24s sweeps=20000
+N=  25 lse        seed=5 theta=41.63446126 succ=True t=2.19s sweeps=20000
+N=  25 lse        seed=6 theta=41.62988479 succ=False t=2.18s sweeps=20000
+N=  25 lse        seed=7 theta=41.63446126 succ=True t=2.33s sweeps=20000
+N=  25 lse        seed=8 theta=41.62508935 succ=False t=2.13s sweeps=20000
+N=  25 lse        seed=9 theta=41.63446126 succ=True t=2.26s sweeps=20000
+N=  25 rgd        seed=0 theta=41.49202961 succ=False t=0.43s sweeps=20000
+N=  25 rgd        seed=1 theta=41.51559547 succ=False t=0.41s sweeps=20000
+N=  25 rgd        seed=2 theta=41.62508935 succ=False t=0.44s sweeps=20000
+N=  25 rgd        seed=3 theta=41.42604786 succ=False t=0.46s sweeps=20000
+N=  25 rgd        seed=4 theta=41.57801251 succ=False t=0.43s sweeps=20000
+N=  25 rgd        seed=5 theta=41.56230902 succ=False t=0.43s sweeps=20000
+N=  25 rgd        seed=6 theta=41.44801929 succ=False t=0.42s sweeps=20000
+N=  25 rgd        seed=7 theta=41.32242657 succ=False t=0.43s sweeps=20000
+N=  25 rgd        seed=8 theta=41.51173660 succ=False t=0.44s sweeps=20000
+N=  25 rgd        seed=9 theta=41.52400439 succ=False t=0.43s sweeps=20000
+N=  25 riesz      seed=0 theta=41.63446126 succ=True t=7.18s sweeps=20000
+N=  25 riesz      seed=1 theta=41.63446126 succ=True t=7.23s sweeps=20000
+N=  25 riesz      seed=2 theta=41.63446126 succ=True t=7.14s sweeps=20000
+N=  25 riesz      seed=3 theta=41.63446126 succ=True t=7.14s sweeps=20000
+N=  25 riesz      seed=4 theta=41.63446126 succ=True t=7.03s sweeps=20000
+N=  25 riesz      seed=5 theta=41.63446126 succ=True t=7.10s sweeps=20000
+N=  25 riesz      seed=6 theta=41.63446126 succ=True t=7.20s sweeps=20000
+N=  25 riesz      seed=7 theta=41.63446126 succ=True t=7.17s sweeps=20000
+N=  25 riesz      seed=8 theta=41.63446126 succ=True t=7.20s sweeps=20000
+N=  25 riesz      seed=9 theta=41.63446126 succ=True t=7.28s sweeps=20000
+N=  25 slsqp      seed=0 theta=41.63446126 succ=True t=22.15s sweeps=20000
+N=  25 slsqp      seed=1 theta=41.63446126 succ=True t=21.58s sweeps=20000
+N=  25 slsqp      seed=2 theta=41.62988479 succ=False t=22.41s sweeps=20000
+N=  25 slsqp      seed=3 theta=41.62988479 succ=False t=22.32s sweeps=20000
+N=  25 slsqp      seed=4 theta=41.63446126 succ=True t=21.61s sweeps=20000
+N=  25 slsqp      seed=5 theta=41.63446126 succ=True t=22.51s sweeps=20000
+N=  25 slsqp      seed=6 theta=41.62988479 succ=False t=22.14s sweeps=20000
+N=  25 slsqp      seed=7 theta=41.63446126 succ=True t=21.19s sweeps=20000
+N=  25 slsqp      seed=8 theta=41.62336326 succ=False t=20.89s sweeps=20000
+N=  25 slsqp      seed=9 theta=41.63446126 succ=True t=20.96s sweeps=20000
+N=  25 bh         seed=0 theta=41.62988479 succ=False t=2.40s sweeps=20000
+N=  25 bh         seed=1 theta=41.63446126 succ=True t=2.36s sweeps=20000
+N=  25 bh         seed=2 theta=41.62508935 succ=False t=2.31s sweeps=20000
+N=  25 bh         seed=3 theta=41.60447135 succ=False t=2.43s sweeps=20000
+N=  25 bh         seed=4 theta=41.62988479 succ=False t=2.40s sweeps=20000
+N=  25 bh         seed=5 theta=41.63446126 succ=True t=2.09s sweeps=20000
+N=  25 bh         seed=6 theta=41.62508935 succ=False t=2.32s sweeps=20000
+N=  25 bh         seed=7 theta=41.62988479 succ=False t=2.29s sweeps=20000
+N=  25 bh         seed=8 theta=41.63446126 succ=True t=2.31s sweeps=20000
+N=  25 bh         seed=9 theta=41.63446126 succ=True t=2.22s sweeps=20000
+N=  25 sa         seed=0 theta=41.60609920 succ=False t=4.67s sweeps=18095
+N=  25 sa         seed=1 theta=41.53609423 succ=False t=4.71s sweeps=18097
+N=  25 sa         seed=2 theta=41.60285577 succ=False t=4.73s sweeps=18095
+N=  25 sa         seed=3 theta=41.55267209 succ=False t=4.74s sweeps=18103
+N=  25 sa         seed=4 theta=41.55504752 succ=False t=4.68s sweeps=18097
+N=  25 sa         seed=5 theta=41.55472191 succ=False t=4.67s sweeps=18101
+N=  25 sa         seed=6 theta=41.62508935 succ=False t=4.49s sweeps=18095
+N=  25 sa         seed=7 theta=41.62988479 succ=False t=4.56s sweeps=18101
+N=  25 sa         seed=8 theta=41.62988479 succ=False t=4.52s sweeps=18101
+N=  25 sa         seed=9 theta=41.46042807 succ=False t=4.59s sweeps=18089
+N=  26 lse        seed=0 theta=41.03766161 succ=True t=2.55s sweeps=20000
+N=  26 lse        seed=1 theta=41.03474115 succ=False t=2.62s sweeps=20000
+N=  26 lse        seed=2 theta=41.03766161 succ=True t=2.45s sweeps=20000
+N=  26 lse        seed=3 theta=41.03766161 succ=True t=2.54s sweeps=20000
+N=  26 lse        seed=4 theta=41.03474115 succ=False t=2.59s sweeps=20000
+N=  26 lse        seed=5 theta=41.03766161 succ=True t=2.59s sweeps=20000
+N=  26 lse        seed=6 theta=41.03474115 succ=False t=2.70s sweeps=20000
+N=  26 lse        seed=7 theta=41.03766161 succ=True t=2.56s sweeps=20000
+N=  26 lse        seed=8 theta=41.03766161 succ=True t=2.50s sweeps=20000
+N=  26 lse        seed=9 theta=41.03766161 succ=True t=2.45s sweeps=20000
+N=  26 rgd        seed=0 theta=40.87396385 succ=False t=0.45s sweeps=20000
+N=  26 rgd        seed=1 theta=40.89376790 succ=False t=0.44s sweeps=20000
+N=  26 rgd        seed=2 theta=41.03474115 succ=False t=0.43s sweeps=20000
+N=  26 rgd        seed=3 theta=41.03475671 succ=False t=0.45s sweeps=20000
+N=  26 rgd        seed=4 theta=41.00498919 succ=False t=0.43s sweeps=20000
+N=  26 rgd        seed=5 theta=40.87017789 succ=False t=0.42s sweeps=20000
+N=  26 rgd        seed=6 theta=40.92640973 succ=False t=0.43s sweeps=20000
+N=  26 rgd        seed=7 theta=41.03474115 succ=False t=0.43s sweeps=20000
+N=  26 rgd        seed=8 theta=40.80143747 succ=False t=0.43s sweeps=20000
+N=  26 rgd        seed=9 theta=41.03475671 succ=False t=0.47s sweeps=20000
+N=  26 riesz      seed=0 theta=40.84469940 succ=False t=6.53s sweeps=20000
+N=  26 riesz      seed=1 theta=40.84469940 succ=False t=6.50s sweeps=20000
+N=  26 riesz      seed=2 theta=40.84469940 succ=False t=6.67s sweeps=20000
+N=  26 riesz      seed=3 theta=40.84469940 succ=False t=6.48s sweeps=20000
+N=  26 riesz      seed=4 theta=40.84469940 succ=False t=6.46s sweeps=20000
+N=  26 riesz      seed=5 theta=40.84469940 succ=False t=6.63s sweeps=20000
+N=  26 riesz      seed=6 theta=40.80890889 succ=False t=6.52s sweeps=20000
+N=  26 riesz      seed=7 theta=40.80890889 succ=False t=6.82s sweeps=20000
+N=  26 riesz      seed=8 theta=40.80890889 succ=False t=6.67s sweeps=20000
+N=  26 riesz      seed=9 theta=40.80890889 succ=False t=6.58s sweeps=20000
+N=  26 slsqp      seed=0 theta=41.03766161 succ=True t=23.27s sweeps=20000
+N=  26 slsqp      seed=1 theta=41.03766161 succ=True t=24.09s sweeps=20000
+N=  26 slsqp      seed=2 theta=41.03766161 succ=True t=24.29s sweeps=20000
+N=  26 slsqp      seed=3 theta=41.03766161 succ=True t=23.79s sweeps=20000
+N=  26 slsqp      seed=4 theta=41.03766161 succ=True t=24.48s sweeps=20000
+N=  26 slsqp      seed=5 theta=41.03766161 succ=True t=25.01s sweeps=20000
+N=  26 slsqp      seed=6 theta=41.03766161 succ=True t=23.08s sweeps=20000
+N=  26 slsqp      seed=7 theta=41.03766161 succ=True t=24.88s sweeps=20000
+N=  26 slsqp      seed=8 theta=41.03766161 succ=True t=24.12s sweeps=20000
+N=  26 slsqp      seed=9 theta=41.03766161 succ=True t=23.74s sweeps=20000
+N=  26 bh         seed=0 theta=41.03766161 succ=True t=2.78s sweeps=20000
+N=  26 bh         seed=1 theta=41.03766161 succ=True t=2.78s sweeps=20000
+N=  26 bh         seed=2 theta=41.03766161 succ=True t=2.80s sweeps=20000
+N=  26 bh         seed=3 theta=41.03766161 succ=True t=2.86s sweeps=20000
+N=  26 bh         seed=4 theta=41.03766161 succ=True t=2.75s sweeps=20000
+N=  26 bh         seed=5 theta=41.03766161 succ=True t=2.62s sweeps=20000
+N=  26 bh         seed=6 theta=41.03766161 succ=True t=2.67s sweeps=20000
+N=  26 bh         seed=7 theta=41.03766161 succ=True t=2.73s sweeps=20000
+N=  26 bh         seed=8 theta=41.03766161 succ=True t=2.84s sweeps=20000
+N=  26 bh         seed=9 theta=41.03474115 succ=False t=2.70s sweeps=20000
+N=  26 sa         seed=0 theta=40.93249822 succ=False t=4.87s sweeps=18097
+N=  26 sa         seed=1 theta=40.88148313 succ=False t=4.93s sweeps=18107
+N=  26 sa         seed=2 theta=41.03351106 succ=False t=4.92s sweeps=18095
+N=  26 sa         seed=3 theta=41.03227280 succ=False t=4.82s sweeps=18101
+N=  26 sa         seed=4 theta=40.88837588 succ=False t=4.85s sweeps=18089
+N=  26 sa         seed=5 theta=41.03475671 succ=False t=4.94s sweeps=18103
+N=  26 sa         seed=6 theta=40.93138031 succ=False t=4.70s sweeps=18097
+N=  26 sa         seed=7 theta=40.84715360 succ=False t=4.74s sweeps=18091
+N=  26 sa         seed=8 theta=40.86457020 succ=False t=4.63s sweeps=18095
+N=  26 sa         seed=9 theta=40.90611014 succ=False t=4.60s sweeps=18095
+N=  27 lse        seed=0 theta=40.67760069 succ=True t=2.50s sweeps=20000
+N=  27 lse        seed=1 theta=40.67760069 succ=True t=2.48s sweeps=20000
+N=  27 lse        seed=2 theta=40.67760069 succ=True t=2.41s sweeps=20000
+N=  27 lse        seed=3 theta=40.67760069 succ=True t=2.50s sweeps=20000
+N=  27 lse        seed=4 theta=40.67760069 succ=True t=2.61s sweeps=20000
+N=  27 lse        seed=5 theta=40.67760069 succ=True t=2.50s sweeps=20000
+N=  27 lse        seed=6 theta=40.67760069 succ=True t=2.48s sweeps=20000
+N=  27 lse        seed=7 theta=40.67760069 succ=True t=2.56s sweeps=20000
+N=  27 lse        seed=8 theta=40.67760069 succ=True t=2.39s sweeps=20000
+N=  27 lse        seed=9 theta=40.67760069 succ=True t=2.33s sweeps=20000
+N=  27 rgd        seed=0 theta=40.59493891 succ=False t=0.43s sweeps=20000
+N=  27 rgd        seed=1 theta=40.59493891 succ=False t=0.44s sweeps=20000
+N=  27 rgd        seed=2 theta=40.59493891 succ=False t=0.48s sweeps=20000
+N=  27 rgd        seed=3 theta=40.59493891 succ=False t=0.44s sweeps=20000
+N=  27 rgd        seed=4 theta=40.67760069 succ=True t=0.45s sweeps=20000
+N=  27 rgd        seed=5 theta=40.59493891 succ=False t=0.45s sweeps=20000
+N=  27 rgd        seed=6 theta=40.59493891 succ=False t=0.43s sweeps=20000
+N=  27 rgd        seed=7 theta=40.67760069 succ=True t=0.45s sweeps=20000
+N=  27 rgd        seed=8 theta=40.59493891 succ=False t=0.46s sweeps=20000
+N=  27 rgd        seed=9 theta=40.47847409 succ=False t=0.43s sweeps=20000
+N=  27 riesz      seed=0 theta=40.67760069 succ=True t=7.53s sweeps=20000
+N=  27 riesz      seed=1 theta=40.67760069 succ=True t=7.32s sweeps=20000
+N=  27 riesz      seed=2 theta=40.67760069 succ=True t=7.50s sweeps=20000
+N=  27 riesz      seed=3 theta=40.67760069 succ=True t=7.39s sweeps=20000
+N=  27 riesz      seed=4 theta=40.67760069 succ=True t=7.37s sweeps=20000
+N=  27 riesz      seed=5 theta=40.67760069 succ=True t=7.35s sweeps=20000
+N=  27 riesz      seed=6 theta=40.67760069 succ=True t=7.42s sweeps=20000
+N=  27 riesz      seed=7 theta=40.67760069 succ=True t=7.42s sweeps=20000
+N=  27 riesz      seed=8 theta=40.67760069 succ=True t=7.44s sweeps=20000
+N=  27 riesz      seed=9 theta=40.67760069 succ=True t=7.46s sweeps=20000
+N=  27 slsqp      seed=0 theta=40.67760069 succ=True t=27.04s sweeps=20000
+N=  27 slsqp      seed=1 theta=40.67760069 succ=True t=27.03s sweeps=20000
+N=  27 slsqp      seed=2 theta=40.67760069 succ=True t=25.95s sweeps=20000
+N=  27 slsqp      seed=3 theta=40.67760069 succ=True t=26.90s sweeps=20000
+N=  27 slsqp      seed=4 theta=40.67760069 succ=True t=27.04s sweeps=20000
+N=  27 slsqp      seed=5 theta=40.67760069 succ=True t=26.91s sweeps=20000
+N=  27 slsqp      seed=6 theta=40.67760069 succ=True t=26.96s sweeps=20000
+N=  27 slsqp      seed=7 theta=40.67760069 succ=True t=27.38s sweeps=20000
+N=  27 slsqp      seed=8 theta=40.67760069 succ=True t=27.06s sweeps=20000
+N=  27 slsqp      seed=9 theta=40.67760069 succ=True t=26.25s sweeps=20000
+N=  27 bh         seed=0 theta=40.67760069 succ=True t=2.67s sweeps=20000
+N=  27 bh         seed=1 theta=40.67760069 succ=True t=2.79s sweeps=20000
+N=  27 bh         seed=2 theta=40.67760069 succ=True t=2.63s sweeps=20000
+N=  27 bh         seed=3 theta=40.67760069 succ=True t=2.63s sweeps=20000
+N=  27 bh         seed=4 theta=40.67760069 succ=True t=2.68s sweeps=20000
+N=  27 bh         seed=5 theta=40.67760069 succ=True t=2.64s sweeps=20000
+N=  27 bh         seed=6 theta=40.67760069 succ=True t=2.57s sweeps=20000
+N=  27 bh         seed=7 theta=40.67760069 succ=True t=2.64s sweeps=20000
+N=  27 bh         seed=8 theta=40.67760069 succ=True t=2.63s sweeps=20000
+N=  27 bh         seed=9 theta=40.67760069 succ=True t=2.68s sweeps=20000
+N=  27 sa         seed=0 theta=40.67760069 succ=True t=5.09s sweeps=18097
+N=  27 sa         seed=1 theta=40.59493891 succ=False t=5.08s sweeps=18095
+N=  27 sa         seed=2 theta=40.67760069 succ=True t=5.00s sweeps=18097
+N=  27 sa         seed=3 theta=40.59493891 succ=False t=5.00s sweeps=18091
+N=  27 sa         seed=4 theta=40.59493891 succ=False t=5.03s sweeps=18091
+N=  27 sa         seed=5 theta=40.59493891 succ=False t=5.06s sweeps=18095
+N=  27 sa         seed=6 theta=40.67760069 succ=True t=4.98s sweeps=18097
+N=  27 sa         seed=7 theta=40.67760069 succ=True t=4.95s sweeps=18103
+N=  27 sa         seed=8 theta=40.59493891 succ=False t=4.80s sweeps=18095
+N=  27 sa         seed=9 theta=40.59493891 succ=False t=4.87s sweeps=18091
+N=  28 lse        seed=0 theta=39.35514357 succ=True t=2.46s sweeps=20000
+N=  28 lse        seed=1 theta=39.35514357 succ=True t=2.66s sweeps=20000
+N=  28 lse        seed=2 theta=39.35514357 succ=True t=2.34s sweeps=20000
+N=  28 lse        seed=3 theta=39.34645087 succ=False t=2.45s sweeps=20000
+N=  28 lse        seed=4 theta=39.34645087 succ=False t=2.50s sweeps=20000
+N=  28 lse        seed=5 theta=39.34645087 succ=False t=2.39s sweeps=20000
+N=  28 lse        seed=6 theta=39.34645087 succ=False t=2.66s sweeps=20000
+N=  28 lse        seed=7 theta=39.35514357 succ=True t=2.41s sweeps=20000
+N=  28 lse        seed=8 theta=39.35514357 succ=True t=2.43s sweeps=20000
+N=  28 lse        seed=9 theta=39.35514357 succ=True t=2.43s sweeps=20000
+N=  28 rgd        seed=0 theta=39.28585288 succ=False t=0.43s sweeps=20000
+N=  28 rgd        seed=1 theta=39.25537076 succ=False t=0.47s sweeps=20000
+N=  28 rgd        seed=2 theta=38.99672967 succ=False t=0.50s sweeps=20000
+N=  28 rgd        seed=3 theta=39.29025597 succ=False t=0.47s sweeps=20000
+N=  28 rgd        seed=4 theta=39.27333578 succ=False t=0.45s sweeps=20000
+N=  28 rgd        seed=5 theta=39.32178971 succ=False t=0.47s sweeps=20000
+N=  28 rgd        seed=6 theta=39.31773563 succ=False t=0.47s sweeps=20000
+N=  28 rgd        seed=7 theta=39.28369080 succ=False t=0.48s sweeps=20000
+N=  28 rgd        seed=8 theta=39.28437657 succ=False t=0.47s sweeps=20000
+N=  28 rgd        seed=9 theta=39.28119406 succ=False t=0.44s sweeps=20000
+N=  28 riesz      seed=0 theta=39.13142671 succ=False t=7.13s sweeps=20000
+N=  28 riesz      seed=1 theta=39.13142671 succ=False t=7.15s sweeps=20000
+N=  28 riesz      seed=2 theta=39.13142671 succ=False t=7.15s sweeps=20000
+N=  28 riesz      seed=3 theta=39.13142671 succ=False t=7.16s sweeps=20000
+N=  28 riesz      seed=4 theta=39.13142671 succ=False t=7.20s sweeps=20000
+N=  28 riesz      seed=5 theta=39.13142671 succ=False t=7.10s sweeps=20000
+N=  28 riesz      seed=6 theta=39.13142671 succ=False t=7.15s sweeps=20000
+N=  28 riesz      seed=7 theta=39.13142671 succ=False t=7.12s sweeps=20000
+N=  28 riesz      seed=8 theta=39.13142671 succ=False t=7.12s sweeps=20000
+N=  28 riesz      seed=9 theta=39.13142671 succ=False t=7.25s sweeps=20000
+N=  28 slsqp      seed=0 theta=39.35514357 succ=True t=31.13s sweeps=20000
+N=  28 slsqp      seed=1 theta=39.35514357 succ=True t=31.45s sweeps=20000
+N=  28 slsqp      seed=2 theta=39.35514357 succ=True t=31.73s sweeps=20000
+N=  28 slsqp      seed=3 theta=39.35514357 succ=True t=30.60s sweeps=20000
+N=  28 slsqp      seed=4 theta=39.35514357 succ=True t=31.50s sweeps=20000
+N=  28 slsqp      seed=5 theta=39.35514357 succ=True t=30.39s sweeps=20000
+N=  28 slsqp      seed=6 theta=39.35514357 succ=True t=30.40s sweeps=20000
+N=  28 slsqp      seed=7 theta=39.35514357 succ=True t=30.11s sweeps=20000
+N=  28 slsqp      seed=8 theta=39.35514357 succ=True t=31.27s sweeps=20000
+N=  28 slsqp      seed=9 theta=39.35514357 succ=True t=26.91s sweeps=20000
+N=  28 bh         seed=0 theta=39.35514357 succ=True t=2.79s sweeps=20000
+N=  28 bh         seed=1 theta=39.34645087 succ=False t=2.74s sweeps=20000
+N=  28 bh         seed=2 theta=39.34645087 succ=False t=2.61s sweeps=20000
+N=  28 bh         seed=3 theta=39.34645087 succ=False t=2.50s sweeps=20000
+N=  28 bh         seed=4 theta=39.34645087 succ=False t=2.76s sweeps=20000
+N=  28 bh         seed=5 theta=39.34645087 succ=False t=2.73s sweeps=20000
+N=  28 bh         seed=6 theta=39.34645087 succ=False t=2.73s sweeps=20000
+N=  28 bh         seed=7 theta=39.35514357 succ=True t=2.63s sweeps=20000
+N=  28 bh         seed=8 theta=39.35514357 succ=True t=2.73s sweeps=20000
+N=  28 bh         seed=9 theta=39.35514357 succ=True t=2.81s sweeps=20000
+N=  28 sa         seed=0 theta=39.32552079 succ=False t=5.22s sweeps=18091
+N=  28 sa         seed=1 theta=39.25971378 succ=False t=5.36s sweeps=18097
+N=  28 sa         seed=2 theta=39.33162286 succ=False t=5.21s sweeps=18091
+N=  28 sa         seed=3 theta=39.32609226 succ=False t=5.18s sweeps=18091
+N=  28 sa         seed=4 theta=39.33810241 succ=False t=5.18s sweeps=18091
+N=  28 sa         seed=5 theta=39.33244383 succ=False t=5.28s sweeps=18091
+N=  28 sa         seed=6 theta=39.26820002 succ=False t=5.29s sweeps=18095
+N=  28 sa         seed=7 theta=39.29479673 succ=False t=5.19s sweeps=18097
+N=  28 sa         seed=8 theta=39.30979785 succ=False t=5.06s sweeps=18097
+N=  28 sa         seed=9 theta=39.32609484 succ=False t=5.04s sweeps=18091
+N=  29 lse        seed=0 theta=38.71365119 succ=True t=2.59s sweeps=20000
+N=  29 lse        seed=1 theta=38.71365119 succ=True t=2.82s sweeps=20000
+N=  29 lse        seed=2 theta=38.71365119 succ=True t=2.68s sweeps=20000
+N=  29 lse        seed=3 theta=38.71365119 succ=True t=2.73s sweeps=20000
+N=  29 lse        seed=4 theta=38.71365119 succ=True t=2.62s sweeps=20000
+N=  29 lse        seed=5 theta=38.71365119 succ=True t=2.76s sweeps=20000
+N=  29 lse        seed=6 theta=38.71365119 succ=True t=2.64s sweeps=20000
+N=  29 lse        seed=7 theta=38.71365119 succ=True t=2.75s sweeps=20000
+N=  29 lse        seed=8 theta=38.71365119 succ=True t=2.69s sweeps=20000
+N=  29 lse        seed=9 theta=38.71365119 succ=True t=2.67s sweeps=20000
+N=  29 rgd        seed=0 theta=38.57934548 succ=False t=0.46s sweeps=20000
+N=  29 rgd        seed=1 theta=38.67425720 succ=False t=0.47s sweeps=20000
+N=  29 rgd        seed=2 theta=38.71334403 succ=False t=0.46s sweeps=20000
+N=  29 rgd        seed=3 theta=38.67586426 succ=False t=0.45s sweeps=20000
+N=  29 rgd        seed=4 theta=38.60055950 succ=False t=0.46s sweeps=20000
+N=  29 rgd        seed=5 theta=38.67708195 succ=False t=0.45s sweeps=20000
+N=  29 rgd        seed=6 theta=38.71365119 succ=True t=0.45s sweeps=20000
+N=  29 rgd        seed=7 theta=38.57547838 succ=False t=0.43s sweeps=20000
+N=  29 rgd        seed=8 theta=38.60591446 succ=False t=0.47s sweeps=20000
+N=  29 rgd        seed=9 theta=38.54737517 succ=False t=0.46s sweeps=20000
+N=  29 riesz      seed=0 theta=38.59929665 succ=False t=7.76s sweeps=20000
+N=  29 riesz      seed=1 theta=38.59929665 succ=False t=7.30s sweeps=20000
+N=  29 riesz      seed=2 theta=38.59929665 succ=False t=7.53s sweeps=20000
+N=  29 riesz      seed=3 theta=38.59929665 succ=False t=7.59s sweeps=20000
+N=  29 riesz      seed=4 theta=38.59929665 succ=False t=7.39s sweeps=20000
+N=  29 riesz      seed=5 theta=38.59929665 succ=False t=7.67s sweeps=20000
+N=  29 riesz      seed=6 theta=38.59929665 succ=False t=7.50s sweeps=20000
+N=  29 riesz      seed=7 theta=38.59929665 succ=False t=7.56s sweeps=20000
+N=  29 riesz      seed=8 theta=38.59929665 succ=False t=7.39s sweeps=20000
+N=  29 riesz      seed=9 theta=38.59929665 succ=False t=7.56s sweeps=20000
+N=  29 slsqp      seed=0 theta=38.71365119 succ=True t=31.78s sweeps=20000
+N=  29 slsqp      seed=1 theta=38.71365119 succ=True t=32.62s sweeps=20000
+N=  29 slsqp      seed=2 theta=38.71365119 succ=True t=34.36s sweeps=20000
+N=  29 slsqp      seed=3 theta=38.71365119 succ=True t=31.51s sweeps=20000
+N=  29 slsqp      seed=4 theta=38.71365119 succ=True t=33.69s sweeps=20000
+N=  29 slsqp      seed=5 theta=38.71365119 succ=True t=30.93s sweeps=20000
+N=  29 slsqp      seed=6 theta=38.71365119 succ=True t=34.27s sweeps=20000
+N=  29 slsqp      seed=7 theta=38.71365119 succ=True t=35.20s sweeps=20000
+N=  29 slsqp      seed=8 theta=38.71365119 succ=True t=33.74s sweeps=20000
+N=  29 slsqp      seed=9 theta=38.71365119 succ=True t=31.72s sweeps=20000
+N=  29 bh         seed=0 theta=38.71365119 succ=True t=2.86s sweeps=20000
+N=  29 bh         seed=1 theta=38.71365119 succ=True t=3.02s sweeps=20000
+N=  29 bh         seed=2 theta=38.71365119 succ=True t=3.03s sweeps=20000
+N=  29 bh         seed=3 theta=38.71365119 succ=True t=3.15s sweeps=20000
+N=  29 bh         seed=4 theta=38.71365119 succ=True t=3.08s sweeps=20000
+N=  29 bh         seed=5 theta=38.71365119 succ=True t=3.05s sweeps=20000
+N=  29 bh         seed=6 theta=38.71365119 succ=True t=3.07s sweeps=20000
+N=  29 bh         seed=7 theta=38.71365119 succ=True t=2.83s sweeps=20000
+N=  29 bh         seed=8 theta=38.71365119 succ=True t=2.87s sweeps=20000
+N=  29 bh         seed=9 theta=38.71365119 succ=True t=2.85s sweeps=20000
+N=  29 sa         seed=0 theta=38.70634250 succ=False t=5.35s sweeps=18091
+N=  29 sa         seed=1 theta=38.61845433 succ=False t=5.41s sweeps=18097
+N=  29 sa         seed=2 theta=38.69850707 succ=False t=5.37s sweeps=18091
+N=  29 sa         seed=3 theta=38.70937744 succ=False t=5.39s sweeps=18101
+N=  29 sa         seed=4 theta=38.70739214 succ=False t=5.31s sweeps=18091
+N=  29 sa         seed=5 theta=38.71365119 succ=True t=5.30s sweeps=18091
+N=  29 sa         seed=6 theta=38.63785425 succ=False t=5.43s sweeps=18095
+N=  29 sa         seed=7 theta=38.66482909 succ=False t=5.31s sweeps=18089
+N=  29 sa         seed=8 theta=38.64355313 succ=False t=5.16s sweeps=18091
+N=  29 sa         seed=9 theta=38.67396522 succ=False t=5.23s sweeps=18091
+N=  30 lse        seed=0 theta=38.59711595 succ=True t=2.94s sweeps=20000
+N=  30 lse        seed=1 theta=38.59711595 succ=True t=2.88s sweeps=20000
+N=  30 lse        seed=2 theta=38.59711595 succ=True t=2.78s sweeps=20000
+N=  30 lse        seed=3 theta=38.59711595 succ=True t=2.94s sweeps=20000
+N=  30 lse        seed=4 theta=38.59711595 succ=True t=2.85s sweeps=20000
+N=  30 lse        seed=5 theta=38.59711595 succ=True t=2.81s sweeps=20000
+N=  30 lse        seed=6 theta=38.59711595 succ=True t=2.91s sweeps=20000
+N=  30 lse        seed=7 theta=38.59711595 succ=True t=2.82s sweeps=20000
+N=  30 lse        seed=8 theta=38.59711595 succ=True t=2.92s sweeps=20000
+N=  30 lse        seed=9 theta=38.59711595 succ=True t=2.73s sweeps=20000
+N=  30 rgd        seed=0 theta=38.59711595 succ=True t=0.54s sweeps=20000
+N=  30 rgd        seed=1 theta=38.59711595 succ=True t=0.49s sweeps=20000
+N=  30 rgd        seed=2 theta=38.59711595 succ=True t=0.47s sweeps=20000
+N=  30 rgd        seed=3 theta=38.59711595 succ=True t=0.49s sweeps=20000
+N=  30 rgd        seed=4 theta=38.29705180 succ=False t=0.50s sweeps=20000
+N=  30 rgd        seed=5 theta=38.41542318 succ=False t=0.46s sweeps=20000
+N=  30 rgd        seed=6 theta=38.59711595 succ=True t=0.49s sweeps=20000
+N=  30 rgd        seed=7 theta=37.85893295 succ=False t=0.46s sweeps=20000
+N=  30 rgd        seed=8 theta=38.59711595 succ=True t=0.53s sweeps=20000
+N=  30 rgd        seed=9 theta=38.59711595 succ=True t=0.53s sweeps=20000
+N=  30 riesz      seed=0 theta=38.59711595 succ=True t=7.30s sweeps=20000
+N=  30 riesz      seed=1 theta=38.59711595 succ=True t=7.32s sweeps=20000
+N=  30 riesz      seed=2 theta=38.59711595 succ=True t=7.36s sweeps=20000
+N=  30 riesz      seed=3 theta=38.59711595 succ=True t=7.43s sweeps=20000
+N=  30 riesz      seed=4 theta=38.59711595 succ=True t=7.42s sweeps=20000
+N=  30 riesz      seed=5 theta=38.59711595 succ=True t=7.35s sweeps=20000
+N=  30 riesz      seed=6 theta=38.59711595 succ=True t=7.35s sweeps=20000
+N=  30 riesz      seed=7 theta=38.59711595 succ=True t=7.32s sweeps=20000
+N=  30 riesz      seed=8 theta=38.59711595 succ=True t=7.46s sweeps=20000
+N=  30 riesz      seed=9 theta=38.59711595 succ=True t=7.39s sweeps=20000
+N=  30 slsqp      seed=0 theta=38.59711595 succ=True t=38.62s sweeps=20000
+N=  30 slsqp      seed=1 theta=38.59711595 succ=True t=38.09s sweeps=20000
+N=  30 slsqp      seed=2 theta=38.59711595 succ=True t=38.62s sweeps=20000
+N=  30 slsqp      seed=3 theta=38.59711595 succ=True t=38.64s sweeps=20000
+N=  30 slsqp      seed=4 theta=38.59711595 succ=True t=38.90s sweeps=20000
+N=  30 slsqp      seed=5 theta=38.59711595 succ=True t=38.59s sweeps=20000
+N=  30 slsqp      seed=6 theta=38.59711595 succ=True t=38.73s sweeps=20000
+N=  30 slsqp      seed=7 theta=38.59711595 succ=True t=39.35s sweeps=20000
+N=  30 slsqp      seed=8 theta=38.59711595 succ=True t=39.26s sweeps=20000
+N=  30 slsqp      seed=9 theta=38.59711595 succ=True t=38.91s sweeps=20000
+N=  30 bh         seed=0 theta=38.59711595 succ=True t=3.01s sweeps=20000
+N=  30 bh         seed=1 theta=38.59711595 succ=True t=2.94s sweeps=20000
+N=  30 bh         seed=2 theta=38.59711595 succ=True t=2.94s sweeps=20000
+N=  30 bh         seed=3 theta=38.59711595 succ=True t=3.09s sweeps=20000
+N=  30 bh         seed=4 theta=38.59711595 succ=True t=3.02s sweeps=20000
+N=  30 bh         seed=5 theta=38.59711595 succ=True t=3.05s sweeps=20000
+N=  30 bh         seed=6 theta=38.59711595 succ=True t=2.94s sweeps=20000
+N=  30 bh         seed=7 theta=38.59711595 succ=True t=3.15s sweeps=20000
+N=  30 bh         seed=8 theta=38.59711595 succ=True t=3.01s sweeps=20000
+N=  30 bh         seed=9 theta=38.59711595 succ=True t=2.97s sweeps=20000
+N=  30 sa         seed=0 theta=38.59711595 succ=True t=5.55s sweeps=18085
+N=  30 sa         seed=1 theta=38.59711595 succ=True t=5.62s sweeps=18089
+N=  30 sa         seed=2 theta=38.59711595 succ=True t=5.57s sweeps=18089
+N=  30 sa         seed=3 theta=38.59711595 succ=True t=5.53s sweeps=18089
+N=  30 sa         seed=4 theta=38.59711595 succ=True t=5.54s sweeps=18089
+N=  30 sa         seed=5 theta=38.59711595 succ=True t=5.63s sweeps=18089
+N=  30 sa         seed=6 theta=38.59711595 succ=True t=5.67s sweeps=18085
+N=  30 sa         seed=7 theta=38.59711595 succ=True t=5.69s sweeps=18085
+N=  30 sa         seed=8 theta=38.59711595 succ=True t=5.61s sweeps=18089
+N=  30 sa         seed=9 theta=38.59711595 succ=True t=5.64s sweeps=18089
+N=  31 lse        seed=0 theta=37.70982914 succ=True t=2.24s sweeps=20000
+N=  31 lse        seed=1 theta=37.70982914 succ=True t=2.32s sweeps=20000
+N=  31 lse        seed=2 theta=37.70982914 succ=True t=2.60s sweeps=20000
+N=  31 lse        seed=3 theta=37.70982914 succ=True t=2.34s sweeps=20000
+N=  31 lse        seed=4 theta=37.70982914 succ=True t=2.49s sweeps=20000
+N=  31 lse        seed=5 theta=37.70982914 succ=True t=2.18s sweeps=20000
+N=  31 lse        seed=6 theta=37.70982914 succ=True t=2.32s sweeps=20000
+N=  31 lse        seed=7 theta=37.70982914 succ=True t=2.58s sweeps=20000
+N=  31 lse        seed=8 theta=37.70982914 succ=True t=2.42s sweeps=20000
+N=  31 lse        seed=9 theta=37.70982914 succ=True t=2.19s sweeps=20000
+N=  31 rgd        seed=0 theta=37.68900706 succ=False t=0.49s sweeps=20000
+N=  31 rgd        seed=1 theta=37.46460588 succ=False t=0.49s sweeps=20000
+N=  31 rgd        seed=2 theta=37.63585219 succ=False t=0.51s sweeps=20000
+N=  31 rgd        seed=3 theta=37.68900706 succ=False t=0.47s sweeps=20000
+N=  31 rgd        seed=4 theta=37.68645603 succ=False t=0.51s sweeps=20000
+N=  31 rgd        seed=5 theta=37.70974493 succ=False t=0.47s sweeps=20000
+N=  31 rgd        seed=6 theta=37.68547474 succ=False t=0.46s sweeps=20000
+N=  31 rgd        seed=7 theta=37.68900706 succ=False t=0.50s sweeps=20000
+N=  31 rgd        seed=8 theta=37.62245234 succ=False t=0.46s sweeps=20000
+N=  31 rgd        seed=9 theta=37.68645603 succ=False t=0.54s sweeps=20000
+N=  31 riesz      seed=0 theta=37.56602549 succ=False t=7.80s sweeps=20000
+N=  31 riesz      seed=1 theta=37.56602549 succ=False t=8.09s sweeps=20000
+N=  31 riesz      seed=2 theta=37.56602549 succ=False t=8.07s sweeps=20000
+N=  31 riesz      seed=3 theta=37.56602549 succ=False t=8.02s sweeps=20000
+N=  31 riesz      seed=4 theta=37.56602549 succ=False t=7.94s sweeps=20000
+N=  31 riesz      seed=5 theta=37.56602549 succ=False t=7.79s sweeps=20000
+N=  31 riesz      seed=6 theta=37.56602549 succ=False t=7.87s sweeps=20000
+N=  31 riesz      seed=7 theta=37.56602549 succ=False t=7.95s sweeps=20000
+N=  31 riesz      seed=8 theta=37.56602549 succ=False t=7.85s sweeps=20000
+N=  31 riesz      seed=9 theta=37.56602549 succ=False t=7.85s sweeps=20000
+N=  31 slsqp      seed=0 theta=37.70982914 succ=True t=40.95s sweeps=20000
+N=  31 slsqp      seed=1 theta=37.70974493 succ=False t=44.18s sweeps=20000
+N=  31 slsqp      seed=2 theta=37.70982914 succ=True t=42.67s sweeps=20000
+N=  31 slsqp      seed=3 theta=37.70982914 succ=True t=44.15s sweeps=20000
+N=  31 slsqp      seed=4 theta=37.70974493 succ=False t=41.52s sweeps=20000
+N=  31 slsqp      seed=5 theta=37.70982914 succ=True t=43.64s sweeps=20000
+N=  31 slsqp      seed=6 theta=37.70974493 succ=False t=43.56s sweeps=20000
+N=  31 slsqp      seed=7 theta=37.70974493 succ=False t=43.18s sweeps=20000
+N=  31 slsqp      seed=8 theta=37.70974493 succ=False t=42.06s sweeps=20000
+N=  31 slsqp      seed=9 theta=37.70982914 succ=True t=42.36s sweeps=20000
+N=  31 bh         seed=0 theta=37.70982914 succ=True t=2.43s sweeps=20000
+N=  31 bh         seed=1 theta=37.70982914 succ=True t=2.61s sweeps=20000
+N=  31 bh         seed=2 theta=37.70982914 succ=True t=2.53s sweeps=20000
+N=  31 bh         seed=3 theta=37.70982914 succ=True t=2.45s sweeps=20000
+N=  31 bh         seed=4 theta=37.70982914 succ=True t=2.23s sweeps=20000
+N=  31 bh         seed=5 theta=37.70982914 succ=True t=2.65s sweeps=20000
+N=  31 bh         seed=6 theta=37.70982914 succ=True t=2.44s sweeps=20000
+N=  31 bh         seed=7 theta=37.70982914 succ=True t=2.51s sweeps=20000
+N=  31 bh         seed=8 theta=37.70982914 succ=True t=2.55s sweeps=20000
+N=  31 bh         seed=9 theta=37.70982914 succ=True t=2.36s sweeps=20000
+N=  31 sa         seed=0 theta=37.70933354 succ=False t=5.84s sweeps=18091
+N=  31 sa         seed=1 theta=37.70886972 succ=False t=5.78s sweeps=18097
+N=  31 sa         seed=2 theta=37.70101096 succ=False t=5.66s sweeps=18097
+N=  31 sa         seed=3 theta=37.68900706 succ=False t=5.74s sweeps=18097
+N=  31 sa         seed=4 theta=37.68645603 succ=False t=5.89s sweeps=18101
+N=  31 sa         seed=5 theta=37.68645603 succ=False t=5.75s sweeps=18101
+N=  31 sa         seed=6 theta=37.68547474 succ=False t=5.64s sweeps=18091
+N=  31 sa         seed=7 theta=37.68645603 succ=False t=5.73s sweeps=18083
+N=  31 sa         seed=8 theta=37.68547474 succ=False t=5.68s sweeps=18101
+N=  31 sa         seed=9 theta=37.67502872 succ=False t=5.69s sweeps=18091
+N=  32 lse        seed=0 theta=37.47521397 succ=True t=2.97s sweeps=20000
+N=  32 lse        seed=1 theta=37.47521397 succ=True t=2.93s sweeps=20000
+N=  32 lse        seed=2 theta=37.47521397 succ=True t=3.00s sweeps=20000
+N=  32 lse        seed=3 theta=37.47521397 succ=True t=3.01s sweeps=20000
+N=  32 lse        seed=4 theta=37.47521397 succ=True t=2.86s sweeps=20000
+N=  32 lse        seed=5 theta=37.47521397 succ=True t=2.86s sweeps=20000
+N=  32 lse        seed=6 theta=37.47521397 succ=True t=2.91s sweeps=20000
+N=  32 lse        seed=7 theta=37.47521397 succ=True t=2.90s sweeps=20000
+N=  32 lse        seed=8 theta=37.47521397 succ=True t=2.80s sweeps=20000
+N=  32 lse        seed=9 theta=37.47521397 succ=True t=2.84s sweeps=20000
+N=  32 rgd        seed=0 theta=37.44872811 succ=False t=0.48s sweeps=20000
+N=  32 rgd        seed=1 theta=37.47521397 succ=True t=0.48s sweeps=20000
+N=  32 rgd        seed=2 theta=37.46460588 succ=False t=0.48s sweeps=20000
+N=  32 rgd        seed=3 theta=37.46460588 succ=False t=0.49s sweeps=20000
+N=  32 rgd        seed=4 theta=37.47521397 succ=True t=0.54s sweeps=20000
+N=  32 rgd        seed=5 theta=37.47521397 succ=True t=0.50s sweeps=20000
+N=  32 rgd        seed=6 theta=37.31886575 succ=False t=0.48s sweeps=20000
+N=  32 rgd        seed=7 theta=37.47521397 succ=True t=0.48s sweeps=20000
+N=  32 rgd        seed=8 theta=37.47521397 succ=True t=0.48s sweeps=20000
+N=  32 rgd        seed=9 theta=37.42627555 succ=False t=0.48s sweeps=20000
+N=  32 riesz      seed=0 theta=37.47521397 succ=True t=9.65s sweeps=20000
+N=  32 riesz      seed=1 theta=37.47521397 succ=True t=9.58s sweeps=20000
+N=  32 riesz      seed=2 theta=37.47521397 succ=True t=9.78s sweeps=20000
+N=  32 riesz      seed=3 theta=37.47521397 succ=True t=9.74s sweeps=20000
+N=  32 riesz      seed=4 theta=37.47521397 succ=True t=9.57s sweeps=20000
+N=  32 riesz      seed=5 theta=37.47521397 succ=True t=9.44s sweeps=20000
+N=  32 riesz      seed=6 theta=37.47521397 succ=True t=9.67s sweeps=20000
+N=  32 riesz      seed=7 theta=37.47521397 succ=True t=9.61s sweeps=20000
+N=  32 riesz      seed=8 theta=37.47521397 succ=True t=9.56s sweeps=20000
+N=  32 riesz      seed=9 theta=37.47521397 succ=True t=9.81s sweeps=20000
+N=  32 slsqp      seed=0 theta=37.47521397 succ=True t=46.43s sweeps=20000
+N=  32 slsqp      seed=1 theta=37.47521397 succ=True t=47.49s sweeps=20000
+N=  32 slsqp      seed=2 theta=37.47521397 succ=True t=46.56s sweeps=20000
+N=  32 slsqp      seed=3 theta=37.47521397 succ=True t=46.21s sweeps=20000
+N=  32 slsqp      seed=4 theta=37.47521397 succ=True t=45.95s sweeps=20000
+N=  32 slsqp      seed=5 theta=37.47521397 succ=True t=45.67s sweeps=20000
+N=  32 slsqp      seed=6 theta=37.47521397 succ=True t=45.66s sweeps=20000
+N=  32 slsqp      seed=7 theta=37.47521397 succ=True t=45.67s sweeps=20000
+N=  32 slsqp      seed=8 theta=37.47521397 succ=True t=45.27s sweeps=20000
+N=  32 slsqp      seed=9 theta=37.47521397 succ=True t=45.82s sweeps=20000
+N=  32 bh         seed=0 theta=37.47521397 succ=True t=3.15s sweeps=20000
+N=  32 bh         seed=1 theta=37.47521397 succ=True t=3.16s sweeps=20000
+N=  32 bh         seed=2 theta=37.47521397 succ=True t=3.15s sweeps=20000
+N=  32 bh         seed=3 theta=37.47521397 succ=True t=3.14s sweeps=20000
+N=  32 bh         seed=4 theta=37.47521397 succ=True t=2.99s sweeps=20000
+N=  32 bh         seed=5 theta=37.47521397 succ=True t=3.09s sweeps=20000
+N=  32 bh         seed=6 theta=37.47521397 succ=True t=2.94s sweeps=20000
+N=  32 bh         seed=7 theta=37.47521397 succ=True t=3.07s sweeps=20000
+N=  32 bh         seed=8 theta=37.47521397 succ=True t=3.21s sweeps=20000
+N=  32 bh         seed=9 theta=37.47521397 succ=True t=3.15s sweeps=20000
+N=  32 sa         seed=0 theta=37.46460588 succ=False t=5.84s sweeps=18089
+N=  32 sa         seed=1 theta=37.46460588 succ=False t=5.88s sweeps=18083
+N=  32 sa         seed=2 theta=37.46460588 succ=False t=5.87s sweeps=18097
+N=  32 sa         seed=3 theta=37.47521397 succ=True t=5.90s sweeps=18095
+N=  32 sa         seed=4 theta=37.47521397 succ=True t=5.89s sweeps=18089
+N=  32 sa         seed=5 theta=37.47521397 succ=True t=5.92s sweeps=18085
+N=  32 sa         seed=6 theta=37.46460588 succ=False t=5.81s sweeps=18089
+N=  32 sa         seed=7 theta=37.47521397 succ=True t=5.81s sweeps=18089
+N=  32 sa         seed=8 theta=37.47521397 succ=True t=5.40s sweeps=18085
+N=  32 sa         seed=9 theta=37.47521397 succ=True t=5.22s sweeps=18091
+| N | method | runs | best (deg) | median | std | best known | gap | success | p_hit/local | sweeps→best (med) | time/run (s) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | bh | 10 | 180.0000000 | 180.0000000 | 0.00e+00 | 180.0000000 | 0.00e+00 | 1.00 | 1.000 | 50 | 6.74 |
+| 2 | lse | 10 | 180.0000000 | 180.0000000 | 0.00e+00 | 180.0000000 | 0.00e+00 | 1.00 | 0.999 | 50 | 6.07 |
+| 2 | rgd | 10 | 180.0000000 | 180.0000000 | 0.00e+00 | 180.0000000 | 0.00e+00 | 1.00 | 0.770 | 5036 | 0.30 |
+| 2 | riesz | 10 | 180.0000000 | 180.0000000 | 0.00e+00 | 180.0000000 | 0.00e+00 | 1.00 | 1.000 | 50 | 6.56 |
+| 2 | sa | 10 | 179.9999962 | 179.9999901 | 3.41e-06 | 180.0000000 | 3.82e-06 | 0.00 | 0.000 |  | 0.37 |
+| 2 | slsqp | 10 | 180.0000000 | 180.0000000 | 0.00e+00 | 180.0000000 | 0.00e+00 | 1.00 | 0.990 | 56 | 5.04 |
+| 3 | bh | 10 | 120.0000000 | 120.0000000 | 2.94e-14 | 120.0000000 | 1.42e-14 | 1.00 | 0.999 | 88 | 5.02 |
+| 3 | lse | 10 | 120.0000000 | 120.0000000 | 2.53e-14 | 120.0000000 | 1.42e-14 | 1.00 | 0.998 | 88 | 5.06 |
+| 3 | rgd | 10 | 120.0000000 | 120.0000000 | 3.09e-13 | 120.0000000 | 1.85e-13 | 1.00 | 1.000 | 10092 | 0.31 |
+| 3 | riesz | 10 | 120.0000000 | 120.0000000 | 3.30e-14 | 120.0000000 | 1.42e-14 | 1.00 | 0.999 | 75 | 6.91 |
+| 3 | sa | 10 | 120.0000000 | 120.0000000 | 2.06e-13 | 120.0000000 | 2.13e-13 | 1.00 | 1.000 | 18071 | 0.61 |
+| 3 | slsqp | 10 | 120.0000000 | 120.0000000 | 1.66e-14 | 120.0000000 | -1.42e-14 | 1.00 | 0.999 | 52 | 6.52 |
+| 4 | bh | 10 | 109.4712206 | 109.4712206 | 6.14e-14 | 109.4712206 | 8.53e-14 | 1.00 | 0.997 | 145 | 3.93 |
+| 4 | lse | 10 | 109.4712206 | 109.4712206 | 5.28e-14 | 109.4712206 | 9.95e-14 | 1.00 | 0.997 | 145 | 3.71 |
+| 4 | rgd | 10 | 109.4712206 | 109.4712206 | 2.92e-13 | 109.4712206 | 2.84e-13 | 1.00 | 1.000 | 10088 | 0.32 |
+| 4 | riesz | 10 | 109.4712206 | 109.4712206 | 3.12e-14 | 109.4712206 | 9.95e-14 | 1.00 | 1.000 | 82 | 6.96 |
+| 4 | sa | 10 | 109.4712206 | 109.4712206 | 2.55e-13 | 109.4712206 | 2.13e-13 | 1.00 | 1.000 | 18095 | 0.82 |
+| 4 | slsqp | 10 | 109.4712206 | 109.4712206 | 1.43e-14 | 109.4712206 | 1.42e-14 | 1.00 | 0.999 | 50 | 6.73 |
+| 5 | bh | 10 | 90.0000000 | 90.0000000 | 2.03e-14 | 90.0000000 | 4.26e-14 | 1.00 | 0.990 | 258 | 3.24 |
+| 5 | lse | 10 | 90.0000000 | 90.0000000 | 2.99e-14 | 90.0000000 | 0.00e+00 | 1.00 | 0.990 | 258 | 3.34 |
+| 5 | rgd | 10 | 90.0000000 | 90.0000000 | 2.04e-13 | 90.0000000 | 7.11e-14 | 1.00 | 0.500 | 10099 | 0.34 |
+| 5 | riesz | 10 | 90.0000000 | 90.0000000 | 2.09e-14 | 90.0000000 | 4.26e-14 | 1.00 | 0.998 | 100 | 6.01 |
+| 5 | sa | 10 | 90.0000000 | 90.0000000 | 2.31e-12 | 90.0000000 | 7.11e-14 | 1.00 | 1.000 | 18091 | 1.01 |
+| 5 | slsqp | 10 | 90.0000000 | 90.0000000 | 1.31e-14 | 90.0000000 | 1.42e-14 | 1.00 | 0.999 | 50 | 6.90 |
+| 6 | bh | 10 | 90.0000000 | 90.0000000 | 8.48e-14 | 90.0000000 | 7.11e-14 | 1.00 | 0.992 | 236 | 2.82 |
+| 6 | lse | 10 | 90.0000000 | 90.0000000 | 7.08e-14 | 90.0000000 | 1.28e-13 | 1.00 | 0.993 | 236 | 2.82 |
+| 6 | rgd | 10 | 90.0000000 | 90.0000000 | 9.10e-13 | 90.0000000 | 4.41e-13 | 1.00 | 0.975 | 10087 | 0.33 |
+| 6 | riesz | 10 | 90.0000000 | 90.0000000 | 5.87e-14 | 90.0000000 | 1.28e-13 | 1.00 | 0.999 | 100 | 6.28 |
+| 6 | sa | 10 | 90.0000000 | 90.0000000 | 2.71e-12 | 90.0000000 | 4.41e-13 | 1.00 | 1.000 | 18095 | 1.17 |
+| 6 | slsqp | 10 | 90.0000000 | 90.0000000 | 1.56e-14 | 90.0000000 | 0.00e+00 | 1.00 | 0.999 | 54 | 6.78 |
+| 7 | bh | 10 | 77.8695422 | 77.8695422 | 4.77e-14 | 77.8695422 | -2.32e-11 | 1.00 | 0.987 | 296 | 3.10 |
+| 7 | lse | 10 | 77.8695422 | 77.8695422 | 5.54e-14 | 77.8695422 | -2.32e-11 | 1.00 | 0.988 | 296 | 3.06 |
+| 7 | rgd | 10 | 77.8695422 | 77.8695422 | 2.28e-13 | 77.8695422 | -2.32e-11 | 1.00 | 0.600 | 10124 | 0.37 |
+| 7 | riesz | 10 | 77.8695422 | 77.8695422 | 6.14e-14 | 77.8695422 | -2.32e-11 | 1.00 | 0.997 | 145 | 6.75 |
+| 7 | sa | 10 | 77.8695422 | 77.8695422 | 2.48e-13 | 77.8695422 | -2.29e-11 | 1.00 | 1.000 | 18095 | 1.36 |
+| 7 | slsqp | 10 | 77.8695422 | 77.8695422 | 1.80e-14 | 77.8695422 | -2.34e-11 | 1.00 | 0.999 | 56 | 6.54 |
+| 8 | bh | 10 | 74.8584922 | 74.8584922 | 5.25e-14 | 74.8584922 | -1.53e-11 | 1.00 | 0.989 | 376 | 3.17 |
+| 8 | lse | 10 | 74.8584922 | 74.8584922 | 3.77e-14 | 74.8584922 | -1.52e-11 | 1.00 | 0.983 | 376 | 2.95 |
+| 8 | rgd | 10 | 74.8584922 | 74.8584922 | 2.09e-13 | 74.8584922 | -1.52e-11 | 1.00 | 0.658 | 9889 | 0.41 |
+| 8 | riesz | 10 | 74.8584922 | 74.8584922 | 6.56e-14 | 74.8584922 | -1.54e-11 | 1.00 | 0.996 | 148 | 7.18 |
+| 8 | sa | 10 | 74.8584922 | 74.8584922 | 2.01e-13 | 74.8584922 | -1.49e-11 | 1.00 | 1.000 | 18095 | 1.68 |
+| 8 | slsqp | 10 | 74.8584922 | 74.8584922 | 1.56e-14 | 74.8584922 | -1.55e-11 | 1.00 | 0.999 | 60 | 7.29 |
+| 9 | bh | 10 | 70.5287794 | 70.5287794 | 5.79e-14 | 70.5287794 | -9.11e-12 | 1.00 | 0.980 | 390 | 2.96 |
+| 9 | lse | 10 | 70.5287794 | 70.5287794 | 6.71e-14 | 70.5287794 | -9.11e-12 | 1.00 | 0.983 | 390 | 2.91 |
+| 9 | rgd | 10 | 70.5287794 | 70.5287794 | 1.42e-13 | 70.5287794 | -8.97e-12 | 1.00 | 0.725 | 5692 | 0.44 |
+| 9 | riesz | 10 | 70.5287794 | 70.5287794 | 5.36e-14 | 70.5287794 | -9.11e-12 | 1.00 | 0.995 | 150 | 7.11 |
+| 9 | sa | 10 | 70.5287794 | 70.5287794 | 2.95e-13 | 70.5287794 | -8.88e-12 | 1.00 | 1.000 | 18095 | 1.81 |
+| 9 | slsqp | 10 | 70.5287794 | 70.5287794 | 1.83e-14 | 70.5287794 | -9.29e-12 | 1.00 | 0.999 | 62 | 7.15 |
+| 10 | bh | 10 | 66.1468220 | 66.1468220 | 6.45e-14 | 66.1468220 | -9.03e-11 | 1.00 | 0.717 | 516 | 2.63 |
+| 10 | lse | 10 | 66.1468220 | 66.1468220 | 7.19e-14 | 66.1468220 | -9.03e-11 | 1.00 | 0.726 | 516 | 2.66 |
+| 10 | rgd | 10 | 66.1468220 | 66.1468220 | 1.01e-02 | 66.1468220 | -8.98e-11 | 0.70 | 0.300 | 10113 | 0.38 |
+| 10 | riesz | 10 | 66.0855635 | 66.0855635 | 5.14e-14 | 66.1468220 | 6.13e-02 | 0.00 | 0.000 |  | 6.49 |
+| 10 | sa | 10 | 66.1468220 | 66.1468220 | 1.84e-02 | 66.1468220 | -8.91e-11 | 0.90 | 0.900 | 18091 | 2.00 |
+| 10 | slsqp | 10 | 66.1468220 | 66.1468220 | 1.69e-14 | 66.1468220 | -9.05e-11 | 1.00 | 0.555 | 60 | 6.95 |
+| 11 | bh | 10 | 63.4349488 | 63.4349488 | 3.65e-14 |  |  |  |  |  | 2.67 |
+| 11 | lse | 10 | 63.4349488 | 63.4349488 | 2.88e-14 |  |  |  |  |  | 2.67 |
+| 11 | rgd | 10 | 63.4349488 | 63.4349488 | 6.90e-12 |  |  |  |  |  | 0.39 |
+| 11 | riesz | 10 | 63.4349488 | 63.4349488 | 1.80e-14 |  |  |  |  |  | 7.01 |
+| 11 | sa | 10 | 63.4349488 | 63.4349488 | 7.29e-12 |  |  |  |  |  | 2.11 |
+| 11 | slsqp | 10 | 63.4349488 | 63.4349488 | 1.53e-14 |  |  |  |  |  | 7.21 |
+| 12 | bh | 10 | 63.4349488 | 63.4349488 | 3.41e-14 | 63.4349488 | -2.17e-11 | 1.00 | 0.974 | 435 | 2.32 |
+| 12 | lse | 10 | 63.4349488 | 63.4349488 | 4.98e-14 | 63.4349488 | -2.17e-11 | 1.00 | 0.977 | 435 | 2.14 |
+| 12 | rgd | 10 | 63.4349488 | 63.4349488 | 1.37e-12 | 63.4349488 | -2.16e-11 | 1.00 | 0.755 | 6539 | 0.38 |
+| 12 | riesz | 10 | 63.4349488 | 63.4349488 | 2.50e-14 | 63.4349488 | -2.17e-11 | 1.00 | 0.998 | 119 | 6.41 |
+| 12 | sa | 10 | 63.4349488 | 63.4349488 | 7.05e-13 | 63.4349488 | -2.16e-11 | 1.00 | 1.000 | 18091 | 2.35 |
+| 12 | slsqp | 10 | 63.4349488 | 63.4349488 | 1.84e-14 | 63.4349488 | -2.20e-11 | 1.00 | 0.981 | 64 | 7.96 |
+| 13 | bh | 10 | 57.1367031 | 57.1367031 | 6.71e-14 | 57.1367031 | 2.19e-11 | 1.00 | 0.075 | 7242 | 2.59 |
+| 13 | lse | 10 | 57.1367031 | 57.1367031 | 2.49e-13 | 57.1367031 | 2.20e-11 | 1.00 | 0.071 | 5204 | 2.57 |
+| 13 | rgd | 10 | 57.1265486 | 56.8804308 | 1.44e-01 | 57.1367031 | 1.02e-02 | 0.00 | 0.000 |  | 0.39 |
+| 13 | riesz | 10 | 56.5754591 | 56.5754591 | 9.99e-14 | 57.1367031 | 5.61e-01 | 0.00 | 0.000 |  | 6.39 |
+| 13 | sa | 10 | 57.1367031 | 56.8475463 | 2.01e-01 | 57.1367031 | 2.21e-11 | 0.20 | 0.200 | 18095 | 2.48 |
+| 13 | slsqp | 10 | 57.1367031 | 57.1367031 | 1.53e-14 | 57.1367031 | 2.17e-11 | 1.00 | 0.055 | 580 | 7.81 |
+| 14 | bh | 10 | 55.6705700 | 55.6705700 | 7.87e-14 | 55.6705700 | -5.93e-11 | 1.00 | 0.490 | 650 | 2.42 |
+| 14 | lse | 10 | 55.6705700 | 55.6705700 | 1.23e-13 | 55.6705700 | -5.93e-11 | 1.00 | 0.487 | 650 | 2.35 |
+| 14 | rgd | 10 | 55.6705700 | 55.3739522 | 1.71e-01 | 55.6705700 | -5.90e-11 | 0.30 | 0.117 | 10095 | 0.39 |
+| 14 | riesz | 10 | 55.6705700 | 55.6705700 | 5.10e-14 | 55.6705700 | -5.93e-11 | 1.00 | 0.768 | 188 | 6.87 |
+| 14 | sa | 10 | 55.6705700 | 55.6705700 | 1.69e-01 | 55.6705700 | -5.85e-11 | 0.70 | 0.700 | 18089 | 2.66 |
+| 14 | slsqp | 10 | 55.6705700 | 55.6705700 | 1.96e-14 | 55.6705700 | -5.95e-11 | 1.00 | 0.446 | 72 | 8.07 |
+| 15 | bh | 10 | 53.6578501 | 53.6578501 | 5.44e-12 | 53.6578501 | -3.23e-11 | 1.00 | 0.100 | 4384 | 2.48 |
+| 15 | lse | 10 | 53.6578501 | 53.6578501 | 1.35e-12 | 53.6578501 | -3.22e-11 | 1.00 | 0.115 | 3989 | 2.33 |
+| 15 | rgd | 10 | 53.6526158 | 53.6358097 | 1.33e-02 | 53.6578501 | 5.23e-03 | 0.00 | 0.000 |  | 0.39 |
+| 15 | riesz | 10 | 53.6578501 | 53.6578501 | 3.98e-14 | 53.6578501 | -3.24e-11 | 1.00 | 0.994 | 173 | 6.75 |
+| 15 | sa | 10 | 53.6578501 | 53.6526158 | 2.09e-03 | 53.6578501 | -3.20e-11 | 0.20 | 0.200 | 18092 | 3.02 |
+| 15 | slsqp | 10 | 53.6578501 | 53.6578501 | 2.16e-14 | 53.6578501 | -3.27e-11 | 1.00 | 0.105 | 603 | 8.92 |
+| 16 | bh | 10 | 52.2443958 | 52.2443958 | 4.95e-14 | 52.2443958 | -2.04e-11 | 1.00 | 0.500 | 1142 | 2.58 |
+| 16 | lse | 10 | 52.2443958 | 52.2443958 | 5.02e-14 | 52.2443958 | -2.04e-11 | 1.00 | 0.483 | 1492 | 2.57 |
+| 16 | rgd | 10 | 52.2443958 | 51.9108085 | 1.96e-01 | 52.2443958 | -1.97e-11 | 0.40 | 0.200 | 8523 | 0.43 |
+| 16 | riesz | 10 | 52.2443958 | 52.2443958 | 5.38e-14 | 52.2443958 | -2.04e-11 | 1.00 | 0.598 | 214 | 6.94 |
+| 16 | sa | 10 | 52.2443958 | 52.2443958 | 1.36e-01 | 52.2443958 | -2.03e-11 | 0.90 | 0.900 | 18095 | 3.02 |
+| 16 | slsqp | 10 | 52.2443958 | 52.2443958 | 2.46e-14 | 52.2443958 | -2.06e-11 | 1.00 | 0.327 | 276 | 9.07 |
+| 17 | bh | 10 | 51.0903286 | 51.0903286 | 8.96e-14 | 51.0903286 | -2.76e-11 | 1.00 | 0.906 | 656 | 2.58 |
+| 17 | lse | 10 | 51.0903286 | 51.0903286 | 6.98e-14 | 51.0903286 | -2.75e-11 | 1.00 | 0.889 | 656 | 2.47 |
+| 17 | rgd | 10 | 51.0903286 | 51.0903286 | 4.69e-03 | 51.0903286 | -2.74e-11 | 0.90 | 0.517 | 10102 | 0.40 |
+| 17 | riesz | 10 | 51.0903286 | 51.0903286 | 4.29e-14 | 51.0903286 | -2.75e-11 | 1.00 | 0.994 | 179 | 7.56 |
+| 17 | sa | 10 | 51.0903286 | 51.0903286 | 4.24e-13 | 51.0903286 | -2.73e-11 | 1.00 | 1.000 | 18095 | 3.19 |
+| 17 | slsqp | 10 | 51.0903286 | 51.0903286 | 2.25e-14 | 51.0903286 | -2.78e-11 | 1.00 | 0.879 | 81 | 10.05 |
+| 18 | bh | 10 | 49.5566548 | 49.5566548 | 3.49e-14 | 49.5566548 | -3.40e-11 | 1.00 | 0.600 | 864 | 2.72 |
+| 18 | lse | 10 | 49.5566548 | 49.5566548 | 5.47e-14 | 49.5566548 | -3.40e-11 | 1.00 | 0.578 | 864 | 2.44 |
+| 18 | rgd | 10 | 49.5566548 | 49.5566548 | 2.50e-01 | 49.5566548 | -3.40e-11 | 0.60 | 0.267 | 10097 | 0.41 |
+| 18 | riesz | 10 | 49.5566548 | 49.5566548 | 2.75e-14 | 49.5566548 | -3.40e-11 | 1.00 | 0.994 | 182 | 7.55 |
+| 18 | sa | 10 | 49.5566548 | 49.5566548 | 4.38e-13 | 49.5566548 | -3.39e-11 | 1.00 | 1.000 | 18095 | 3.61 |
+| 18 | slsqp | 10 | 49.5566548 | 49.5566548 | 2.29e-14 | 49.5566548 | -3.42e-11 | 1.00 | 0.534 | 186 | 11.43 |
+| 19 | bh | 10 | 47.6919141 | 47.6919141 | 2.57e-13 | 47.6919141 | -6.58e-11 | 1.00 | 0.280 | 1422 | 2.58 |
+| 19 | lse | 10 | 47.6919141 | 47.6919141 | 3.93e-13 | 47.6919141 | -6.59e-11 | 1.00 | 0.244 | 1405 | 2.49 |
+| 19 | rgd | 10 | 47.6919141 | 47.6439120 | 1.24e-01 | 47.6919141 | -6.50e-11 | 0.20 | 0.100 | 10093 | 0.43 |
+| 19 | riesz | 10 | 47.3608492 | 47.3608492 | 7.24e-14 | 47.6919141 | 3.31e-01 | 0.00 | 0.000 |  | 6.83 |
+| 19 | sa | 10 | 47.6919141 | 47.6742729 | 7.81e-02 | 47.6919141 | -6.50e-11 | 0.20 | 0.200 | 18091 | 3.80 |
+| 19 | slsqp | 10 | 47.6919141 | 47.6919141 | 2.50e-14 | 47.6919141 | -6.62e-11 | 1.00 | 0.206 | 172 | 12.74 |
+| 20 | bh | 10 | 47.4310362 | 47.4310362 | 6.79e-14 | 47.4310362 | -1.03e-11 | 1.00 | 0.964 | 622 | 2.92 |
+| 20 | lse | 10 | 47.4310362 | 47.4310362 | 4.02e-14 | 47.4310362 | -1.03e-11 | 1.00 | 0.966 | 622 | 2.79 |
+| 20 | rgd | 10 | 47.4310362 | 47.4310362 | 1.48e-12 | 47.4310362 | -1.02e-11 | 1.00 | 0.583 | 10106 | 0.46 |
+| 20 | riesz | 10 | 47.4310362 | 47.4310362 | 4.47e-14 | 47.4310362 | -1.03e-11 | 1.00 | 0.995 | 178 | 8.29 |
+| 20 | sa | 10 | 47.4310362 | 47.4310362 | 3.22e-10 | 47.4310362 | -1.03e-11 | 1.00 | 1.000 | 18093 | 3.97 |
+| 20 | slsqp | 10 | 47.4310362 | 47.4310362 | 1.18e-14 | 47.4310362 | -1.06e-11 | 1.00 | 0.944 | 80 | 14.00 |
+| 21 | bh | 10 | 45.6132231 | 45.6132231 | 1.58e-13 | 45.6132231 | -6.72e-11 | 1.00 | 0.272 | 2268 | 2.61 |
+| 21 | lse | 10 | 45.6132231 | 45.6132231 | 9.39e-14 | 45.6132231 | -6.72e-11 | 1.00 | 0.253 | 2986 | 2.49 |
+| 21 | rgd | 10 | 45.6132231 | 45.5890403 | 1.23e-01 | 45.6132231 | -6.68e-11 | 0.20 | 0.100 | 10099 | 0.43 |
+| 21 | riesz | 10 | 45.5892407 | 45.5892407 | 5.42e-14 | 45.6132231 | 2.40e-02 | 0.00 | 0.000 |  | 7.50 |
+| 21 | sa | 10 | 45.6132231 | 45.6113242 | 1.31e-02 | 45.6132231 | -6.64e-11 | 0.10 | 0.100 | 18091 | 4.15 |
+| 21 | slsqp | 10 | 45.6132231 | 45.6132231 | 1.56e-14 | 45.6132231 | -6.75e-11 | 1.00 | 0.098 | 740 | 15.48 |
+| 22 | bh | 10 | 44.7401612 | 44.7401612 | 2.08e-13 | 44.7401612 | -6.23e-11 | 1.00 | 0.503 | 1084 | 2.70 |
+| 22 | lse | 10 | 44.7401612 | 44.7401612 | 2.75e-13 | 44.7401612 | -6.22e-11 | 1.00 | 0.480 | 1021 | 2.54 |
+| 22 | rgd | 10 | 44.7401612 | 44.7296554 | 2.31e-01 | 44.7401612 | -6.12e-11 | 0.10 | 0.050 | 10114 | 0.44 |
+| 22 | riesz | 10 | 44.7401612 | 44.7401612 | 8.40e-14 | 44.7401612 | -6.24e-11 | 1.00 | 0.967 | 208 | 8.15 |
+| 22 | sa | 10 | 44.7401612 | 44.7369375 | 4.30e-03 | 44.7401612 | -6.21e-11 | 0.50 | 0.500 | 18095 | 4.31 |
+| 22 | slsqp | 10 | 44.7401612 | 44.7401612 | 1.92e-14 | 44.7401612 | -6.26e-11 | 1.00 | 0.331 | 174 | 17.07 |
+| 23 | bh | 10 | 43.7099642 | 43.7099642 | 2.05e-13 | 43.7099642 | -6.21e-11 | 1.00 | 0.773 | 640 | 3.11 |
+| 23 | lse | 10 | 43.7099642 | 43.7099642 | 2.10e-13 | 43.7099642 | -6.22e-11 | 1.00 | 0.778 | 640 | 2.88 |
+| 23 | rgd | 10 | 43.7099642 | 43.7099642 | 2.28e-02 | 43.7099642 | -6.16e-11 | 0.60 | 0.350 | 10102 | 0.48 |
+| 23 | riesz | 10 | 43.7099642 | 43.7099642 | 1.90e-13 | 43.7099642 | -6.22e-11 | 1.00 | 0.732 | 279 | 7.28 |
+| 23 | sa | 10 | 43.7099642 | 43.7099642 | 5.06e-12 | 43.7099642 | -6.21e-11 | 1.00 | 1.000 | 18091 | 4.47 |
+| 23 | slsqp | 10 | 43.7099642 | 43.7099642 | 1.66e-14 | 43.7099642 | -6.25e-11 | 1.00 | 0.639 | 152 | 19.03 |
+| 24 | bh | 10 | 43.6907671 | 43.6907671 | 1.19e-13 | 43.6907671 | -7.54e-11 | 1.00 | 0.847 | 557 | 2.80 |
+| 24 | lse | 10 | 43.6907671 | 43.6907671 | 1.12e-13 | 43.6907671 | -7.55e-11 | 1.00 | 0.856 | 557 | 2.80 |
+| 24 | rgd | 10 | 43.6907671 | 43.6907671 | 1.40e-12 | 43.6907671 | -7.54e-11 | 1.00 | 0.617 | 10092 | 0.52 |
+| 24 | riesz | 10 | 43.6907671 | 43.6907671 | 7.71e-14 | 43.6907671 | -7.55e-11 | 1.00 | 0.993 | 180 | 8.95 |
+| 24 | sa | 10 | 43.6907671 | 43.6907671 | 2.05e-11 | 43.6907671 | -7.53e-11 | 1.00 | 1.000 | 18089 | 4.41 |
+| 24 | slsqp | 10 | 43.6907671 | 43.6907671 | 2.18e-14 | 43.6907671 | -7.58e-11 | 1.00 | 0.819 | 89 | 19.17 |
+| 25 | bh | 10 | 41.6344613 | 41.6298848 | 8.65e-03 | 41.6344613 | -5.68e-12 | 0.40 | 0.019 | 7989 | 2.31 |
+| 25 | lse | 10 | 41.6344613 | 41.6321730 | 8.89e-03 | 41.6344613 | -5.72e-12 | 0.50 | 0.026 | 14298 | 2.22 |
+| 25 | rgd | 10 | 41.6250894 | 41.5136660 | 8.14e-02 | 41.6344613 | 9.37e-03 | 0.00 | 0.000 |  | 0.43 |
+| 25 | riesz | 10 | 41.6344613 | 41.6344613 | 4.37e-14 | 41.6344613 | -5.82e-12 | 1.00 | 0.990 | 234 | 7.17 |
+| 25 | sa | 10 | 41.6298848 | 41.5789516 | 5.12e-02 | 41.6344613 | 4.58e-03 | 0.00 | 0.000 |  | 4.64 |
+| 25 | slsqp | 10 | 41.6344613 | 41.6344613 | 3.53e-03 | 41.6344613 | -6.03e-12 | 0.60 | 0.005 | 8324 | 21.78 |
+| 26 | bh | 10 | 41.0376616 | 41.0376616 | 8.76e-04 | 41.0376616 | -5.19e-11 | 0.90 | 0.049 | 5732 | 2.75 |
+| 26 | lse | 10 | 41.0376616 | 41.0376616 | 1.34e-03 | 41.0376616 | -5.19e-11 | 0.70 | 0.041 | 10797 | 2.56 |
+| 26 | rgd | 10 | 41.0347567 | 40.9656995 | 8.35e-02 | 41.0376616 | 2.90e-03 | 0.00 | 0.000 |  | 0.44 |
+| 26 | riesz | 10 | 40.8446994 | 40.8446994 | 1.75e-02 | 41.0376616 | 1.93e-01 | 0.00 | 0.000 |  | 6.59 |
+| 26 | sa | 10 | 41.0347567 | 40.9187452 | 6.91e-02 | 41.0376616 | 2.90e-03 | 0.00 | 0.000 |  | 4.80 |
+| 26 | slsqp | 10 | 41.0376616 | 41.0376616 | 2.60e-14 | 41.0376616 | -5.25e-11 | 1.00 | 0.025 | 2246 | 24.08 |
+| 27 | bh | 10 | 40.6776007 | 40.6776007 | 1.89e-13 | 40.6776007 | -2.65e-11 | 1.00 | 0.336 | 1894 | 2.66 |
+| 27 | lse | 10 | 40.6776007 | 40.6776007 | 2.46e-13 | 40.6776007 | -2.64e-11 | 1.00 | 0.350 | 2316 | 2.48 |
+| 27 | rgd | 10 | 40.6776007 | 40.5949389 | 5.20e-02 | 40.6776007 | -2.63e-11 | 0.20 | 0.100 | 10112 | 0.45 |
+| 27 | riesz | 10 | 40.6776007 | 40.6776007 | 1.04e-13 | 40.6776007 | -2.65e-11 | 1.00 | 0.162 | 782 | 7.42 |
+| 27 | sa | 10 | 40.6776007 | 40.5949389 | 4.05e-02 | 40.6776007 | -2.56e-11 | 0.40 | 0.400 | 18097 | 4.99 |
+| 27 | slsqp | 10 | 40.6776007 | 40.6776007 | 1.92e-14 | 40.6776007 | -2.67e-11 | 1.00 | 0.369 | 272 | 26.85 |
+| 28 | bh | 10 | 39.3551436 | 39.3464509 | 4.26e-03 | 39.3551436 | 1.60e-11 | 0.40 | 0.030 | 5541 | 2.70 |
+| 28 | lse | 10 | 39.3551436 | 39.3551436 | 4.26e-03 | 39.3551436 | 1.58e-11 | 0.60 | 0.033 | 7468 | 2.47 |
+| 28 | rgd | 10 | 39.3217897 | 39.2840337 | 8.94e-02 | 39.3551436 | 3.34e-02 | 0.00 | 0.000 |  | 0.47 |
+| 28 | riesz | 10 | 39.1314267 | 39.1314267 | 2.62e-14 | 39.3551436 | 2.24e-01 | 0.00 | 0.000 |  | 7.15 |
+| 28 | sa | 10 | 39.3381024 | 39.3258065 | 2.65e-02 | 39.3551436 | 1.70e-02 | 0.00 | 0.000 |  | 5.20 |
+| 28 | slsqp | 10 | 39.3551436 | 39.3551436 | 2.80e-14 | 39.3551436 | 1.51e-11 | 1.00 | 0.029 | 2976 | 30.55 |
+| 29 | bh | 10 | 38.7136512 | 38.7136512 | 3.44e-12 | 38.7136512 | -5.81e-11 | 1.00 | 0.096 | 4892 | 2.98 |
+| 29 | lse | 10 | 38.7136512 | 38.7136512 | 1.07e-13 | 38.7136512 | -5.81e-11 | 1.00 | 0.130 | 6348 | 2.69 |
+| 29 | rgd | 10 | 38.7136512 | 38.6400858 | 5.80e-02 | 38.7136512 | -5.79e-11 | 0.10 | 0.050 | 10102 | 0.46 |
+| 29 | riesz | 10 | 38.5992967 | 38.5992967 | 7.56e-14 | 38.7136512 | 1.14e-01 | 0.00 | 0.000 |  | 7.52 |
+| 29 | sa | 10 | 38.7136512 | 38.6862361 | 3.30e-02 | 38.7136512 | -5.77e-11 | 0.10 | 0.100 | 18091 | 5.33 |
+| 29 | slsqp | 10 | 38.7136512 | 38.7136512 | 3.87e-14 | 38.7136512 | -5.89e-11 | 1.00 | 0.024 | 9774 | 32.98 |
+| 30 | bh | 10 | 38.5971160 | 38.5971160 | 7.23e-13 | 38.5971160 | 3.36e-11 | 1.00 | 0.770 | 666 | 3.01 |
+| 30 | lse | 10 | 38.5971160 | 38.5971160 | 7.96e-13 | 38.5971160 | 3.35e-11 | 1.00 | 0.745 | 666 | 2.86 |
+| 30 | rgd | 10 | 38.5971160 | 38.5971160 | 2.28e-01 | 38.5971160 | 3.58e-11 | 0.70 | 0.333 | 10099 | 0.50 |
+| 30 | riesz | 10 | 38.5971160 | 38.5971160 | 7.99e-13 | 38.5971160 | 3.32e-11 | 1.00 | 0.989 | 236 | 7.37 |
+| 30 | sa | 10 | 38.5971160 | 38.5971160 | 5.74e-12 | 38.5971160 | 3.54e-11 | 1.00 | 1.000 | 18089 | 5.61 |
+| 30 | slsqp | 10 | 38.5971160 | 38.5971160 | 2.97e-14 | 38.5971160 | 3.24e-11 | 1.00 | 0.617 | 218 | 38.77 |
+| 31 | bh | 10 | 37.7098291 | 37.7098291 | 2.23e-13 | 37.7098291 | -9.55e-12 | 1.00 | 0.305 | 1823 | 2.48 |
+| 31 | lse | 10 | 37.7098291 | 37.7098291 | 2.22e-13 | 37.7098291 | -9.60e-12 | 1.00 | 0.328 | 3091 | 2.37 |
+| 31 | rgd | 10 | 37.7097449 | 37.6864560 | 6.86e-02 | 37.7098291 | 8.42e-05 | 0.00 | 0.000 |  | 0.49 |
+| 31 | riesz | 10 | 37.5660255 | 37.5660255 | 3.09e-13 | 37.7098291 | 1.44e-01 | 0.00 | 0.000 |  | 7.92 |
+| 31 | sa | 10 | 37.7093335 | 37.6864560 | 1.07e-02 | 37.7098291 | 4.96e-04 | 0.00 | 0.000 |  | 5.74 |
+| 31 | slsqp | 10 | 37.7098291 | 37.7097870 | 4.21e-05 | 37.7098291 | -9.86e-12 | 0.50 | 0.004 | 3980 | 42.83 |
+| 32 | bh | 10 | 37.4752140 | 37.4752140 | 2.15e-13 | 37.4752140 | -7.11e-11 | 1.00 | 0.510 | 677 | 3.10 |
+| 32 | lse | 10 | 37.4752140 | 37.4752140 | 1.64e-13 | 37.4752140 | -7.10e-11 | 1.00 | 0.538 | 677 | 2.91 |
+| 32 | rgd | 10 | 37.4752140 | 37.4699099 | 4.62e-02 | 37.4752140 | -6.84e-11 | 0.50 | 0.233 | 10096 | 0.49 |
+| 32 | riesz | 10 | 37.4752140 | 37.4752140 | 2.13e-13 | 37.4752140 | -7.11e-11 | 1.00 | 0.324 | 830 | 9.64 |
+| 32 | sa | 10 | 37.4752140 | 37.4752140 | 5.20e-03 | 37.4752140 | -7.05e-11 | 0.60 | 0.600 | 18089 | 5.75 |
+| 32 | slsqp | 10 | 37.4752140 | 37.4752140 | 2.52e-14 | 37.4752140 | -7.15e-11 | 1.00 | 0.518 | 158 | 46.07 |
