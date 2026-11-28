@@ -251,8 +251,9 @@ table by `benchmarks/e7_table.py`. Mean gap to the best known value in degrees
 | Fibonacci → lse 0.02 | 0.034 | 0.044 | 0.017 | 0.030 (0.022) | 16.0 |
 
 Observation: at N = 512 and 1024 the low-s Riesz stage (s = 3, 6) gives the
-smallest gaps; at N = 512 every Riesz-3 run beat every LSE-0.02 run (worst
-Riesz-3 gap 0.022 < best LSE-0.02 gap 0.027 — read off the JSON). At N ≤ 256
+smallest gaps; at N = 512 and at N = 1024 every Riesz-3 run beat every
+LSE-0.02 run (worst Riesz-3 gap 0.0236 < best LSE-0.02 gap 0.0270 at 512;
+0.0241 < 0.0273 at 1024; per-seed values in the JSON). At N ≤ 256
 the differences are within the seed spread. Fibonacci initialisation is
 nearly deterministic (identical gaps across seeds except N = 1024). The cost
 of the Riesz stage is ~10% of the run. Larger LSE temperature also helps
