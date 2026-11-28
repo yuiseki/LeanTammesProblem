@@ -382,3 +382,56 @@ structure, cf. E7: all variants 0.04–0.08 there). Local perturbation is
 better than perturbing all points with a smaller σ at 128 and 512.
 Decision: **H accepted** (3 N × 3 seeds; modest sample) and used by
 `solve_any`/`tammes solve` when a time budget is given.
+
+## 2026-11-29 — E10: equal *time* comparison at small N (hypothesis A3)
+
+E5 compared methods at equal sweeps, where an SLSQP sweep costs ~9× an LSE
+sweep. E10: N = 13..40, seeds 300–309, **5 s wall time per run**, no sweep
+cap, 9 workers → `results/e10_equal_time_N13-40.json`. A3 = basin hopping
+whose local solver is SLSQP on 20 % of the starts and the LSE temperature
+portfolio otherwise (`bh_solver_mix`).
+
+| method | successes /280 | hard N (successes < 6/10) |
+| --- | --- | --- |
+| bh_mix | **251** | 34 (3), 35 (0), 39 (5) |
+| bh_solver_mix (A3) | 250 | 34 (5), 35 (0), 39 (5) |
+| lse (t = 1e-3) | 249 | 33 (1), 35 (3), 39 (0) |
+| slsqp | 192 | 25, 26, 28, 29, 31, 33, 34, 35, 37, 39, 40 |
+
+Analysis: at equal time the ranking of E5 reverses for SLSQP (most
+successes per sweep, fewest per second). With 5 s (≈ 2.4× the E5 budget for
+LSE) the LSE-based methods are equal within noise; the portfolio's E5
+advantage shrinks to a different set of failures (lse fails 33/39, the
+portfolios 34). **A3 rejected** (no gain). N = 35 is unsolved by every method
+at this budget (best: lse 3/10), N = 34 and 39 partly — these are the
+small-N targets for further work.
+
+## 2026-11-29 — E11: scalability frontier, N = 16 384 and 32 768
+
+`tammes solve --n N --seed 0` (no time budget: global stage + polish only,
+one core) → `results/large/solve_n16384.json`, `solve_n32768.json`.
+
+| N | θ (deg) | θ / θ_FT | wall time |
+| --- | --- | --- | --- |
+| 16 384 | 1.6763358835 | 0.98312 | 589 s |
+| 32 768 | 1.1860260701 | 0.98368 | 1166 s |
+
+Time doubles with N (≈ linear, as expected from O(N log N) evaluations and
+a near-constant number of L-BFGS iterations); peak memory is dominated by
+the neighbour lists (no N × N array anywhere in `solve`). The dense code
+needs 8.6 GB for one Gram matrix at N = 32 768.
+
+**Structural observation (the SVG of N = 16 384, rendered from the
+coordinates with caps coloured by Delaunay degree).** The configuration is
+*polycrystalline*: triangular-lattice grains separated by grain boundaries
+made of chains of 5–7 dislocations (535 five- and 497 seven-coordinated
+points, whereas topology only forces a net excess of 12). This suggests the
+mechanism behind E7/E8: the low-s Riesz stage helps because a long-range
+energy coarsens grains; and it suggests hypothesis **I**: start from a single
+crystal with exactly 12 disclinations (E12).
+
+Bug found while rendering: the PNG renderer still used the dense
+`max_dot` (killed for memory at N = 32 768 without output); fixed to the
+neighbour-list version, and the PNG is skipped for N > 5000 (caps of about
+one pixel carry no information). Fully visible caps are now drawn as exact
+SVG ellipses (the orthographic image of a circle), 3× smaller files.

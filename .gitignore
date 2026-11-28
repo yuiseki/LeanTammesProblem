@@ -7,3 +7,7 @@ results/scratch/
 
 # third-party reference coordinates are not redistributed
 results/reference/*.txt
+
+# large renders are regenerated deterministically with `tammes render`
+results/large/*.svg
+results/large/*.png
