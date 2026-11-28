@@ -22,6 +22,14 @@ DEFAULTS = {
     "multistart": {"starts": 10**9, "local": "lse"},
     "bh": {"hops": 10**9, "local": "lse"},
     "sa": {"steps": 10**9},
+    "lse_cont": {"starts": 10**9},
+    "riesz_cont": {"starts": 10**9},
+    "lse_short": {"starts": 10**9},
+    "bh_rr": {"local": "lse"},
+    "bh_rr_random": {"local": "lse"},
+    "bh_patch": {"local": "lse"},
+    "bh_mixed": {"local": "lse"},
+    "pop": {"local": "lse"},
 }
 
 

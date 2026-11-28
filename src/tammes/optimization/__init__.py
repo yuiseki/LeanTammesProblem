@@ -9,6 +9,11 @@ import numpy as np
 from ..objectives import Counter
 from .global_search import SearchTrace, basin_hopping, multistart, simulated_annealing
 from .local import LOCAL_METHODS
+from .research import EXTRA_LOCAL, basin_hopping_structured, population_search
+
+LOCAL_METHODS.update(EXTRA_LOCAL)
+STRUCTURED_MOVES = {"bh_rr": "remove_reinsert", "bh_rr_random": "remove_reinsert_random",
+                    "bh_patch": "patch", "bh_mixed": "mixed"}
 
 GLOBAL_METHODS = ("multistart", "bh", "sa")
 
@@ -35,6 +40,10 @@ def optimize(n: int, method: str = "bh", seed: int = 0, max_sweeps: int | None =
         multistart(n, rng, counter, trace=trace, **kw)
     elif method == "bh":
         basin_hopping(n, rng, counter, trace=trace, **kw)
+    elif method in STRUCTURED_MOVES:
+        basin_hopping_structured(n, rng, counter, move=STRUCTURED_MOVES[method], trace=trace, **kw)
+    elif method == "pop":
+        population_search(n, rng, counter, trace=trace, **kw)
     elif method == "sa":
         simulated_annealing(n, rng, counter, trace=trace, **kw)
     else:
