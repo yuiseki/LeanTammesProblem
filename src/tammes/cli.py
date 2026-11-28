@@ -42,15 +42,15 @@ def cmd_optimize(a):
 def cmd_benchmark(a):
     from .bench import run_benchmark
 
-    ns = list(range(a.n_min, a.n_max + 1)) if not a.ns else [int(x) for x in a.ns.split(",")]
-    run_benchmark(ns, methods=a.methods.split(","), seeds=range(a.seed_start, a.seed_start + a.seeds), max_sweeps=a.max_sweeps,
+    ns = list(range(a.n_min, a.n_max + 1)) if not a.ns else [int(x) for x in a.ns.split(",") if x.strip()]
+    run_benchmark(ns, methods=[m for m in a.methods.split(",") if m], seeds=range(a.seed_start, a.seed_start + a.seeds), max_sweeps=a.max_sweeps,
                   out=a.out, params=_parse_kv(a.param), workers=a.workers, max_time=a.max_time)
 
 
 def cmd_compare(a):
     from .bench import run_benchmark
 
-    run_benchmark([a.n], methods=a.methods.split(","), seeds=range(a.seed_start, a.seed_start + a.seeds), max_sweeps=a.max_sweeps,
+    run_benchmark([a.n], methods=[m for m in a.methods.split(",") if m], seeds=range(a.seed_start, a.seed_start + a.seeds), max_sweeps=a.max_sweeps,
                   out=a.out or f"results/compare_n{a.n}.json", params=_parse_kv(a.param), workers=a.workers,
                   max_time=a.max_time)
 
