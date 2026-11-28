@@ -35,7 +35,10 @@ class SearchTrace:
 
 
 def local_solve(X0, counter, local: str = "lse", polish: bool = True, local_kw: dict | None = None):
-    """One local descent: surrogate method, then (optionally) SLP polish."""
+    """One local descent: surrogate method, then (optionally) SLP polish.
+    Raises BudgetExhausted *before* starting when the budget is spent (the
+    local solvers swallow exhaustion mid-run and return their best point)."""
+    counter.check()
     X = LOCAL_METHODS[local](X0, counter, **(local_kw or {}))
     if polish and local != "slp":
         X = slp_polish(X, counter)
