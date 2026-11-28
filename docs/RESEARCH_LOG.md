@@ -290,7 +290,7 @@ within the seed spread. Fibonacci starts are competitive at 8192 but not at
 θ/θ_FT rises slowly with N (0.974 → 0.981), consistent with the hexagonal
 limit where θ/θ_FT → 1.
 
-Decision: hypothesis G is **accepted for N ≥ 512** (E7 + E7b, 7 sizes, 3–4
+Decision: hypothesis G is **accepted for N ≥ 512** (E7 + E7b: 5 sizes from 512 to 8192, 3–4
 seeds each, complete separation from the LSE-only stage at every size ≥ 512).
 Default of `solve_any`: Riesz s = 3 → LSE t_rel = 0.02 → LSE continuation.
 
