@@ -1,13 +1,16 @@
-# tammes-discovery
+# LeanTammesProblem
 
 Numerical lower-bound search for the **Tammes problem** — place N points on the
 unit sphere S² so that the minimum angular separation is as large as possible —
 together with exact, independently verifiable certificates.
 
 It is the numerical counterpart of the Lean 4 library LeanGeodesy (sibling
-folder `../_lean/LeanGeodesy`), which proves upper bounds (for example the
+folder `../LeanGeodesy`), which proves upper bounds (for example the
 Lean-certified `T(18) < acos(317/500) ≈ 50.65414°`). Lower bounds found here are
 exported as rational certificates intended for import into Lean.
+
+This repository was moved from `__yuiseki/tammes-discovery` with its full git
+history (2026-11-29); the Python package and the command are still `tammes`.
 
 ## Install
 
