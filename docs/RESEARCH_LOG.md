@@ -396,7 +396,7 @@ portfolio otherwise (`bh_solver_mix`).
 | bh_mix | **251** | 34 (3), 35 (0), 39 (5) |
 | bh_solver_mix (A3) | 250 | 34 (5), 35 (0), 39 (5) |
 | lse (t = 1e-3) | 249 | 33 (1), 35 (3), 39 (0) |
-| slsqp | 192 | 25, 26, 28, 29, 31, 33, 34, 35, 37, 39, 40 |
+| slsqp | 192 | 25, 26, 29, 31, 33, 34, 35, 37, 39, 40 |
 
 Analysis: at equal time the ranking of E5 reverses for SLSQP (most
 successes per sweep, fewest per second). With 5 s (≈ 2.4× the E5 budget for
