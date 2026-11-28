@@ -1,0 +1,36 @@
+{"n": 128, "seed": 0, "strategy": "hop", "budget": 60.0, "deg": 18.616443827796516, "best_known": 18.6349725962, "time": 60.92374187501264, "first_deg": 18.600646619062616, "hops": 70, "accepted": 3}
+{"n": 128, "seed": 0, "strategy": "hop_k100", "budget": 60.0, "deg": 18.616439186229655, "best_known": 18.6349725962, "time": 60.979285417008214, "first_deg": 18.600646619062616, "hops": 71, "accepted": 4}
+{"n": 128, "seed": 0, "strategy": "global", "budget": 60.0, "deg": 18.609430592452398, "best_known": 18.6349725962, "time": 61.47988495900063, "first_deg": 18.600646619062616, "hops": 75, "accepted": 10}
+{"n": 128, "seed": 0, "strategy": "restart", "budget": 60.0, "deg": 18.613124313364516, "best_known": 18.6349725962, "time": 60.770290916989325, "starts": 31}
+{"n": 128, "seed": 1, "strategy": "hop", "budget": 60.0, "deg": 18.616443318154214, "best_known": 18.6349725962, "time": 60.88695587500115, "first_deg": 18.611273127116267, "hops": 72, "accepted": 6}
+{"n": 128, "seed": 1, "strategy": "hop_k100", "budget": 60.0, "deg": 18.61566262934469, "best_known": 18.6349725962, "time": 61.029195582988905, "first_deg": 18.611273127116267, "hops": 71, "accepted": 1}
+{"n": 128, "seed": 1, "strategy": "global", "budget": 60.0, "deg": 18.612195531578347, "best_known": 18.6349725962, "time": 61.14536754100118, "first_deg": 18.611273127116267, "hops": 80, "accepted": 4}
+{"n": 128, "seed": 1, "strategy": "restart", "budget": 60.0, "deg": 18.61566262249765, "best_known": 18.6349725962, "time": 60.96418670800631, "starts": 32}
+{"n": 128, "seed": 2, "strategy": "hop", "budget": 60.0, "deg": 18.62037639629646, "best_known": 18.6349725962, "time": 61.0934111669776, "first_deg": 18.607317381358435, "hops": 73, "accepted": 5}
+{"n": 128, "seed": 2, "strategy": "hop_k100", "budget": 60.0, "deg": 18.612923294457612, "best_known": 18.6349725962, "time": 61.08201433299109, "first_deg": 18.607317381358435, "hops": 69, "accepted": 1}
+{"n": 128, "seed": 2, "strategy": "global", "budget": 60.0, "deg": 18.615662627310805, "best_known": 18.6349725962, "time": 60.94288683400373, "first_deg": 18.607317381358435, "hops": 82, "accepted": 10}
+{"n": 128, "seed": 2, "strategy": "restart", "budget": 60.0, "deg": 18.615401481323392, "best_known": 18.6349725962, "time": 60.944179208017886, "starts": 31}
+{"n": 256, "seed": 0, "strategy": "hop", "budget": 120.0, "deg": 13.210100421113204, "best_known": 13.2400125295, "time": 122.81612270799815, "first_deg": 13.177075407048822, "hops": 71, "accepted": 6}
+{"n": 256, "seed": 0, "strategy": "hop_k100", "budget": 120.0, "deg": 13.213653933573562, "best_known": 13.2400125295, "time": 122.71858412501751, "first_deg": 13.177075407048822, "hops": 68, "accepted": 4}
+{"n": 256, "seed": 0, "strategy": "global", "budget": 120.0, "deg": 13.20116986940774, "best_known": 13.2400125295, "time": 122.83958020800492, "first_deg": 13.177075407048822, "hops": 78, "accepted": 10}
+{"n": 256, "seed": 0, "strategy": "restart", "budget": 120.0, "deg": 13.189502491901784, "best_known": 13.2400125295, "time": 122.66006125000422, "starts": 25}
+{"n": 256, "seed": 1, "strategy": "hop", "budget": 120.0, "deg": 13.207173248565843, "best_known": 13.2400125295, "time": 122.62555145900114, "first_deg": 13.181171803750967, "hops": 70, "accepted": 8}
+{"n": 256, "seed": 1, "strategy": "hop_k100", "budget": 120.0, "deg": 13.215280737292664, "best_known": 13.2400125295, "time": 122.78581445800955, "first_deg": 13.181171803750967, "hops": 68, "accepted": 3}
+{"n": 256, "seed": 1, "strategy": "global", "budget": 120.0, "deg": 13.212491479278066, "best_known": 13.2400125295, "time": 122.2164302500023, "first_deg": 13.181171803750967, "hops": 85, "accepted": 15}
+{"n": 256, "seed": 1, "strategy": "restart", "budget": 120.0, "deg": 13.188239472793185, "best_known": 13.2400125295, "time": 122.71351520897588, "starts": 27}
+{"n": 256, "seed": 2, "strategy": "hop", "budget": 120.0, "deg": 13.2152806769614, "best_known": 13.2400125295, "time": 122.32930225000018, "first_deg": 13.181740609081764, "hops": 78, "accepted": 10}
+{"n": 256, "seed": 2, "strategy": "hop_k100", "budget": 120.0, "deg": 13.207900108543786, "best_known": 13.2400125295, "time": 122.5792887090065, "first_deg": 13.181740609081764, "hops": 74, "accepted": 5}
+{"n": 256, "seed": 2, "strategy": "global", "budget": 120.0, "deg": 13.21906565569253, "best_known": 13.2400125295, "time": 122.42173391699907, "first_deg": 13.181740609081764, "hops": 85, "accepted": 17}
+{"n": 256, "seed": 2, "strategy": "restart", "budget": 120.0, "deg": 13.186447088919477, "best_known": 13.2400125295, "time": 121.41236924999976, "starts": 26}
+{"n": 512, "seed": 0, "strategy": "hop", "budget": 240.0, "deg": 9.359072731818735, "best_known": 9.3701062079, "time": 244.69315666600596, "first_deg": 9.350415728755415, "hops": 86, "accepted": 8}
+{"n": 512, "seed": 0, "strategy": "hop_k100", "budget": 240.0, "deg": 9.357051150057364, "best_known": 9.3701062079, "time": 244.66287195897894, "first_deg": 9.350415728755415, "hops": 84, "accepted": 4}
+{"n": 512, "seed": 0, "strategy": "global", "budget": 240.0, "deg": 9.354130708759833, "best_known": 9.3701062079, "time": 244.74684279199573, "first_deg": 9.350415728755415, "hops": 90, "accepted": 16}
+{"n": 512, "seed": 0, "strategy": "restart", "budget": 240.0, "deg": 9.356402251248733, "best_known": 9.3701062079, "time": 243.36208116597845, "starts": 28}
+{"n": 512, "seed": 1, "strategy": "hop", "budget": 240.0, "deg": 9.359767744220116, "best_known": 9.3701062079, "time": 244.852182624978, "first_deg": 9.346348626612798, "hops": 86, "accepted": 9}
+{"n": 512, "seed": 1, "strategy": "hop_k100", "budget": 240.0, "deg": 9.355002799130615, "best_known": 9.3701062079, "time": 244.684180457989, "first_deg": 9.346348626612798, "hops": 84, "accepted": 5}
+{"n": 512, "seed": 1, "strategy": "global", "budget": 240.0, "deg": 9.357980149993981, "best_known": 9.3701062079, "time": 244.3590192090196, "first_deg": 9.346348626612798, "hops": 89, "accepted": 10}
+{"n": 512, "seed": 1, "strategy": "restart", "budget": 240.0, "deg": 9.356088368397051, "best_known": 9.3701062079, "time": 241.68192875001114, "starts": 28}
+{"n": 512, "seed": 2, "strategy": "hop", "budget": 240.0, "deg": 9.367214912366887, "best_known": 9.3701062079, "time": 244.62147308301064, "first_deg": 9.356307672888343, "hops": 86, "accepted": 10}
+{"n": 512, "seed": 2, "strategy": "hop_k100", "budget": 240.0, "deg": 9.361761572623031, "best_known": 9.3701062079, "time": 244.58530433301348, "first_deg": 9.356307672888343, "hops": 84, "accepted": 3}
+{"n": 512, "seed": 2, "strategy": "global", "budget": 240.0, "deg": 9.364765192867775, "best_known": 9.3701062079, "time": 244.56586737500038, "first_deg": 9.356307672888343, "hops": 88, "accepted": 13}
+{"n": 512, "seed": 2, "strategy": "restart", "budget": 240.0, "deg": 9.359192781809375, "best_known": 9.3701062079, "time": 246.38166824998916, "starts": 29}

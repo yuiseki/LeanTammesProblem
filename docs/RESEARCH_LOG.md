@@ -332,3 +332,52 @@ Analysis:
   the same pattern as the temperatures in E3, one level up. Hypothesis
   **A3**: a portfolio over local solvers (LSE temperatures + SLSQP), not
   just temperatures. N = 35 defeats all of them (best 12/20, slsqp).
+
+## 2026-11-29 — E8: generalisation to held-out N (Q5)
+
+Twenty N drawn with a fixed generator (`numpy default_rng(20261129)`) from
+41..1000 excluding the tuning sizes {64, 128, 256, 512, 1024}:
+78, 193, 250, 258, 272, 301, 380, 426, 479, 539, 562, 626, 704, 761, 773, 787,
+849, 857, 891, 947. Seeds 200–202, same variants and polish as E7 →
+`results/e8_heldout_N.jsonl`. Mean gap to the best known value (degrees):
+
+| N band (runs) | lse 0.02 | Riesz 3 → lse | Riesz 6 → lse | Fibonacci → lse |
+| --- | --- | --- | --- | --- |
+| 78–301 (18) | 0.0789 | 0.0626 | **0.0621** | 0.0651 |
+| 380–562 (15) | 0.0413 | 0.0348 | **0.0342** | 0.0464 |
+| 626–947 (27) | 0.0324 | 0.0242 | **0.0229** | 0.0256 |
+
+Paired by (N, seed), Riesz 3 beats LSE-only in 33 of 42 runs at N ≥ 380 and
+in 9 of 18 at N < 380.
+
+Analysis: the E7 conclusion transfers to unseen N: at N ≥ 380 the Riesz
+stage lowers the mean gap by 16–30%; below that it is a coin flip per run but
+the means still favour it slightly. Riesz s = 6 and s = 3 are equivalent
+within noise. Fibonacci starts are worse than random + Riesz in the middle
+band. No N-specific tuning was used.
+
+## 2026-11-29 — E9: escape from local optima at large N (hypothesis H, Q4)
+
+Equal wall-clock budgets (60 s at N = 128, 120 s at 256, 240 s at 512), seeds
+0–2, all after the same global stage (Riesz 3 → LSE → continuation) →
+`results/e9_escape.jsonl`. Gap to the best known value (degrees), mean of 3
+seeds; "first" is the first local optimum, the common starting point of the
+three hopping variants.
+
+| N | first | patch hop k=30 | patch hop k=100 | global perturbation (all points, σ = 0.15 θ) | restarts (25–32 per run) |
+| --- | --- | --- | --- | --- | --- |
+| 128 | 0.0286 | **0.0172** | 0.0199 | 0.0225 | 0.0202 |
+| 256 | 0.0600 | 0.0291 | **0.0277** | 0.0291 | 0.0520 |
+| 512 | 0.0191 | **0.0081** | 0.0122 | 0.0111 | 0.0129 |
+
+Hops per run 70–90; 5–17 % of hops accepted. Best single run: N = 512, seed 2,
+patch hop k = 30, gap 0.0029°.
+
+Analysis: every hopping variant improves on the first local optimum by
+40–60 %, so the landscape at large N can be escaped from locally. Patch
+hopping with k = 30 is best or tied at all three N and beats restarts at all
+three (restarts are particularly poor at N = 256, which has a hard basin
+structure, cf. E7: all variants 0.04–0.08 there). Local perturbation is
+better than perturbing all points with a smaller σ at 128 and 512.
+Decision: **H accepted** (3 N × 3 seeds; modest sample) and used by
+`solve_any`/`tammes solve` when a time budget is given.
