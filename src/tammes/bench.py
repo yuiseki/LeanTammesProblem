@@ -29,14 +29,14 @@ def success(theta_deg: float, best: float | None, tol: float = 1e-6) -> bool | N
     return None if best is None else theta_deg >= best - tol
 
 
-def run_one(n, method, seed, max_sweeps, params=None):
+def run_one(n, method, seed, max_sweeps, params=None, max_time=None):
     kw = dict(DEFAULTS.get(method, {}))
     if method == "sa":
         # SA needs a finite schedule: spend ~90% of the budget annealing
         kw["steps"] = int(0.9 * max_sweeps * n)
     kw.update(params or {})
     t = time.perf_counter()
-    X, trace, counter = optimize(n, method, seed=seed, max_sweeps=max_sweeps, **kw)
+    X, trace, counter = optimize(n, method, seed=seed, max_sweeps=max_sweeps, max_time=max_time, **kw)
     dt = time.perf_counter() - t
     md = float(trace.best_f)
     deg = float(np.degrees(np.arccos(min(1.0, md))))
@@ -48,7 +48,10 @@ def run_one(n, method, seed, max_sweeps, params=None):
             if np.degrees(np.arccos(min(1.0, f))) >= best - 1e-6:
                 hit = sw
                 break
-    return {"n": n, "method": method, "seed": seed, "theta_deg": deg, "max_dot": md, "time_s": dt,
+    p_hit = None
+    if best is not None and trace.local_optima:
+        p_hit = float(np.mean([np.degrees(np.arccos(min(1.0, f))) >= best - 1e-6 for f in trace.local_optima]))
+    return {"n": n, "method": method, "seed": seed, "theta_deg": deg, "p_hit_local": p_hit, "max_dot": md, "time_s": dt,
             "counts": counter.as_dict(), "n_local": len(trace.local_optima), "sweeps_to_best": hit,
             "success": success(deg, best), "points": X.tolist()}
 
@@ -68,34 +71,57 @@ def aggregate(runs):
                      "success_rate": None if not succ else sum(succ) / len(succ),
                      "mean_time_s": statistics.mean(r["time_s"] for r in rs),
                      "mean_sweeps": statistics.mean(r["counts"]["sweeps"] for r in rs),
+                     "mean_p_hit_local": (statistics.mean([r["p_hit_local"] for r in rs if r.get("p_hit_local") is not None])
+                                          if any(r.get("p_hit_local") is not None for r in rs) else None),
                      "median_sweeps_to_best": (statistics.median([r["sweeps_to_best"] for r in rs if r["sweeps_to_best"] is not None])
                                                if any(r["sweeps_to_best"] is not None for r in rs) else None)})
     return rows
 
 
 def markdown_table(rows) -> str:
-    out = ["| N | method | runs | best (deg) | median | std | best known | gap | success | sweeps→best (med) | time/run (s) |",
-           "|---|---|---|---|---|---|---|---|---|---|---|"]
+    out = ["| N | method | runs | best (deg) | median | std | best known | gap | success | p_hit/local | sweeps→best (med) | time/run (s) |",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         gap = "" if r["gap_best_deg"] is None else f"{r['gap_best_deg']:.2e}"
         sr = "" if r["success_rate"] is None else f"{r['success_rate']:.2f}"
         stb = "" if r["median_sweeps_to_best"] is None else f"{r['median_sweeps_to_best']:.0f}"
+        ph = "" if r.get("mean_p_hit_local") is None else f"{r['mean_p_hit_local']:.3f}"
         bk = "" if r["best_known_deg"] is None else f"{r['best_known_deg']:.7f}"
         out.append(f"| {r['n']} | {r['method']} | {r['runs']} | {r['best_deg']:.7f} | {r['median_deg']:.7f} | "
-                   f"{r['std_deg']:.2e} | {bk} | {gap} | {sr} | {stb} | {r['mean_time_s']:.2f} |")
+                   f"{r['std_deg']:.2e} | {bk} | {gap} | {sr} | {ph} | {stb} | {r['mean_time_s']:.2f} |")
     return "\n".join(out)
 
 
-def run_benchmark(ns, methods, seeds, max_sweeps, out=None, params=None, quiet=False):
+def _task(args):
+    return run_one(*args)
+
+
+def run_benchmark(ns, methods, seeds, max_sweeps, out=None, params=None, quiet=False, workers: int = 1,
+                  max_time: float | None = None):
+    """Each (n, method, seed) run is independent and deterministic given its
+    seed, so running them in a process pool does not change the numbers
+    (only wall-clock times, which are measured per run)."""
+    params = params or {}
+    tasks = [(n, m, s, max_sweeps, params.get(m) if isinstance(params.get(m), dict) else None, max_time)
+             for n in ns for m in methods for s in seeds]
     runs = []
-    for n in ns:
-        for m in methods:
-            for s in seeds:
-                r = run_one(n, m, s, max_sweeps, (params or {}).get(m) if isinstance((params or {}).get(m), dict) else None)
+    if workers > 1:
+        from concurrent.futures import ProcessPoolExecutor
+
+        with ProcessPoolExecutor(workers) as ex:
+            it = ex.map(_task, tasks)
+            for r in it:
                 runs.append(r)
                 if not quiet:
-                    print(f"N={n:4d} {m:10s} seed={s} theta={r['theta_deg']:.8f} succ={r['success']} "
-                          f"t={r['time_s']:.2f}s sweeps={r['counts']['sweeps']}", flush=True)
+                    print(f"N={r['n']:4d} {r['method']:10s} seed={r['seed']} theta={r['theta_deg']:.8f} "
+                          f"succ={r['success']} t={r['time_s']:.2f}s sweeps={r['counts']['sweeps']}", flush=True)
+    else:
+        for t in tasks:
+            r = run_one(*t)
+            runs.append(r)
+            if not quiet:
+                print(f"N={r['n']:4d} {r['method']:10s} seed={r['seed']} theta={r['theta_deg']:.8f} "
+                      f"succ={r['success']} t={r['time_s']:.2f}s sweeps={r['counts']['sweeps']}", flush=True)
     rows = aggregate(runs)
     if not quiet:
         print(markdown_table(rows))

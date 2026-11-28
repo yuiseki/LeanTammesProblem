@@ -44,14 +44,15 @@ def cmd_benchmark(a):
 
     ns = list(range(a.n_min, a.n_max + 1)) if not a.ns else [int(x) for x in a.ns.split(",")]
     run_benchmark(ns, methods=a.methods.split(","), seeds=range(a.seeds), max_sweeps=a.max_sweeps,
-                  out=a.out, params=_parse_kv(a.param))
+                  out=a.out, params=_parse_kv(a.param), workers=a.workers, max_time=a.max_time)
 
 
 def cmd_compare(a):
     from .bench import run_benchmark
 
     run_benchmark([a.n], methods=a.methods.split(","), seeds=range(a.seeds), max_sweeps=a.max_sweeps,
-                  out=a.out or f"results/compare_n{a.n}.json", params=_parse_kv(a.param))
+                  out=a.out or f"results/compare_n{a.n}.json", params=_parse_kv(a.param), workers=a.workers,
+                  max_time=a.max_time)
 
 
 def cmd_verify(a):
@@ -128,6 +129,8 @@ def main(argv=None):
         b.add_argument("--seeds", type=int, default=5)
         b.add_argument("--max-sweeps", type=int, default=20000)
         b.add_argument("--param", action="append")
+        b.add_argument("--workers", type=int, default=1)
+        b.add_argument("--max-time", type=float, default=None, help="per-run time limit (s)")
         b.add_argument("--out")
         b.set_defaults(f=f)
 
