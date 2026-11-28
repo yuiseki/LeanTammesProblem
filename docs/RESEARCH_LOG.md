@@ -370,11 +370,12 @@ three hopping variants.
 | 256 | 0.0600 | 0.0291 | **0.0277** | 0.0291 | 0.0520 |
 | 512 | 0.0191 | **0.0081** | 0.0122 | 0.0111 | 0.0129 |
 
-Hops per run 70–90; 5–17 % of hops accepted. Best single run: N = 512, seed 2,
+Hops per run 68–90; 4–20 % of hops accepted. Best single run: N = 512, seed 2,
 patch hop k = 30, gap 0.0029°.
 
-Analysis: every hopping variant improves on the first local optimum by
-40–60 %, so the landscape at large N can be escaped from locally. Patch
+Analysis: every hopping variant improves on the first local optimum
+(by 21–54 %; patch hop k = 30 by 40–58 %), so the landscape at large N can be
+escaped from locally. Patch
 hopping with k = 30 is best or tied at all three N and beats restarts at all
 three (restarts are particularly poor at N = 256, which has a hard basin
 structure, cf. E7: all variants 0.04–0.08 there). Local perturbation is
