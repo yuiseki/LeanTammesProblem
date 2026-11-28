@@ -164,3 +164,101 @@ lse is favoured by that selection (regression to the mean). The 74 vs 67–71
 difference is therefore **not** accepted yet. Decision: confirmatory run E5
 on fresh seeds (100–119) and all N = 13..40 (including N not used for
 selection).
+
+---
+
+## 2026-11-29 — Mission reset: algorithm discovery for arbitrary N
+
+The user reset the objective (relayed by the starting session): the target
+is a *general algorithm* for any N ≥ 2, evaluated on radius, gap to the best
+known value, time, complexity, escape from local optima, dependence on the
+initial configuration, scalability (tens to thousands and beyond) and
+generalisation to N not used for tuning. No hard-coded solutions; numerical
+results are not claimed optimal; SVG renders are computed from the real
+coordinates. Formal certification (P6) and the N = 18 focus (P5) are
+de-prioritised; the infrastructure, the baselines (B1, B2) and the
+small-N research loop (E2, E3, E5) are reused.
+
+New questions:
+
+* Q1 scalability: what limits N, and can each step be made O(N log N)?
+* Q2 at large N, what decides the quality: the polish or the basin?
+* Q3 which global stage gives the best basins at large N?
+* Q4 can a local (patch) move escape at large N where full restarts are too
+  expensive?
+* Q5 do the choices tuned on some N carry over to held-out N?
+
+## 2026-11-29 — E6: neighbour lists; polish cost and quality at large N
+
+Bottleneck analysis of the dense pipeline (B2): every LSE evaluation and
+every SLP iteration builds all N²/2 inner products, and the LP itself
+dominates (HiGHS dual simplex 0.13 s/LP at N = 256, ~8.8 s/LP at N = 1024
+measured with `experiments/scaling` probes).
+
+Changes (`src/tammes/sparse.py`, tests in `tests/test_sparse.py`):
+KD-tree neighbour lists for `max_dot`, LSE (pairs within 36 t of the max),
+overlap penalty, truncated Riesz, and the SLP polish (candidate pairs only;
+HiGHS interior point, 4–6× faster per LP than dual simplex at N = 256/1024
+with equal or better per-step progress).
+
+**Bug found by the probe (E6.1).** The relative temperature was first scaled
+by `1 − max_dot(X0)` of the *start*; a random start at N = 1024 has a minimum
+angle of 0.016°, so t ≈ 4·10⁻¹⁰ and the LSE stage did nothing (3.76° after
+LSE, all work left to the LP polish, 362 s). Fixed: scale by
+`1 − cos θ_FT(N)` (Fejes Tóth bound; an N-generic length scale, not a
+solution). After the fix, N = 1024 from a random start: 6.6253° in 31 s
+(dense pipeline, same budget class: 6.6245° in 161 s).
+
+**E6.2 polishers from the same sparse-LSE output** (`experiments/scaling/polishers.py`,
+random init, seeds 0–2; values in degrees):
+
+| N | spread between seeds | spread between polishers (same seed) | time slp / lse-continuation / feasibility |
+| --- | --- | --- | --- |
+| 64 | 0.10 | ≤ 0.004 | 0.24 / 0.4–0.6 / 1.0–1.2 s |
+| 256 | 0.02 | ≤ 0.001 | 1.6 / 2.8 / 6.4 s |
+| 1024 (seed 0) | – | 0.0005 | 29.5 / 11.5 / 21.4 s |
+
+Analysis: at large N the polish does not decide the quality — the basin the
+surrogate stage ends in does (Q2). The LP-free LSE continuation polish
+(t_rel 1e-2 → 1e-6) is as good as the SLP polish and the only one whose cost
+stays O(N log N) per evaluation. Hypothesis **F** (target-angle feasibility by
+overlap minimisation, the "quasi-physical" method of circle packing) gives the
+same values as the other polishers: it does not escape the basin; rejected as
+a polish (kept in `sparse.py` for E9-type experiments).
+
+## 2026-11-29 — E7: global stage at N = 128..1024 (hypothesis G)
+
+Hypothesis G: a low-exponent Riesz energy fixes the global arrangement of
+the 12+ disclinations (5-coordinated points) better than the max-min
+surrogate; switching to LSE afterwards then lands in better basins at
+large N. (At small N, E2 showed that continuation in s collapses diversity;
+G is about the large-N regime.)
+
+Setup: `experiments/scaling/global_stage.py`, seeds 0–3, each variant
+followed by the same LSE-continuation polish → `results/e7_global_stage.jsonl`,
+table by `benchmarks/e7_table.py`. Mean gap to the best known value in degrees
+(best of 4 in parentheses); mean time.
+
+| variant | N=128 | N=256 | N=512 | N=1024 | s (N=1024) |
+| --- | --- | --- | --- | --- | --- |
+| lse t_rel=0.005 | 0.105 (0.077) | 0.086 (0.048) | 0.033 (0.021) | 0.030 (0.024) | 19.8 |
+| lse t_rel=0.02 | 0.058 (0.020) | 0.069 (0.054) | 0.035 (0.027) | 0.030 (0.027) | 16.9 |
+| lse t_rel=0.05 | 0.032 (0.019) | 0.072 (0.057) | 0.030 (0.021) | 0.027 (0.020) | 16.7 |
+| lse t_rel=0.1 | 0.057 (0.019) | 0.061 (0.032) | 0.024 (0.019) | 0.025 (0.022) | 16.4 |
+| Riesz s=3 → lse 0.02 | 0.032 (0.024) | 0.064 (0.058) | **0.018 (0.014)** | **0.019 (0.016)** | 18.9 |
+| Riesz s=6 → lse 0.02 | 0.043 (0.020) | 0.063 (0.056) | 0.023 (0.013) | 0.020 (0.017) | 18.4 |
+| Riesz s=12 → lse 0.02 | 0.060 (0.024) | 0.078 (0.067) | 0.029 (0.027) | 0.026 (0.021) | 17.5 |
+| Fibonacci → lse 0.02 | 0.034 | 0.044 | 0.017 | 0.030 (0.022) | 16.0 |
+
+Observation: at N = 512 and 1024 the low-s Riesz stage (s = 3, 6) gives the
+smallest gaps; at N = 512 every Riesz-3 run beat every LSE-0.02 run (worst
+Riesz-3 gap 0.022 < best LSE-0.02 gap 0.027 — read off the JSON). At N ≤ 256
+the differences are within the seed spread. Fibonacci initialisation is
+nearly deterministic (identical gaps across seeds except N = 1024). The cost
+of the Riesz stage is ~10% of the run. Larger LSE temperature also helps
+slightly at large N.
+
+Analysis: supports G at N ≥ 512 (4 seeds only — confirmation at N = 2048..8192
+with fresh seeds is E7b). Decision: the scalable pipeline
+(`optimization/scalable.py`) uses Riesz s = 3 → LSE t_rel = 0.02 → LSE
+continuation by default, pending E7b.
