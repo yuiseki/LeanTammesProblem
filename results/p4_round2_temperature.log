@@ -241,3 +241,202 @@ N=  26 lse_mix    seed=9 theta=41.03766161 succ=True t=3.59s sweeps=20000
 N=  26 bh_mix     seed=0 theta=41.03766161 succ=True t=3.62s sweeps=20000
 N=  26 bh_mix     seed=1 theta=41.03766161 succ=True t=3.45s sweeps=20000
 N=  26 bh_mix     seed=2 theta=41.03766161 succ=True t=3.60s sweeps=20000
+N=  26 bh_mix     seed=3 theta=41.03766161 succ=True t=3.65s sweeps=20000
+N=  26 bh_mix     seed=4 theta=41.03766161 succ=True t=3.48s sweeps=20000
+N=  26 bh_mix     seed=5 theta=41.03766161 succ=True t=3.33s sweeps=20000
+N=  26 bh_mix     seed=6 theta=41.03766161 succ=True t=3.67s sweeps=20000
+N=  26 bh_mix     seed=7 theta=41.03766161 succ=True t=3.71s sweeps=20000
+N=  26 bh_mix     seed=8 theta=41.03766161 succ=True t=3.75s sweeps=20000
+N=  26 bh_mix     seed=9 theta=41.03766161 succ=True t=3.77s sweeps=20000
+N=  28 lse_t3e-3  seed=0 theta=39.35514357 succ=True t=3.30s sweeps=20000
+N=  28 lse_t3e-3  seed=1 theta=39.35514357 succ=True t=3.39s sweeps=20000
+N=  28 lse_t3e-3  seed=2 theta=39.35514357 succ=True t=3.32s sweeps=20000
+N=  28 lse_t3e-3  seed=3 theta=39.35514357 succ=True t=3.23s sweeps=20000
+N=  28 lse_t3e-3  seed=4 theta=39.34645087 succ=False t=3.24s sweeps=20000
+N=  28 lse_t3e-3  seed=5 theta=39.35514357 succ=True t=3.23s sweeps=20000
+N=  28 lse_t3e-3  seed=6 theta=39.35514357 succ=True t=3.32s sweeps=20000
+N=  28 lse_t3e-3  seed=7 theta=39.35514357 succ=True t=3.29s sweeps=20000
+N=  28 lse_t3e-3  seed=8 theta=39.35514357 succ=True t=3.21s sweeps=20000
+N=  28 lse_t3e-3  seed=9 theta=39.34645087 succ=False t=3.32s sweeps=20000
+N=  28 lse_t1e-2  seed=0 theta=39.35514357 succ=True t=4.67s sweeps=20000
+N=  28 lse_t1e-2  seed=1 theta=39.35514357 succ=True t=4.62s sweeps=20000
+N=  28 lse_t1e-2  seed=2 theta=39.34645087 succ=False t=4.73s sweeps=20000
+N=  28 lse_t1e-2  seed=3 theta=39.34645087 succ=False t=4.62s sweeps=20000
+N=  28 lse_t1e-2  seed=4 theta=39.35514357 succ=True t=4.72s sweeps=20000
+N=  28 lse_t1e-2  seed=5 theta=39.35514357 succ=True t=4.71s sweeps=20000
+N=  28 lse_t1e-2  seed=6 theta=39.35514357 succ=True t=4.82s sweeps=20000
+N=  28 lse_t1e-2  seed=7 theta=39.35514357 succ=True t=4.73s sweeps=20000
+N=  28 lse_t1e-2  seed=8 theta=39.35514357 succ=True t=4.90s sweeps=20000
+N=  28 lse_t1e-2  seed=9 theta=39.35514357 succ=True t=4.75s sweeps=20000
+N=  28 lse_t3e-2  seed=0 theta=39.13142671 succ=False t=6.22s sweeps=20000
+N=  28 lse_t3e-2  seed=1 theta=39.13142671 succ=False t=6.26s sweeps=20000
+N=  28 lse_t3e-2  seed=2 theta=39.13142671 succ=False t=6.21s sweeps=20000
+N=  28 lse_t3e-2  seed=3 theta=39.13142671 succ=False t=6.32s sweeps=20000
+N=  28 lse_t3e-2  seed=4 theta=39.13142671 succ=False t=6.28s sweeps=20000
+N=  28 lse_t3e-2  seed=5 theta=39.13142671 succ=False t=6.28s sweeps=20000
+N=  28 lse_t3e-2  seed=6 theta=39.13142671 succ=False t=6.37s sweeps=20000
+N=  28 lse_t3e-2  seed=7 theta=39.13142671 succ=False t=6.28s sweeps=20000
+N=  28 lse_t3e-2  seed=8 theta=39.13142671 succ=False t=6.27s sweeps=20000
+N=  28 lse_t3e-2  seed=9 theta=39.13142671 succ=False t=6.35s sweeps=20000
+N=  28 lse_mix    seed=0 theta=39.35514357 succ=True t=3.47s sweeps=20000
+N=  28 lse_mix    seed=1 theta=39.34645087 succ=False t=4.11s sweeps=20000
+N=  28 lse_mix    seed=2 theta=39.35514357 succ=True t=3.61s sweeps=20000
+N=  28 lse_mix    seed=3 theta=39.35514357 succ=True t=3.62s sweeps=20000
+N=  28 lse_mix    seed=4 theta=39.35514357 succ=True t=3.85s sweeps=20000
+N=  28 lse_mix    seed=5 theta=39.35514357 succ=True t=3.91s sweeps=20000
+N=  28 lse_mix    seed=6 theta=39.34645087 succ=False t=3.84s sweeps=20000
+N=  28 lse_mix    seed=7 theta=39.35514357 succ=True t=3.60s sweeps=20000
+N=  28 lse_mix    seed=8 theta=39.35514357 succ=True t=3.65s sweeps=20000
+N=  28 lse_mix    seed=9 theta=39.34645087 succ=False t=3.70s sweeps=20000
+N=  28 bh_mix     seed=0 theta=39.35514357 succ=True t=4.03s sweeps=20000
+N=  28 bh_mix     seed=1 theta=39.35514357 succ=True t=3.74s sweeps=20000
+N=  28 bh_mix     seed=2 theta=39.35514357 succ=True t=4.05s sweeps=20000
+N=  28 bh_mix     seed=3 theta=39.35514357 succ=True t=3.72s sweeps=20000
+N=  28 bh_mix     seed=4 theta=39.35514357 succ=True t=3.84s sweeps=20000
+N=  28 bh_mix     seed=5 theta=39.35514357 succ=True t=3.48s sweeps=20000
+N=  28 bh_mix     seed=6 theta=39.35514357 succ=True t=3.62s sweeps=20000
+N=  28 bh_mix     seed=7 theta=39.35514357 succ=True t=3.79s sweeps=20000
+N=  28 bh_mix     seed=8 theta=39.35514357 succ=True t=3.53s sweeps=20000
+N=  28 bh_mix     seed=9 theta=39.35514357 succ=True t=3.80s sweeps=20000
+N=  29 lse_t3e-3  seed=0 theta=38.71365119 succ=True t=3.47s sweeps=20000
+N=  29 lse_t3e-3  seed=1 theta=38.71365119 succ=True t=3.48s sweeps=20000
+N=  29 lse_t3e-3  seed=2 theta=38.71365119 succ=True t=3.39s sweeps=20000
+N=  29 lse_t3e-3  seed=3 theta=38.71365119 succ=True t=3.51s sweeps=20000
+N=  29 lse_t3e-3  seed=4 theta=38.71365119 succ=True t=3.58s sweeps=20000
+N=  29 lse_t3e-3  seed=5 theta=38.71365119 succ=True t=3.63s sweeps=20000
+N=  29 lse_t3e-3  seed=6 theta=38.71365119 succ=True t=3.44s sweeps=20000
+N=  29 lse_t3e-3  seed=7 theta=38.71365119 succ=True t=3.57s sweeps=20000
+N=  29 lse_t3e-3  seed=8 theta=38.71365119 succ=True t=3.52s sweeps=20000
+N=  29 lse_t3e-3  seed=9 theta=38.71365119 succ=True t=3.39s sweeps=20000
+N=  29 lse_t1e-2  seed=0 theta=38.70739214 succ=False t=6.73s sweeps=20000
+N=  29 lse_t1e-2  seed=1 theta=38.70739214 succ=False t=6.17s sweeps=20000
+N=  29 lse_t1e-2  seed=2 theta=38.70739214 succ=False t=6.60s sweeps=20000
+N=  29 lse_t1e-2  seed=3 theta=38.70739214 succ=False t=6.43s sweeps=20000
+N=  29 lse_t1e-2  seed=4 theta=38.70739214 succ=False t=6.10s sweeps=20000
+N=  29 lse_t1e-2  seed=5 theta=38.70739214 succ=False t=6.19s sweeps=20000
+N=  29 lse_t1e-2  seed=6 theta=38.70739214 succ=False t=6.07s sweeps=20000
+N=  29 lse_t1e-2  seed=7 theta=38.70739214 succ=False t=6.31s sweeps=20000
+N=  29 lse_t1e-2  seed=8 theta=38.70739214 succ=False t=6.66s sweeps=20000
+N=  29 lse_t1e-2  seed=9 theta=38.70739214 succ=False t=6.22s sweeps=20000
+N=  29 lse_t3e-2  seed=0 theta=38.59929665 succ=False t=7.00s sweeps=20000
+N=  29 lse_t3e-2  seed=1 theta=38.59929665 succ=False t=6.65s sweeps=20000
+N=  29 lse_t3e-2  seed=2 theta=38.59929665 succ=False t=6.85s sweeps=20000
+N=  29 lse_t3e-2  seed=3 theta=38.59929665 succ=False t=7.02s sweeps=20000
+N=  29 lse_t3e-2  seed=4 theta=38.59929665 succ=False t=6.82s sweeps=20000
+N=  29 lse_t3e-2  seed=5 theta=38.59929665 succ=False t=6.95s sweeps=20000
+N=  29 lse_t3e-2  seed=6 theta=38.59929665 succ=False t=6.67s sweeps=20000
+N=  29 lse_t3e-2  seed=7 theta=38.59929665 succ=False t=6.79s sweeps=20000
+N=  29 lse_t3e-2  seed=8 theta=38.59929665 succ=False t=6.92s sweeps=20000
+N=  29 lse_t3e-2  seed=9 theta=38.59929665 succ=False t=6.95s sweeps=20000
+N=  29 lse_mix    seed=0 theta=38.71365119 succ=True t=4.55s sweeps=20000
+N=  29 lse_mix    seed=1 theta=38.71365119 succ=True t=4.17s sweeps=20000
+N=  29 lse_mix    seed=2 theta=38.71365119 succ=True t=4.35s sweeps=20000
+N=  29 lse_mix    seed=3 theta=38.70937744 succ=False t=4.55s sweeps=20000
+N=  29 lse_mix    seed=4 theta=38.70937744 succ=False t=4.29s sweeps=20000
+N=  29 lse_mix    seed=5 theta=38.71365119 succ=True t=4.53s sweeps=20000
+N=  29 lse_mix    seed=6 theta=38.71365119 succ=True t=4.12s sweeps=20000
+N=  29 lse_mix    seed=7 theta=38.71365119 succ=True t=4.24s sweeps=20000
+N=  29 lse_mix    seed=8 theta=38.71365119 succ=True t=4.46s sweeps=20000
+N=  29 lse_mix    seed=9 theta=38.71365119 succ=True t=4.22s sweeps=20000
+N=  29 bh_mix     seed=0 theta=38.71365119 succ=True t=4.88s sweeps=20000
+N=  29 bh_mix     seed=1 theta=38.70937744 succ=False t=3.93s sweeps=20000
+N=  29 bh_mix     seed=2 theta=38.71365119 succ=True t=4.29s sweeps=20000
+N=  29 bh_mix     seed=3 theta=38.71365119 succ=True t=3.90s sweeps=20000
+N=  29 bh_mix     seed=4 theta=38.71365119 succ=True t=4.86s sweeps=20000
+N=  29 bh_mix     seed=5 theta=38.71365119 succ=True t=4.32s sweeps=20000
+N=  29 bh_mix     seed=6 theta=38.71365119 succ=True t=4.49s sweeps=20000
+N=  29 bh_mix     seed=7 theta=38.70937744 succ=False t=4.21s sweeps=20000
+N=  29 bh_mix     seed=8 theta=38.71365119 succ=True t=4.36s sweeps=20000
+N=  29 bh_mix     seed=9 theta=38.71365119 succ=True t=4.89s sweeps=20000
+N=  31 lse_t3e-3  seed=0 theta=37.70982914 succ=True t=3.25s sweeps=20000
+N=  31 lse_t3e-3  seed=1 theta=37.70982914 succ=True t=3.42s sweeps=20000
+N=  31 lse_t3e-3  seed=2 theta=37.70982914 succ=True t=3.43s sweeps=20000
+N=  31 lse_t3e-3  seed=3 theta=37.70982914 succ=True t=3.27s sweeps=20000
+N=  31 lse_t3e-3  seed=4 theta=37.70982914 succ=True t=3.12s sweeps=20000
+N=  31 lse_t3e-3  seed=5 theta=37.70982914 succ=True t=3.22s sweeps=20000
+N=  31 lse_t3e-3  seed=6 theta=37.70982914 succ=True t=3.34s sweeps=20000
+N=  31 lse_t3e-3  seed=7 theta=37.70982914 succ=True t=3.19s sweeps=20000
+N=  31 lse_t3e-3  seed=8 theta=37.70982914 succ=True t=3.05s sweeps=20000
+N=  31 lse_t3e-3  seed=9 theta=37.70982914 succ=True t=3.14s sweeps=20000
+N=  31 lse_t1e-2  seed=0 theta=37.68900706 succ=False t=5.56s sweeps=20000
+N=  31 lse_t1e-2  seed=1 theta=37.68900706 succ=False t=5.63s sweeps=20000
+N=  31 lse_t1e-2  seed=2 theta=37.68900706 succ=False t=5.70s sweeps=20000
+N=  31 lse_t1e-2  seed=3 theta=37.68900706 succ=False t=5.57s sweeps=20000
+N=  31 lse_t1e-2  seed=4 theta=37.68900706 succ=False t=5.55s sweeps=20000
+N=  31 lse_t1e-2  seed=5 theta=37.68900706 succ=False t=5.57s sweeps=20000
+N=  31 lse_t1e-2  seed=6 theta=37.68900706 succ=False t=5.63s sweeps=20000
+N=  31 lse_t1e-2  seed=7 theta=37.68900706 succ=False t=5.70s sweeps=20000
+N=  31 lse_t1e-2  seed=8 theta=37.68900706 succ=False t=5.60s sweeps=20000
+N=  31 lse_t1e-2  seed=9 theta=37.68900706 succ=False t=5.51s sweeps=20000
+N=  31 lse_t3e-2  seed=0 theta=37.64072311 succ=False t=6.89s sweeps=20000
+N=  31 lse_t3e-2  seed=1 theta=37.64072311 succ=False t=6.95s sweeps=20000
+N=  31 lse_t3e-2  seed=2 theta=37.64072311 succ=False t=7.03s sweeps=20000
+N=  31 lse_t3e-2  seed=3 theta=37.64072311 succ=False t=6.82s sweeps=20000
+N=  31 lse_t3e-2  seed=4 theta=37.64072311 succ=False t=6.82s sweeps=20000
+N=  31 lse_t3e-2  seed=5 theta=37.64072311 succ=False t=6.80s sweeps=20000
+N=  31 lse_t3e-2  seed=6 theta=37.64072311 succ=False t=6.94s sweeps=20000
+N=  31 lse_t3e-2  seed=7 theta=37.68547474 succ=False t=6.87s sweeps=20000
+N=  31 lse_t3e-2  seed=8 theta=37.64072311 succ=False t=6.89s sweeps=20000
+N=  31 lse_t3e-2  seed=9 theta=37.64072311 succ=False t=6.92s sweeps=20000
+N=  31 lse_mix    seed=0 theta=37.70982914 succ=True t=3.34s sweeps=20000
+N=  31 lse_mix    seed=1 theta=37.70982914 succ=True t=3.82s sweeps=20000
+N=  31 lse_mix    seed=2 theta=37.70982914 succ=True t=3.91s sweeps=20000
+N=  31 lse_mix    seed=3 theta=37.70982914 succ=True t=3.53s sweeps=20000
+N=  31 lse_mix    seed=4 theta=37.70982914 succ=True t=3.92s sweeps=20000
+N=  31 lse_mix    seed=5 theta=37.70982914 succ=True t=3.64s sweeps=20000
+N=  31 lse_mix    seed=6 theta=37.70982914 succ=True t=3.76s sweeps=20000
+N=  31 lse_mix    seed=7 theta=37.70982914 succ=True t=3.64s sweeps=20000
+N=  31 lse_mix    seed=8 theta=37.70982914 succ=True t=3.69s sweeps=20000
+N=  31 lse_mix    seed=9 theta=37.70982914 succ=True t=3.64s sweeps=20000
+N=  31 bh_mix     seed=0 theta=37.70982914 succ=True t=3.70s sweeps=20000
+N=  31 bh_mix     seed=1 theta=37.70982914 succ=True t=3.58s sweeps=20000
+N=  31 bh_mix     seed=2 theta=37.70982914 succ=True t=3.57s sweeps=20000
+N=  31 bh_mix     seed=3 theta=37.70982914 succ=True t=3.54s sweeps=20000
+N=  31 bh_mix     seed=4 theta=37.70982914 succ=True t=3.99s sweeps=20000
+N=  31 bh_mix     seed=5 theta=37.70982914 succ=True t=3.60s sweeps=20000
+N=  31 bh_mix     seed=6 theta=37.70982914 succ=True t=3.82s sweeps=20000
+N=  31 bh_mix     seed=7 theta=37.70982914 succ=True t=3.54s sweeps=20000
+N=  31 bh_mix     seed=8 theta=37.70982914 succ=True t=3.46s sweeps=20000
+N=  31 bh_mix     seed=9 theta=37.70982914 succ=True t=3.66s sweeps=20000
+| N | method | runs | best (deg) | median | std | best known | gap | success | p_hit/local | sweeps→best (med) | time/run (s) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 13 | bh_mix | 10 | 57.1367031 | 57.1367031 | 6.30e-14 | 57.1367031 | 2.19e-11 | 1.00 | 0.188 | 2102 | 3.09 |
+| 13 | lse_mix | 10 | 57.1367031 | 57.1367031 | 5.26e-14 | 57.1367031 | 2.19e-11 | 1.00 | 0.161 | 1542 | 2.97 |
+| 13 | lse_t1e-2 | 10 | 57.1367031 | 57.1367031 | 5.91e-14 | 57.1367031 | 2.19e-11 | 1.00 | 0.081 | 2213 | 3.71 |
+| 13 | lse_t3e-2 | 10 | 57.1367031 | 57.1367031 | 5.26e-14 | 57.1367031 | 2.19e-11 | 1.00 | 0.132 | 634 | 4.48 |
+| 13 | lse_t3e-3 | 10 | 57.1367031 | 57.1367031 | 1.11e-13 | 57.1367031 | 2.19e-11 | 1.00 | 0.079 | 3021 | 2.76 |
+| 19 | bh_mix | 10 | 47.6919141 | 47.6919141 | 2.21e-13 | 47.6919141 | -6.59e-11 | 1.00 | 0.595 | 293 | 3.47 |
+| 19 | lse_mix | 10 | 47.6919141 | 47.6919141 | 2.22e-13 | 47.6919141 | -6.59e-11 | 1.00 | 0.570 | 293 | 3.37 |
+| 19 | lse_t1e-2 | 10 | 47.6919141 | 47.6919141 | 8.41e-14 | 47.6919141 | -6.60e-11 | 1.00 | 0.722 | 258 | 4.49 |
+| 19 | lse_t3e-2 | 10 | 47.6919141 | 47.6919141 | 2.30e-13 | 47.6919141 | -6.60e-11 | 1.00 | 0.350 | 398 | 5.18 |
+| 19 | lse_t3e-3 | 10 | 47.6919141 | 47.6919141 | 1.61e-13 | 47.6919141 | -6.58e-11 | 1.00 | 0.671 | 494 | 2.86 |
+| 21 | bh_mix | 10 | 45.6132231 | 45.6132231 | 9.30e-04 | 45.6132231 | -6.71e-11 | 0.60 | 0.029 | 3819 | 3.49 |
+| 21 | lse_mix | 10 | 45.6132231 | 45.6132231 | 8.70e-04 | 45.6132231 | -6.71e-11 | 0.70 | 0.042 | 6337 | 3.35 |
+| 21 | lse_t1e-2 | 10 | 45.6113242 | 45.6113242 | 2.76e-14 | 45.6132231 | 1.90e-03 | 0.00 | 0.000 |  | 4.68 |
+| 21 | lse_t3e-2 | 10 | 45.5892407 | 45.5892407 | 3.28e-14 | 45.6132231 | 2.40e-02 | 0.00 | 0.000 |  | 5.91 |
+| 21 | lse_t3e-3 | 10 | 45.6113242 | 45.6113242 | 7.95e-14 | 45.6132231 | 1.90e-03 | 0.00 | 0.000 |  | 3.22 |
+| 25 | bh_mix | 10 | 41.6344613 | 41.6344613 | 2.82e-13 | 41.6344613 | -5.76e-12 | 1.00 | 0.091 | 3686 | 3.64 |
+| 25 | lse_mix | 10 | 41.6344613 | 41.6344613 | 9.14e-14 | 41.6344613 | -5.79e-12 | 1.00 | 0.138 | 2312 | 3.35 |
+| 25 | lse_t1e-2 | 10 | 41.6344613 | 41.6344613 | 1.37e-03 | 41.6344613 | -5.83e-12 | 0.90 | 0.051 | 3104 | 4.80 |
+| 25 | lse_t3e-2 | 10 | 41.6344613 | 41.6344613 | 5.12e-14 | 41.6344613 | -5.81e-12 | 1.00 | 0.874 | 251 | 6.01 |
+| 25 | lse_t3e-3 | 10 | 41.6344613 | 41.6344613 | 6.29e-14 | 41.6344613 | -5.76e-12 | 1.00 | 0.148 | 1652 | 3.01 |
+| 26 | bh_mix | 10 | 41.0376616 | 41.0376616 | 3.53e-13 | 41.0376616 | -5.20e-11 | 1.00 | 0.041 | 7158 | 3.60 |
+| 26 | lse_mix | 10 | 41.0376616 | 41.0376616 | 1.16e-03 | 41.0376616 | -5.22e-11 | 0.80 | 0.025 | 10822 | 3.43 |
+| 26 | lse_t1e-2 | 10 | 41.0376616 | 41.0376616 | 4.23e-12 | 41.0376616 | -5.21e-11 | 1.00 | 0.042 | 5930 | 4.96 |
+| 26 | lse_t3e-2 | 10 | 40.9184111 | 40.9184111 | 4.87e-14 | 41.0376616 | 1.19e-01 | 0.00 | 0.000 |  | 5.80 |
+| 26 | lse_t3e-3 | 10 | 41.0376616 | 41.0376616 | 3.81e-13 | 41.0376616 | -5.20e-11 | 1.00 | 0.097 | 1586 | 3.23 |
+| 28 | bh_mix | 10 | 39.3551436 | 39.3551436 | 4.55e-12 | 39.3551436 | 1.58e-11 | 1.00 | 0.031 | 11417 | 3.76 |
+| 28 | lse_mix | 10 | 39.3551436 | 39.3551436 | 3.98e-03 | 39.3551436 | 1.60e-11 | 0.70 | 0.024 | 6990 | 3.74 |
+| 28 | lse_t1e-2 | 10 | 39.3551436 | 39.3551436 | 3.48e-03 | 39.3551436 | 1.60e-11 | 0.80 | 0.019 | 5669 | 4.73 |
+| 28 | lse_t3e-2 | 10 | 39.1314267 | 39.1314267 | 5.93e-14 | 39.3551436 | 2.24e-01 | 0.00 | 0.000 |  | 6.28 |
+| 28 | lse_t3e-3 | 10 | 39.3551436 | 39.3551436 | 3.48e-03 | 39.3551436 | 1.59e-11 | 0.80 | 0.050 | 4064 | 3.29 |
+| 29 | bh_mix | 10 | 38.7136512 | 38.7136512 | 1.71e-03 | 38.7136512 | -5.80e-11 | 0.80 | 0.054 | 3940 | 4.41 |
+| 29 | lse_mix | 10 | 38.7136512 | 38.7136512 | 1.71e-03 | 38.7136512 | -5.85e-11 | 0.80 | 0.035 | 3238 | 4.35 |
+| 29 | lse_t1e-2 | 10 | 38.7073921 | 38.7073921 | 2.07e-13 | 38.7136512 | 6.26e-03 | 0.00 | 0.000 |  | 6.35 |
+| 29 | lse_t3e-2 | 10 | 38.5992967 | 38.5992967 | 1.03e-13 | 38.7136512 | 1.14e-01 | 0.00 | 0.000 |  | 6.86 |
+| 29 | lse_t3e-3 | 10 | 38.7136512 | 38.7136512 | 2.23e-13 | 38.7136512 | -5.84e-11 | 1.00 | 0.121 | 5459 | 3.50 |
+| 31 | bh_mix | 10 | 37.7098291 | 37.7098291 | 2.18e-13 | 37.7098291 | -9.57e-12 | 1.00 | 0.175 | 4525 | 3.65 |
+| 31 | lse_mix | 10 | 37.7098291 | 37.7098291 | 2.80e-13 | 37.7098291 | -9.52e-12 | 1.00 | 0.143 | 3554 | 3.69 |
+| 31 | lse_t1e-2 | 10 | 37.6890071 | 37.6890071 | 1.19e-13 | 37.7098291 | 2.08e-02 | 0.00 | 0.000 |  | 5.60 |
+| 31 | lse_t3e-2 | 10 | 37.6854747 | 37.6407231 | 1.34e-02 | 37.7098291 | 2.44e-02 | 0.00 | 0.000 |  | 6.89 |
+| 31 | lse_t3e-3 | 10 | 37.7098291 | 37.7098291 | 2.08e-13 | 37.7098291 | -9.61e-12 | 1.00 | 0.342 | 1238 | 3.24 |

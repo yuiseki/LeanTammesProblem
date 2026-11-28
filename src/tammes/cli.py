@@ -43,14 +43,14 @@ def cmd_benchmark(a):
     from .bench import run_benchmark
 
     ns = list(range(a.n_min, a.n_max + 1)) if not a.ns else [int(x) for x in a.ns.split(",")]
-    run_benchmark(ns, methods=a.methods.split(","), seeds=range(a.seeds), max_sweeps=a.max_sweeps,
+    run_benchmark(ns, methods=a.methods.split(","), seeds=range(a.seed_start, a.seed_start + a.seeds), max_sweeps=a.max_sweeps,
                   out=a.out, params=_parse_kv(a.param), workers=a.workers, max_time=a.max_time)
 
 
 def cmd_compare(a):
     from .bench import run_benchmark
 
-    run_benchmark([a.n], methods=a.methods.split(","), seeds=range(a.seeds), max_sweeps=a.max_sweeps,
+    run_benchmark([a.n], methods=a.methods.split(","), seeds=range(a.seed_start, a.seed_start + a.seeds), max_sweeps=a.max_sweeps,
                   out=a.out or f"results/compare_n{a.n}.json", params=_parse_kv(a.param), workers=a.workers,
                   max_time=a.max_time)
 
@@ -130,6 +130,7 @@ def main(argv=None):
             b.add_argument("--n", type=int, required=True)
             b.add_argument("--methods", default="lse,rgd,riesz,slsqp,multistart,bh,sa")
         b.add_argument("--seeds", type=int, default=5)
+        b.add_argument("--seed-start", type=int, default=0)
         b.add_argument("--max-sweeps", type=int, default=20000)
         b.add_argument("--param", action="append")
         b.add_argument("--workers", type=int, default=1)
