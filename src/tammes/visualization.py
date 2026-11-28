@@ -14,12 +14,13 @@ zlib (no plotting library).  Same input -> byte-identical output.
 
 from __future__ import annotations
 
+import math
 import struct
 import zlib
 
 import numpy as np
 
-from .geometry import max_dot, normalize
+from .geometry import normalize
 from .sparse import max_dot_sparse, pairs_above
 
 
@@ -69,23 +70,39 @@ def render_svg(X: np.ndarray, title: str = "", size: int = 360) -> str:
     k_circ = 96 if small else 20
     sw = 1.2 if small else 0.4
     R = size * 0.45
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{2 * size}" height="{size + 40}" '
-           f'viewBox="0 0 {2 * size} {size + 40}">',
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{2 * size}" height="{size + 60}" '
+           f'viewBox="0 0 {2 * size} {size + 60}">',
            f'<rect width="100%" height="100%" fill="#ffffff"/>',
            f'<text x="{size}" y="22" text-anchor="middle" font-family="sans-serif" font-size="15">'
-           f'{title} N={n} theta={np.degrees(theta):.8f} deg, caps of radius theta/2; '
+           f'{title} N={n} theta={np.degrees(theta):.8f} deg, caps of radius theta/2</text>',
+           f'<text x="{size}" y="42" text-anchor="middle" font-family="sans-serif" font-size="12">'
            f'Delaunay degree 5 red, 6 grey, 7 blue (#5={int(np.sum(degs == 5))}, #7={int(np.sum(degs == 7))})</text>']
     for vi, view in enumerate([np.array([0, 0, 1.0]), np.array([0, 0, -1.0])]):
         v, u, w = _basis(view)
-        cx, cy = size * vi + size / 2, 40 + size / 2
+        cx, cy = size * vi + size / 2, 60 + size / 2
 
         def proj(P):
             return cx + R * (P @ u), cy - R * (P @ w)
 
         out.append(f'<circle cx="{cx:.3f}" cy="{cy:.3f}" r="{R:.3f}" fill="#f4f6fa" stroke="#333" stroke-width="1"/>')
+        pv = X @ v
         for i, p in enumerate(X):
-            C = _cap_circle(p, rho, k_circ)
             col = _DEG_FILL.get(int(degs[i]), "#8e44ad")
+            if pv[i] < -math.sin(rho):
+                continue  # cap entirely on the hidden side
+            if pv[i] >= math.sin(rho) + 1e-12:
+                # fully visible: the orthographic image of a circle is an ellipse with
+                # centre proj(cos(rho) p), semi-axes R sin(rho) and R sin(rho) |p.v|,
+                # minor axis along the projected direction of p
+                ex, ey = proj((math.cos(rho) * p)[None, :])
+                px, py = p @ u, -(p @ w)
+                ang = math.degrees(math.atan2(py, px)) if px * px + py * py > 1e-24 else 0.0
+                a_ = R * math.sin(rho)
+                out.append(f'<ellipse cx="{ex[0]:.3f}" cy="{ey[0]:.3f}" rx="{a_ * pv[i]:.3f}" ry="{a_:.3f}" '
+                           f'transform="rotate({ang:.3f} {ex[0]:.3f} {ey[0]:.3f})" fill="{col}55" '
+                           f'stroke="{col}" stroke-width="{sw}"/>')
+                continue
+            C = _cap_circle(p, rho, k_circ)
             vis = C @ v >= 0
             xs, ys = proj(C)
             seg = []
@@ -101,7 +118,7 @@ def render_svg(X: np.ndarray, title: str = "", size: int = 360) -> str:
                 fill = f'{col}55' if closed else "none"
                 out.append(f'<{tag} points="{" ".join(seg)}" fill="{fill}" stroke="{col}" stroke-width="{sw}"/>')
         for a, b in edges:  # contact edges as great-circle arcs on the visible side
-            t = np.linspace(0, 1, 24)[:, None]
+            t = np.linspace(0, 1, 24 if small else 2)[:, None]
             P = normalize((1 - t) * X[a] + t * X[b])
             if np.all(P @ v >= 0):
                 xs, ys = proj(P)
@@ -115,7 +132,7 @@ def render_svg(X: np.ndarray, title: str = "", size: int = 360) -> str:
                 out.append(f'<circle cx="{x[0]:.3f}" cy="{y[0]:.3f}" r="2.5" fill="#111"/>')
                 out.append(f'<text x="{x[0] + 4:.3f}" y="{y[0] - 4:.3f}" font-family="sans-serif" '
                            f'font-size="9" fill="#555">{i}</text>')
-        out.append(f'<text x="{cx:.3f}" y="{size + 36}" text-anchor="middle" font-family="sans-serif" '
+        out.append(f'<text x="{cx:.3f}" y="{size + 56}" text-anchor="middle" font-family="sans-serif" '
                    f'font-size="12">view from {"+z" if vi == 0 else "-z"}</text>')
     out.append("</svg>")
     return "\n".join(out) + "\n"
@@ -136,7 +153,7 @@ def render_png(X: np.ndarray, size: int = 400) -> bytes:
     """Two orthographic views; each pixel is coloured by whether its sphere
     point lies in some cap of radius theta/2 (exact test ``<p, x_i> >= cos``)."""
     X = normalize(X)
-    theta = float(np.arccos(np.clip(max_dot(X), -1, 1)))
+    theta = float(np.arccos(np.clip(max_dot_sparse(X), -1, 1)))
     c = np.cos(theta / 2)
     img = np.full((size, 2 * size, 3), 255, dtype=np.uint8)
     lin = (np.arange(size) + 0.5) / size * 2 - 1

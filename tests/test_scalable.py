@@ -41,3 +41,21 @@ def test_cli_solve_writes_json_and_svg(tmp_path):
     assert d["n"] == 40 and len(d["points"]) == 40 and d["provenance"] == "blind"
     assert 0.9 < d["ratio_to_fejes_toth"] < 1.0
     assert out.with_suffix(".svg").read_text().startswith("<svg")
+
+
+@pytest.mark.parametrize("hk", [(1, 0), (1, 1), (2, 1), (4, 0), (3, 2)])
+def test_geodesic_grid_counts_and_12_disclinations(hk):
+    from tammes.initialization import geodesic_grid
+    from tammes.visualization import delaunay_degrees
+    h, k = hk
+    P = geodesic_grid(h, k)
+    assert len(P) == 10 * (h * h + h * k + k * k) + 2
+    d = delaunay_degrees(P)
+    assert int(np.sum(d == 5)) == 12 and int(np.sum((d != 5) & (d != 6))) == 0
+
+
+@pytest.mark.parametrize("n", [5, 13, 100, 1000])
+def test_icosahedral_init_any_n(n):
+    from tammes.initialization import make_init
+    X = make_init("icosahedral", n, np.random.default_rng(0))
+    assert X.shape == (n, 3) and np.allclose(np.linalg.norm(X, axis=1), 1)

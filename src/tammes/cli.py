@@ -119,8 +119,11 @@ def cmd_render(a):
     X = np.array(d["points"])
     base = Path(a.out) if a.out else Path(a.path).with_suffix("")
     Path(str(base) + ".svg").write_text(render_svg(X, title=d.get("method", "")))
-    Path(str(base) + ".png").write_bytes(render_png(X))
-    print(f"wrote {base}.svg and {base}.png")
+    if len(X) <= 5000:
+        Path(str(base) + ".png").write_bytes(render_png(X))
+        print(f"wrote {base}.svg and {base}.png")
+    else:  # caps would be ~1 pixel: the per-pixel PNG shows nothing useful
+        print(f"wrote {base}.svg (PNG skipped for N > 5000)")
 
 
 def main(argv=None):

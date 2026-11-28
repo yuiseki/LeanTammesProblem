@@ -18,6 +18,8 @@ VARIANTS = {
     "riesz12>lse.02": ("random", [("riesz", 12.0), ("lse", -0.02)]),
     "riesz3>lse.02": ("random", [("riesz", 3.0), ("lse", -0.02)]),
     "fib>lse.02": ("fibonacci", [("lse", -0.02)]),
+    "ico>lse.02": ("icosahedral", [("lse", -0.02)]),
+    "ico>riesz3>lse.02": ("icosahedral", [("riesz", 3.0), ("lse", -0.02)]),
     "riesz3>lse.05": ("random", [("riesz", 3.0), ("lse", -0.05)]),
     "fib>riesz3>lse.02": ("fibonacci", [("riesz", 3.0), ("lse", -0.02)]),
 }
