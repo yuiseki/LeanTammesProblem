@@ -1,0 +1,1021 @@
+# Best known Tammes configurations on S^2, from H. Cohn's table https://spherical-codes.org/ (dimension 3),
+# retrieved 2026-11-28. cos = listed max inner product; deg = acos(cos); proven = '*' marks proved optimal in that table;
+# sloane_deg = angle in N. J. A. Sloane's table https://neilsloane.com/packings/dim3 (empty if absent). source = first 80 chars of the attribution.
+n,cos,deg,proven,sloane_deg,source
+7,0.210138312731,77.8695421554,1,77.8695421,K. Schütte and B. L. van der Waerden  Auf welcher Kugel haben 5  6  7  8 oder 9 
+8,0.261203874964,74.8584921856,1,74.8584922,K. Schütte and B. L. van der Waerden  Auf welcher Kugel haben 5  6  7  8 oder 9 
+9,0.333333333334,70.5287793655,1,70.5287794,K. Schütte and B. L. van der Waerden  Auf welcher Kugel haben 5  6  7  8 oder 9 
+10,0.404394325217,66.1468219878,1,66.146822,K. Schütte and B. L. van der Waerden  Auf welcher Kugel haben 5  6  7  8 oder 9 
+12,0.447213595500,63.4349488229,1,63.4349488,L. Fejes [Tóth]  Über eine Abschätzung des kürzesten Abstandes zweier Punkte ein
+13,0.542636486830,57.1367030776,1,57.1367031,K. Schütte and B. L. van der Waerden  Auf welcher Kugel haben 5  6  7  8 oder 9 
+14,0.563950300361,55.6705699956,1,55.67057,K. Schütte and B. L. van der Waerden  Auf welcher Kugel haben 5  6  7  8 oder 9 
+15,0.592605902926,53.6578501299,1,53.6578501,K. Schütte and B. L. van der Waerden  Auf welcher Kugel haben 5  6  7  8 oder 9 
+16,0.612294616483,52.2443957527,0,52.2443957,K. Schütte and B. L. van der Waerden  Auf welcher Kugel haben 5  6  7  8 oder 9 
+17,0.628094415071,51.0903285516,0,51.0903285,L. Danzer  Finite point-sets on S2 with minimum distance as large as possible  D
+18,0.648695832224,49.5566547684,0,49.5566548,T. Tarnai and Zs. Gáspár  Improved packing of equal circles on a sphere and rigi
+19,0.673116887561,47.6919141087,0,47.6919141,D. E. Lazić  V. Šenk  and I. Šeškar  Arrangements of points on a sphere which ma
+20,0.676477138130,47.4310362267,0,47.4310362,B. L. van der Waerden  Punkte auf der Kugel. Drei Zusätze  Math. Ann. 125 (1952)
+21,0.699498431067,45.6132231057,0,45.6132231,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+22,0.710306258580,44.7401611671,0,44.7401612,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+23,0.722846984869,43.7099642052,0,43.7099642,T. Tarnai and Zs. Gáspár  Arrangement of 23 points on a sphere (on a conjecture 
+24,0.723078468334,43.6907671076,1,43.6907671,R. M. Robinson  Arrangements of 24 points on a sphere  Math. Ann. 144 (1961)  17
+25,0.747398628578,41.6344612597,0,41.6344612,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+26,0.754278177121,41.0376616067,0,41.0376616,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+27,0.758389210777,40.6776006851,0,40.6776007,T. Tarnai and Zs. Gáspár  Improved packing of equal circles on a sphere and rigi
+28,0.773230262338,39.3551435689,0,39.3551436,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+29,0.780281415949,38.7136511938,0,38.7136512,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+30,0.781551875095,38.5971159539,0,38.5971159,B. W. Clare and D. L. Kepert  The closest packing of equal circles on a sphere  
+31,0.791118613299,37.7098291437,0,37.7098291,J. Strohmajer  Über die Verteilung von Punkten auf der Kugel  Ann. Univ. Sci. Bu
+32,0.793616614872,37.4752139748,0,37.475214,L. Danzer  Finite point-sets on S2 with minimum distance as large as possible  D
+33,0.806397613648,36.2545529754,0,36.254553,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+34,0.810984337204,35.8077843956,0,35.8077844,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+35,0.815937771500,35.3198075906,0,35.3198076,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+36,0.817248185290,35.1897322578,0,35.1897322,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+37,0.824892480240,34.4224080089,0,34.422408,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+38,0.826583259422,34.2506606722,0,34.2506607,E. Székely  Sur le problème de Tammes  Annales Universitatis Scientiarum Budapes
+39,0.833991322411,33.4890465801,0,33.4890466,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+40,0.837162072474,33.1583562642,0,33.1583563,B. W. Clare and D. L. Kepert  The closest packing of equal circles on a sphere  
+41,0.841236343029,32.7290944150,0,32.7290944,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+42,0.843331551639,32.5063863497,0,32.5063863,E. Székely  Sur le problème de Tammes  Annales Universitatis Scientiarum Budapes
+43,0.847208865437,32.0906244062,0,32.0906244,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+44,0.848201378305,31.9834230334,0,31.983423,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+45,0.854249474082,31.3230814337,0,31.3230814,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+46,0.857534166865,30.9591634877,0,30.9591635,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+47,0.859122361410,30.7818159604,0,30.7818159,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+48,0.859292295076,30.7627855506,0,30.7627855,R. M. Robinson  Finite sets of points on a sphere with each nearest to five othe
+49,0.866691479049,29.9235851144,0,29.9235851,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+50,0.868173209127,29.7529563970,0,29.7529564,E. Székely  Sur le problème de Tammes  Annales Universitatis Scientiarum Budapes
+51,0.871484364931,29.3684068808,0,29.3684069,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+52,0.872966708781,29.1947579052,0,29.1947579,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+53,0.876189803956,28.8138972053,0,28.8138972,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+54,0.877004306358,28.7169205296,0,28.7169205,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+55,0.880785046525,28.2627914175,0,28.2627914,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+56,0.881731578410,28.1480466512,0,28.1480466,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+57,0.884363737604,27.8266759475,0,27.8266759,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+58,0.886555745177,27.5564159559,0,27.5564159,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+59,0.887855737148,27.3949756701,0,27.3949757,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+60,0.889473567590,27.1928300026,0,27.19283,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+61,0.892008443283,26.8732778654,0,26.8732779,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+62,0.893496850569,26.6839969964,0,26.683997,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+63,0.895036180815,26.4869225113,0,26.4869225,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+64,0.896988167538,26.2350433122,0,26.2350433,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+65,0.898259108584,26.0698299483,0,26.0698299,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+66,0.899195777484,25.9474436908,0,25.9474437,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+67,0.901198227760,25.6839813453,0,25.6839813,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+68,0.902856921522,25.4638244578,0,25.4638245,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+69,0.903831506358,25.3336364377,0,25.3336364,James Buddenhagen and D. A. Kottwitz  1997.
+70,0.905043036803,25.1709199836,0,25.17092,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+71,0.906396736776,24.9879380617,0,24.9879381,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+72,0.906849285445,24.9264860810,0,24.9264861,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+73,0.909571628656,24.5537792493,0,24.5537792,James Buddenhagen and D. A. Kottwitz  1997.
+74,0.910532623502,24.4209397794,0,24.4209398,D. A. Kottwitz  1997.
+75,0.911390904652,24.3017225130,0,24.3017225,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+76,0.912633133084,24.1281944416,0,24.1281944,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+77,0.913536344688,24.0012836825,0,24.0012837,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+78,0.914034438768,23.9310254200,0,23.9310254,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+79,0.916195009441,23.6239916963,0,23.6239917,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+80,0.916690360742,23.5530672019,0,23.5530672,James Buddenhagen  1997.
+81,0.918117193791,23.3476376819,0,23.3476377,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+82,0.919172412416,23.1946074057,0,23.1946074,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+83,0.919937881756,23.0829976387,0,23.0829976,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+84,0.920151698890,23.0517306420,0,23.0517306,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+85,0.922004026342,22.7791620712,0,22.7791621,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+86,0.922710627798,22.6743693886,0,22.6743694,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+87,0.923567597265,22.5466574261,0,22.5466574,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+88,0.924093912593,22.4678810451,0,22.467881,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+89,0.925099726146,22.3166023546,0,22.3166023,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+90,0.926173483336,22.1540232577,0,22.1540232,D. A. Kottwitz  The densest packing of equal circles on a sphere  Acta Cryst. Se
+91,0.926844825210,22.0517963290,0,22.0517963,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+92,0.927003416243,22.0275814674,0,22.0275815,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+93,0.928418531906,21.8103801263,0,21.8103801,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+94,0.928979461777,21.7237134836,0,21.7237135,James Buddenhagen and D. A. Kottwitz  1997.
+95,0.929811497467,21.5945500601,0,21.5945501,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+96,0.930285673249,21.5206099251,0,21.5206099,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+97,0.931051674650,21.4006502759,0,21.4006197,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+98,0.931239991046,21.3710607357,0,21.3710607,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+99,0.932727363300,21.1359673810,0,21.1359674,James Buddenhagen and D. A. Kottwitz  1997.
+100,0.933385128903,21.0312020001,0,21.031202,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+101,0.934025767057,20.9286834178,0,20.9286834,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+102,0.934480088172,20.8556887146,0,20.8556887,James Buddenhagen and D. A. Kottwitz  1997.
+103,0.935207723062,20.7382700017,0,20.73827,James Buddenhagen and D. A. Kottwitz  1997.
+104,0.935711381000,20.6566209609,0,20.656621,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+105,0.936434497689,20.5388523664,0,20.5388524,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+106,0.937042014619,20.4394089130,0,20.4394089,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+107,0.937517802204,20.3612034712,0,20.3612035,James Buddenhagen and D. A. Kottwitz  1997.
+108,0.937862018289,20.3044447148,0,20.3044447,James Buddenhagen and D. A. Kottwitz  1997.
+109,0.938798085650,20.1493195904,0,20.1493196,James Buddenhagen and D. A. Kottwitz  1997.
+110,0.939026290863,20.1113276019,0,20.1113276,James Buddenhagen and D. A. Kottwitz  1997.
+111,0.939729959842,19.9937439612,0,19.9824769,Henry Cohn  2024.
+112,0.940339774660,19.8913043753,0,19.8913044,James Buddenhagen and D. A. Kottwitz  1997.
+113,0.940847649045,19.8056013021,0,19.8056013,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+114,0.941205445297,19.7450093571,0,19.7450093,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+115,0.941916896842,19.6239931210,0,19.6239931,James Buddenhagen and D. A. Kottwitz  1997.
+116,0.942351017116,19.5497968692,0,19.5497969,James Buddenhagen and D. A. Kottwitz  1997.
+117,0.942866795114,19.4612910999,0,19.4612911,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+118,0.943283453359,19.3895104338,0,19.3893497,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+119,0.943651453299,19.3258993150,0,19.3257514,Antoine Jay  2026.
+120,0.943662307333,19.3240200693,0,19.3240201,R. M. Robinson  Finite sets of points on a sphere with each nearest to five othe
+121,0.944678061273,19.1473693859,0,19.1357298,Henry Cohn  2024.
+122,0.945086237318,19.0759398063,0,19.0700369,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+123,0.945482265531,19.0063890673,0,19.0063891,James Buddenhagen and D. A. Kottwitz  1997.
+124,0.945780154584,18.9539116467,0,18.9539116,James Buddenhagen and D. A. Kottwitz  1997.
+125,0.946395861103,18.8450000325,0,18.8448151,Henry Cohn  2026.
+126,0.946752784732,18.7815856139,0,18.7815856,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+127,0.947264465646,18.6903138251,0,18.6900568,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+128,0.947573544865,18.6349725962,0,18.6349726,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+129,0.947971561157,18.5634726464,0,18.5634726,James Buddenhagen and D. A. Kottwitz  1997.
+130,0.948266309315,18.5103521666,0,18.5103522,N. J. A. Sloane  with the collaboration of R. H. Hardin  W. D. Smith  and others
+131,0.948765511183,18.4200472094,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+132,0.948962593971,18.3842773196,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+133,0.949572658198,18.2731241646,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+134,0.949971678353,18.2000684558,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+135,0.950317557456,18.1365122203,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+136,0.950634777737,18.0780323126,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+137,0.951024783277,18.0058827858,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+138,0.951358398188,17.9439427539,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+139,0.951683443186,17.8833943174,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+140,0.951979740880,17.8280275598,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+141,0.952385739414,17.7518906083,0,,Henry Cohn  2026.
+142,0.952693726748,17.6939222470,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+143,0.952998670435,17.6363450574,0,,Henry Cohn  2024.
+144,0.953228409663,17.5928469218,0,,Henry Cohn  2025.
+145,0.953609890346,17.5203875348,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+146,0.953890515330,17.4668990835,0,,Henry Cohn  2026.
+147,0.954231759866,17.4016416658,0,,Vadim Borisov  2026.
+148,0.954536757950,17.3431144324,0,,Henry Cohn  2025.
+149,0.954857978400,17.2812665250,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+150,0.955020893900,17.2498165541,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+151,0.955409384784,17.1745951247,0,,Henry Cohn  2024.
+152,0.955652687673,17.1273225303,0,,Vadim Borisov  2026.
+153,0.955934479813,17.0724129799,0,,Henry Cohn  2025.
+154,0.956200710819,17.0203777665,0,,Vadim Borisov  2026.
+155,0.956523743427,16.9570325528,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+156,0.956672320428,16.9278200438,0,,Henry Cohn  2024.
+157,0.957096132346,16.8442219388,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+158,0.957339288658,16.7960762912,0,,Henry Cohn  2024.
+159,0.957588843682,16.7465239104,0,,Henry Cohn  2024.
+160,0.957856569962,16.6932045419,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+161,0.958127159882,16.6391462076,0,,Henry Cohn  2026.
+162,0.958288809704,16.6067702966,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+163,0.958615566728,16.5411379658,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+164,0.958889680738,16.4858836129,0,,Vadim Borisov  2026.
+165,0.959124889495,16.4383276266,0,,Henry Cohn  2024.
+166,0.959323846675,16.3979965207,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+167,0.959625830826,16.3365955404,0,,Henry Cohn  2026.
+168,0.959759331314,16.3093798620,0,,Henry Cohn  2025.
+169,0.960021772794,16.2557487957,0,,Vadim Borisov  2026.
+170,0.960117137568,16.2362178917,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+171,0.960456738161,16.1664805255,0,,Henry Cohn  2025.
+172,0.960629559055,16.1308789087,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+173,0.960986362102,16.0571333560,0,,Henry Cohn  2026.
+174,0.961153943848,16.0223828064,0,,Henry Cohn  2026.
+175,0.961330724045,15.9856450959,0,,Henry Cohn  2024.
+176,0.961593582498,15.9308664220,0,,Henry Cohn  2024.
+177,0.961828786663,15.8816947873,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+178,0.961965173662,15.8531137505,0,,Henry Cohn  2024.
+179,0.962096013263,15.8256479532,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+180,0.962128794086,15.8187593364,0,,T. Tarnai  Packing of 180 equal circles on a sphere  Elem. Math. 38 (1983)  119–
+181,0.962508969964,15.7386539216,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+182,0.962801835015,15.6766734200,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+183,0.962987454665,15.6372658074,0,,Antoine Jay  2026.
+184,0.963227493195,15.5861608626,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+185,0.963400227427,15.5492838723,0,,Vadim Borisov  2026.
+186,0.963602302299,15.5060343957,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+187,0.963858096099,15.4511182791,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+188,0.964002261472,15.4200834906,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+189,0.964190407206,15.3794890475,0,,Henry Cohn  2024.
+190,0.964292984546,15.3573127899,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+191,0.964504931869,15.3113924767,0,,Antoine Jay  2026.
+192,0.964585751396,15.2938467514,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+193,0.964893726437,15.2268052239,0,,Vadim Borisov  2026.
+194,0.965083352280,15.1853828080,0,,Henry Cohn  2024.
+195,0.965250996681,15.1486699754,0,,Vadim Borisov  2026.
+196,0.965468004496,15.1010175007,0,,Henry Cohn  2026.
+197,0.965671400310,15.0562203390,0,,Henry Cohn  2025.
+198,0.965829315374,15.0213501519,0,,Henry Cohn  2024.
+199,0.965916162141,15.0021392410,0,,Vadim Borisov  2026.
+200,0.965942033597,14.9964117058,0,,Vadim Borisov  2026.
+201,0.966306783782,14.9154330116,0,,Vadim Borisov  2026.
+202,0.966420177213,14.8901706903,0,,Vadim Borisov  2026.
+203,0.966622724376,14.8449417274,0,,Henry Cohn  2024.
+204,0.966712897537,14.8247625898,0,,Henry Cohn  2024.
+205,0.966826978769,14.7991947146,0,,Henry Cohn  2025.
+206,0.967078415732,14.7426896254,0,,Henry Cohn  2024.
+207,0.967258047529,14.7021911793,0,,Vadim Borisov  2026.
+208,0.967362840161,14.6785149489,0,,Henry Cohn  2026.
+209,0.967547223611,14.6367655076,0,,Henry Cohn  2024.
+210,0.967630597679,14.6178490542,0,,Henry Cohn  2024.
+211,0.967822897132,14.5741273184,0,,Henry Cohn  2024.
+212,0.967927157323,14.5503687019,0,,Henry Cohn  2024.
+213,0.968163113489,14.4964587831,0,,Vadim Borisov  2026.
+214,0.968277360489,14.4702856667,0,,Henry Cohn  2025.
+215,0.968453680465,14.4298009274,0,,Henry Cohn  2026.
+216,0.968596893733,14.3968357986,0,,X. Lai  D. Yue  J.-K. Hao  F. Glover  and Z. Lü  Iterated dynamic neighborhood s
+217,0.968775984995,14.3555079339,0,,Vadim Borisov  2026.
+218,0.968881995145,14.3309896086,0,,Joseph Farland  2026.
+219,0.969051539115,14.2916914068,0,,Vadim Borisov  2026.
+220,0.969138855053,14.2714113149,0,,Henry Cohn  2024.
+221,0.969215831481,14.2535092544,0,,Henry Cohn  2024.
+222,0.969434639803,14.2025013113,0,,Henry Cohn  2026.
+223,0.969554800618,14.1744133131,0,,Henry Cohn  2026.
+224,0.969694397387,14.1417134795,0,,Henry Cohn  2024.
+225,0.969832477552,14.1092958715,0,,Vadim Borisov  2026.
+226,0.969908996450,14.0912997753,0,,Antoine Jay  2026.
+227,0.970127102957,14.0398803849,0,,Antoine Jay  2026.
+228,0.970249109371,14.0110362916,0,,Vadim Borisov  2026.
+229,0.970369053331,13.9826229549,0,,Vadim Borisov  2026.
+230,0.970483259842,13.9555160626,0,,Vadim Borisov  2026.
+231,0.970608155503,13.9258129015,0,,Henry Cohn  2026.
+232,0.970693980479,13.9053656273,0,,Henry Cohn  2024.
+233,0.970846284454,13.8690073895,0,,Vadim Borisov  2026.
+234,0.970903800528,13.8552527338,0,,Antoine Jay  2026.
+235,0.971108063470,13.8062957853,0,,Antoine Jay  2026.
+236,0.971194820033,13.7854507306,0,,Henry Cohn  2024.
+237,0.971302439718,13.7595498480,0,,Antoine Jay  2026.
+238,0.971450416328,13.7238579724,0,,Henry Cohn  2026.
+239,0.971569243776,13.6951308157,0,,Henry Cohn  2026.
+240,0.971657434621,13.6737719474,0,,Vadim Borisov  2026.
+241,0.971802061452,13.6386738706,0,,Vadim Borisov  2026.
+242,0.971892724037,13.6166265961,0,,Vadim Borisov  2026.
+243,0.971985254736,13.5940888631,0,,Henry Cohn  2026.
+244,0.972112044727,13.5631469137,0,,Henry Cohn  2026.
+245,0.972207255147,13.5398660606,0,,Henry Cohn  2024.
+246,0.972337463768,13.5079637039,0,,Vadim Borisov  2026.
+247,0.972484257792,13.4719088599,0,,Vadim Borisov  2026.
+248,0.972577311877,13.4490042336,0,,Vadim Borisov  2026.
+249,0.972727698402,13.4119064559,0,,Henry Cohn  2024.
+250,0.972800881881,13.3938168614,0,,Vadim Borisov  2026.
+251,0.972878488641,13.3746076738,0,,Henry Cohn  2025.
+252,0.973004993592,13.3432370327,0,,Vadim Borisov  2026.
+253,0.973112087913,13.3166231190,0,,Vadim Borisov  2026.
+254,0.973166291358,13.3031331435,0,,Vadim Borisov  2026.
+255,0.973335916779,13.2608302568,0,,Vadim Borisov  2026.
+256,0.973419196565,13.2400125295,0,,Vadim Borisov  2026.
+257,0.973518711259,13.2150942704,0,,Vadim Borisov  2026.
+258,0.973601165607,13.1944128704,0,,Vadim Borisov  2026.
+259,0.973687576212,13.1727049271,0,,Henry Cohn  2024.
+260,0.973743009714,13.1587604836,0,,Henry Cohn  2024.
+261,0.973920627055,13.1139822693,0,,Joseph Farland  2026.
+262,0.974027063779,13.0870769186,0,,Vadim Borisov  2026.
+263,0.974150878138,13.0557102597,0,,Henry Cohn  2026.
+264,0.974245179381,13.0317705748,0,,Vadim Borisov  2026.
+265,0.974330117175,13.0101708786,0,,Vadim Borisov  2026.
+266,0.974398317842,12.9928018942,0,,Antoine Jay  2026.
+267,0.974465972765,12.9755493210,0,,Vadim Borisov  2026.
+268,0.974543890479,12.9556516723,0,,Henry Cohn  2024.
+269,0.974603593005,12.9403852418,0,,Henry Cohn  2024.
+270,0.974616849625,12.9369930117,0,,T. Tarnai and Zs. Gáspár  Multi-symmetric close packings of equal spheres on the
+271,0.974808778971,12.8877819687,0,,Vadim Borisov  2026.
+272,0.974950342892,12.8513660121,0,,Henry Cohn  2024.
+273,0.975065122485,12.8217654221,0,,Vadim Borisov  2026.
+274,0.975124553143,12.8064123749,0,,Vadim Borisov  2026.
+275,0.975240582738,12.7763855328,0,,Vadim Borisov  2026.
+276,0.975319878075,12.7558250243,0,,Antoine Jay  2026.
+277,0.975403368414,12.7341415106,0,,Antoine Jay  2026.
+278,0.975464333946,12.7182850118,0,,Vadim Borisov  2026.
+279,0.975521244170,12.7034656899,0,,Henry Cohn  2024.
+280,0.975556159117,12.6943654776,0,,Henry Cohn  2024.
+281,0.975696076614,12.6578328954,0,,Vadim Borisov  2026.
+282,0.975817083888,12.6261539448,0,,Vadim Borisov  2026.
+283,0.975926556565,12.5974271625,0,,Vadim Borisov  2026.
+284,0.976026204851,12.5712222566,0,,Vadim Borisov  2026.
+285,0.976129870021,12.5439038540,0,,Vadim Borisov  2026.
+286,0.976187945230,12.5285739482,0,,Vadim Borisov  2026.
+287,0.976292513019,12.5009249229,0,,Vadim Borisov  2026.
+288,0.976363647881,12.4820815350,0,,Vadim Borisov  2026.
+289,0.976439858701,12.4618624301,0,,Vadim Borisov  2026.
+290,0.976500969408,12.4456261054,0,,Vadim Borisov  2026.
+291,0.976554649569,12.4313467620,0,,Vadim Borisov  2026.
+292,0.976605693405,12.4177537115,0,,Vadim Borisov  2026.
+293,0.976711065910,12.3896464262,0,,Vadim Borisov  2026.
+294,0.976799628526,12.3659744088,0,,Vadim Borisov  2026.
+295,0.976890740236,12.3415743965,0,,Vadim Borisov  2026.
+296,0.976945903968,12.3267782611,0,,Vadim Borisov  2026.
+297,0.977073311711,12.2925376672,0,,Vadim Borisov  2026.
+298,0.977138393067,12.2750108872,0,,Vadim Borisov  2026.
+299,0.977211954254,12.2551707265,0,,Vadim Borisov  2026.
+300,0.977219217071,12.2532101591,0,,R. H. Hardin  N. J. A. Sloane  and W. D. Smith  Tables of spherical codes with i
+301,0.977390666053,12.2068381584,0,,Vadim Borisov  2026.
+302,0.977453543190,12.1897881705,0,,Vadim Borisov  2026.
+303,0.977523203216,12.1708714441,0,,Vadim Borisov  2026.
+304,0.977580985372,12.1551582461,0,,Vadim Borisov  2026.
+305,0.977632386804,12.1411633790,0,,Vadim Borisov  2026.
+306,0.977703964298,12.1216487435,0,,Antoine Jay  2026.
+307,0.977813102689,12.0918339256,0,,Vadim Borisov  2026.
+308,0.977891916051,12.0702582978,0,,Vadim Borisov  2026.
+309,0.977959524722,12.0517196993,0,,Vadim Borisov  2026.
+310,0.978011833466,12.0373571086,0,,Antoine Jay  2026.
+311,0.978083394728,12.0176808949,0,,Vadim Borisov  2026.
+312,0.978120230362,12.0075403238,0,,Vadim Borisov  2026.
+313,0.978224489292,11.9787927799,0,,Antoine Jay  2026.
+314,0.978264251281,11.9678111961,0,,Vadim Borisov  2026.
+315,0.978359750680,11.9413952362,0,,Vadim Borisov  2026.
+316,0.978409420447,11.9276333588,0,,Vadim Borisov  2026.
+317,0.978487430009,11.9059878013,0,,Antoine Jay  2026.
+318,0.978543786516,11.8903262232,0,,Vadim Borisov  2026.
+319,0.978603033530,11.8738394148,0,,Vadim Borisov  2026.
+320,0.978663214407,11.8570696065,0,,Joseph Farland  2026.
+321,0.978700877038,11.8465627558,0,,Antoine Jay  2026.
+322,0.978821070375,11.8129704754,0,,Vadim Borisov  2026.
+323,0.978910822898,11.7878244150,0,,Vadim Borisov  2026.
+324,0.978974659563,11.7699069974,0,,Vadim Borisov  2026.
+325,0.979040087199,11.7515150848,0,,Vadim Borisov  2026.
+326,0.979094576686,11.7361762325,0,,Vadim Borisov  2026.
+327,0.979170695575,11.7147155264,0,,Vadim Borisov  2026.
+328,0.979218332061,11.7012653108,0,,Antoine Jay  2026.
+329,0.979277581704,11.6845148041,0,,Antoine Jay  2026.
+330,0.979323229823,11.6715934267,0,,Vadim Borisov  2026.
+331,0.979372551725,11.6576162566,0,,Vadim Borisov  2026.
+332,0.979423808444,11.6430732520,0,,Antoine Jay  2026.
+333,0.979489335505,11.6244552097,0,,Vadim Borisov  2026.
+334,0.979581839587,11.5981220781,0,,Vadim Borisov  2026.
+335,0.979639463367,11.5816884703,0,,Vadim Borisov  2026.
+336,0.979685436684,11.5685609212,0,,Vadim Borisov  2026.
+337,0.979750995115,11.5498154416,0,,Vadim Borisov  2026.
+338,0.979836073886,11.5254435661,0,,Vadim Borisov  2026.
+339,0.979889328148,11.5101623136,0,,Vadim Borisov  2026.
+340,0.979943500104,11.4945971679,0,,Vadim Borisov  2026.
+341,0.979999106003,11.4785983532,0,,Vadim Borisov  2026.
+342,0.980043891134,11.4656968551,0,,Vadim Borisov  2026.
+343,0.980089563136,11.4525251035,0,,Antoine Jay  2026.
+344,0.980135771913,11.4391833178,0,,Vadim Borisov  2026.
+345,0.980195324706,11.4219660577,0,,Vadim Borisov  2026.
+346,0.980272636307,11.3995762873,0,,Antoine Jay  2026.
+347,0.980348607372,11.3775323894,0,,Vadim Borisov  2026.
+348,0.980406257961,11.3607762256,0,,Vadim Borisov  2026.
+349,0.980458979277,11.3454313779,0,,Vadim Borisov  2026.
+350,0.980512024914,11.3299714353,0,,Vadim Borisov  2026.
+351,0.980567266254,11.3138494024,0,,Vadim Borisov  2026.
+352,0.980617016700,11.2993104416,0,,Vadim Borisov  2026.
+353,0.980679928211,11.2808988403,0,,Vadim Borisov  2026.
+354,0.980726653408,11.2672050865,0,,Vadim Borisov  2026.
+355,0.980776794209,11.2524920250,0,,Vadim Borisov  2026.
+356,0.980813672203,11.2416586030,0,,Antoine Jay  2026.
+357,0.980859420724,11.2282050015,0,,Joseph Farland  2026.
+358,0.980899047941,11.2165386617,0,,Vadim Borisov  2026.
+359,0.980938293482,11.2049728698,0,,Vadim Borisov  2026.
+360,0.980946761337,11.2024758185,0,,T. Tarnai and Zs. Gáspár  Multi-symmetric close packings of equal spheres on the
+361,0.981088052116,11.1607297788,0,,Vadim Borisov  2026.
+362,0.981160297022,11.1393244829,0,,Vadim Borisov  2026.
+363,0.981204958246,11.1260715626,0,,Vadim Borisov  2026.
+364,0.981270726274,11.1065269116,0,,Vadim Borisov  2026.
+365,0.981314019252,11.0936427392,0,,Vadim Borisov  2026.
+366,0.981353462832,11.0818912865,0,,Vadim Borisov  2026.
+367,0.981407859499,11.0656646335,0,,Vadim Borisov  2026.
+368,0.981459039191,11.0503761276,0,,Vadim Borisov  2026.
+369,0.981497670381,11.0388222881,0,,Vadim Borisov  2026.
+370,0.981557852196,11.0207992413,0,,Antoine Jay  2026.
+371,0.981609322190,11.0053620553,0,,Vadim Borisov  2026.
+372,0.981655409635,10.9915210640,0,,Vadim Borisov  2026.
+373,0.981698180094,10.9786608118,0,,Vadim Borisov  2026.
+374,0.981742601726,10.9652883126,0,,Vadim Borisov  2026.
+375,0.981791419705,10.9505737523,0,,Vadim Borisov  2026.
+376,0.981823736683,10.9408221178,0,,Vadim Borisov  2026.
+377,0.981880982146,10.9235272158,0,,Vadim Borisov  2026.
+378,0.981904691670,10.9163562079,0,,Vadim Borisov  2026.
+379,0.981948762060,10.9030146237,0,,Vadim Borisov  2026.
+380,0.981966079866,10.8977675272,0,,Henry Cohn  2025.
+381,0.982053153423,10.8713473244,0,,Vadim Borisov  2026.
+382,0.982136109980,10.8461171752,0,,Vadim Borisov  2026.
+383,0.982191018744,10.8293854529,0,,Vadim Borisov  2026.
+384,0.982230187375,10.8174344162,0,,Vadim Borisov  2026.
+385,0.982266349316,10.8063891793,0,,Vadim Borisov  2026.
+386,0.982302660358,10.7952871655,0,,Vadim Borisov  2026.
+387,0.982343234746,10.7828682821,0,,Vadim Borisov  2026.
+388,0.982373178548,10.7736941037,0,,Vadim Borisov  2026.
+389,0.982413446139,10.7613447391,0,,Vadim Borisov  2026.
+390,0.982435680211,10.7545199339,0,,Vadim Borisov  2026.
+391,0.982506919253,10.7326240433,0,,Antoine Jay  2026.
+392,0.982576748727,10.7111184648,0,,Antoine Jay  2026.
+393,0.982648685718,10.6889191112,0,,Vadim Borisov  2026.
+394,0.982692022436,10.6755236203,0,,Vadim Borisov  2026.
+395,0.982725169989,10.6652664023,0,,Vadim Borisov  2026.
+396,0.982755875020,10.6557562943,0,,Vadim Borisov  2026.
+397,0.982793242858,10.6441712200,0,,Vadim Borisov  2026.
+398,0.982818004422,10.6364875722,0,,Vadim Borisov  2026.
+399,0.982854589270,10.6251250428,0,,Vadim Borisov  2026.
+400,0.982905512805,10.6092891760,0,,Vadim Borisov  2026.
+401,0.982946644408,10.5964812607,0,,Vadim Borisov  2026.
+402,0.982976421819,10.5871993538,0,,Antoine Jay  2026.
+403,0.983046756871,10.5652432298,0,,Vadim Borisov  2026.
+404,0.983095593696,10.5499715218,0,,Vadim Borisov  2026.
+405,0.983163307661,10.5287605313,0,,Vadim Borisov  2026.
+406,0.983200144874,10.5172037339,0,,Vadim Borisov  2026.
+407,0.983235365537,10.5061423366,0,,Vadim Borisov  2026.
+408,0.983284540070,10.4906792983,0,,Vadim Borisov  2026.
+409,0.983313979398,10.4814112437,0,,Vadim Borisov  2026.
+410,0.983352831582,10.4691674263,0,,Vadim Borisov  2026.
+411,0.983392146121,10.4567634728,0,,Vadim Borisov  2026.
+412,0.983427480313,10.4456029127,0,,Vadim Borisov  2026.
+413,0.983460273492,10.4352343890,0,,Vadim Borisov  2026.
+414,0.983491991887,10.4251959879,0,,Vadim Borisov  2026.
+415,0.983542467105,10.4092015910,0,,Vadim Borisov  2026.
+416,0.983571422351,10.4000153817,0,,Vadim Borisov  2026.
+417,0.983606242523,10.3889578539,0,,Vadim Borisov  2026.
+418,0.983664967676,10.3702826205,0,,Vadim Borisov  2026.
+419,0.983702402149,10.3583606738,0,,Vadim Borisov  2026.
+420,0.983732516861,10.3487600290,0,,Vadim Borisov  2026.
+421,0.983782331786,10.3328595390,0,,Vadim Borisov  2026.
+422,0.983819448272,10.3209965278,0,,Vadim Borisov  2026.
+423,0.983864855151,10.3064654084,0,,Vadim Borisov  2026.
+424,0.983892961611,10.2974606095,0,,Vadim Borisov  2026.
+425,0.983920311029,10.2886908692,0,,Vadim Borisov  2026.
+426,0.983967624866,10.2735019419,0,,Vadim Borisov  2026.
+427,0.984016783841,10.2576971118,0,,Vadim Borisov  2026.
+428,0.984054486288,10.2455592639,0,,Vadim Borisov  2026.
+429,0.984078080133,10.2379562682,0,,Vadim Borisov  2026.
+430,0.984108830144,10.2280388422,0,,Vadim Borisov  2026.
+431,0.984164629631,10.2100181757,0,,Vadim Borisov  2026.
+432,0.984196329967,10.1997663949,0,,Vadim Borisov  2026.
+433,0.984243308490,10.1845549233,0,,Vadim Borisov  2026.
+434,0.984271251510,10.1754964055,0,,Vadim Borisov  2026.
+435,0.984318497600,10.1601620751,0,,Vadim Borisov  2026.
+436,0.984350671014,10.1497066565,0,,Vadim Borisov  2026.
+437,0.984376548558,10.1412894720,0,,Vadim Borisov  2026.
+438,0.984409886491,10.1304354473,0,,Vadim Borisov  2026.
+439,0.984446352946,10.1185496576,0,,Vadim Borisov  2026.
+440,0.984472417904,10.1100456332,0,,Vadim Borisov  2026.
+441,0.984526419812,10.0924042586,0,,Vadim Borisov  2026.
+442,0.984558133387,10.0820298118,0,,Vadim Borisov  2026.
+443,0.984589744215,10.0716784523,0,,Vadim Borisov  2026.
+444,0.984628412437,10.0590017258,0,,Vadim Borisov  2026.
+445,0.984659414306,10.0488268530,0,,Vadim Borisov  2026.
+446,0.984690055658,10.0387602731,0,,Vadim Borisov  2026.
+447,0.984717131379,10.0298567853,0,,Vadim Borisov  2026.
+448,0.984751307462,10.0186072574,0,,Vadim Borisov  2026.
+449,0.984783393095,10.0080344390,0,,Vadim Borisov  2026.
+450,0.984804237864,10.0011597680,0,,Vadim Borisov  2026.
+451,0.984860013414,9.9827417698,0,,Vadim Borisov  2026.
+452,0.984895296735,9.9710732513,0,,Vadim Borisov  2026.
+453,0.984937732083,9.9570215623,0,,Vadim Borisov  2026.
+454,0.984965763149,9.9477288117,0,,Vadim Borisov  2026.
+455,0.984992525509,9.9388486316,0,,Vadim Borisov  2026.
+456,0.985019900458,9.9297570510,0,,Vadim Borisov  2026.
+457,0.985054568253,9.9182315806,0,,Vadim Borisov  2026.
+458,0.985095519398,9.9046000763,0,,Vadim Borisov  2026.
+459,0.985112867551,9.8988197517,0,,Vadim Borisov  2026.
+460,0.985140423615,9.8896313221,0,,Vadim Borisov  2026.
+461,0.985168381602,9.8803002275,0,,Vadim Borisov  2026.
+462,0.985200894176,9.8694380358,0,,Vadim Borisov  2026.
+463,0.985227822484,9.8604325333,0,,Vadim Borisov  2026.
+464,0.985255812931,9.8510631852,0,,Vadim Borisov  2026.
+465,0.985288876181,9.8399844193,0,,Vadim Borisov  2026.
+466,0.985354474845,9.8179671116,0,,Vadim Borisov  2026.
+467,0.985380166908,9.8093305814,0,,Vadim Borisov  2026.
+468,0.985411770556,9.7986965003,0,,Vadim Borisov  2026.
+469,0.985442386837,9.7883837419,0,,Vadim Borisov  2026.
+470,0.985460066200,9.7824237391,0,,Vadim Borisov  2026.
+471,0.985491454553,9.7718333424,0,,Vadim Borisov  2026.
+472,0.985522787551,9.7612502744,0,,Vadim Borisov  2026.
+473,0.985548102580,9.7526915361,0,,Vadim Borisov  2026.
+474,0.985570487646,9.7451171853,0,,Vadim Borisov  2026.
+475,0.985594725698,9.7369092669,0,,Vadim Borisov  2026.
+476,0.985622986084,9.7273305737,0,,Vadim Borisov  2026.
+477,0.985646252491,9.7194375438,0,,Vadim Borisov  2026.
+478,0.985677651134,9.7087756119,0,,Vadim Borisov  2026.
+479,0.985698469910,9.7016998519,0,,Vadim Borisov  2026.
+480,0.985719122362,9.6946755674,0,,Antoine Jay  2026.
+481,0.985784829249,9.6722938201,0,,Vadim Borisov  2026.
+482,0.985823881041,9.6589672647,0,,Vadim Borisov  2026.
+483,0.985845714505,9.6515085780,0,,Vadim Borisov  2026.
+484,0.985878189850,9.6404038679,0,,Vadim Borisov  2026.
+485,0.985900323630,9.6328281151,0,,Vadim Borisov  2026.
+486,0.985929363646,9.6228795970,0,,Vadim Borisov  2026.
+487,0.985975011764,9.6072208535,0,,Vadim Borisov  2026.
+488,0.985998624842,9.5991108934,0,,Vadim Borisov  2026.
+489,0.986025614847,9.5898327998,0,,Vadim Borisov  2026.
+490,0.986050603428,9.5812347816,0,,Vadim Borisov  2026.
+491,0.986081848270,9.5704733565,0,,Vadim Borisov  2026.
+492,0.986095432858,9.5657907786,0,,Vadim Borisov  2026.
+493,0.986120620579,9.5571026118,0,,Vadim Borisov  2026.
+494,0.986151127656,9.5465691149,0,,Vadim Borisov  2026.
+495,0.986169263995,9.5403015308,0,,Vadim Borisov  2026.
+496,0.986224672883,9.5211279209,0,,Vadim Borisov  2026.
+497,0.986252929339,9.5113353548,0,,Vadim Borisov  2026.
+498,0.986281915810,9.5012794038,0,,Vadim Borisov  2026.
+499,0.986315262022,9.4896979173,0,,Vadim Borisov  2026.
+500,0.986340425848,9.4809489784,0,,Vadim Borisov  2026.
+501,0.986368519386,9.4711719790,0,,Vadim Borisov  2026.
+502,0.986393577699,9.4624428404,0,,Vadim Borisov  2026.
+503,0.986421670952,9.4526469741,0,,Vadim Borisov  2026.
+504,0.986446688101,9.4439152426,0,,Vadim Borisov  2026.
+505,0.986465006986,9.4375163280,0,,Vadim Borisov  2026.
+506,0.986492215392,9.4280042985,0,,Vadim Borisov  2026.
+507,0.986511688061,9.4211908315,0,,Vadim Borisov  2026.
+508,0.986535313210,9.4129178543,0,,Vadim Borisov  2026.
+509,0.986554423539,9.4062205866,0,,Joseph Farland  2026.
+510,0.986562939593,9.4032345893,0,,Antoine Jay  2026.
+511,0.986616543348,9.3844178056,0,,Antoine Jay  2026.
+512,0.986657241842,9.3701062079,0,,Vadim Borisov  2026.
+513,0.986685823511,9.3600425205,0,,Vadim Borisov  2026.
+514,0.986709622877,9.3516545059,0,,Vadim Borisov  2026.
+515,0.986741887853,9.3402708911,0,,Vadim Borisov  2026.
+516,0.986768002458,9.3310471498,0,,Vadim Borisov  2026.
+517,0.986792239441,9.3224784961,0,,Vadim Borisov  2026.
+518,0.986815912634,9.3141016200,0,,Vadim Borisov  2026.
+519,0.986835998806,9.3069881686,0,,Vadim Borisov  2026.
+520,0.986864475909,9.2968938507,0,,Vadim Borisov  2026.
+521,0.986892905449,9.2868055443,0,,Vadim Borisov  2026.
+522,0.986917066689,9.2782233100,0,,Vadim Borisov  2026.
+523,0.986936976513,9.2711452889,0,,Vadim Borisov  2026.
+524,0.986957094478,9.2639878279,0,,Vadim Borisov  2026.
+525,0.986980808654,9.2555438809,0,,Vadim Borisov  2026.
+526,0.987004368833,9.2471471990,0,,Vadim Borisov  2026.
+527,0.987031804314,9.2373598515,0,,Vadim Borisov  2026.
+528,0.987055109044,9.2290380281,0,,Vadim Borisov  2026.
+529,0.987074104218,9.2222495860,0,,Vadim Borisov  2026.
+530,0.987104464759,9.2113891223,0,,Vadim Borisov  2026.
+531,0.987128859471,9.2026535272,0,,Vadim Borisov  2026.
+532,0.987154243230,9.1935550245,0,,Vadim Borisov  2026.
+533,0.987181062258,9.1839323583,0,,Vadim Borisov  2026.
+534,0.987215552437,9.1715425703,0,,Vadim Borisov  2026.
+535,0.987232556135,9.1654282794,0,,Vadim Borisov  2026.
+536,0.987256803407,9.1567022995,0,,Vadim Borisov  2026.
+537,0.987270932216,9.1516138947,0,,Vadim Borisov  2026.
+538,0.987296716372,9.1423206494,0,,Vadim Borisov  2026.
+539,0.987317353355,9.1348758183,0,,Vadim Borisov  2026.
+540,0.987338033786,9.1274092735,0,,Vadim Borisov  2026.
+541,0.987360137126,9.1194222946,0,,Vadim Borisov  2026.
+542,0.987381816490,9.1115817748,0,,Vadim Borisov  2026.
+543,0.987412597023,9.1004382366,0,,Vadim Borisov  2026.
+544,0.987434841654,9.0923765384,0,,Vadim Borisov  2026.
+545,0.987450767232,9.0866005779,0,,Vadim Borisov  2026.
+546,0.987478370677,9.0765806026,0,,Vadim Borisov  2026.
+547,0.987509526588,9.0652578985,0,,Vadim Borisov  2026.
+548,0.987531187291,9.0573776784,0,,Vadim Borisov  2026.
+549,0.987546971269,9.0516311413,0,,Vadim Borisov  2026.
+550,0.987571275566,9.0427754957,0,,Vadim Borisov  2026.
+551,0.987596814573,9.0334606882,0,,Vadim Borisov  2026.
+552,0.987621804564,9.0243368932,0,,Antoine Jay  2026.
+553,0.987638807041,9.0181240904,0,,Vadim Borisov  2026.
+554,0.987655574628,9.0119929578,0,,Vadim Borisov  2026.
+555,0.987677030369,9.0041415450,0,,Vadim Borisov  2026.
+556,0.987699530637,8.9959006027,0,,Vadim Borisov  2026.
+557,0.987719076650,8.9887356031,0,,Vadim Borisov  2026.
+558,0.987755835689,8.9752454430,0,,Vadim Borisov  2026.
+559,0.987776542609,8.9676373704,0,,Vadim Borisov  2026.
+560,0.987795193847,8.9607791060,0,,Vadim Borisov  2026.
+561,0.987818914859,8.9520491015,0,,Vadim Borisov  2026.
+562,0.987837633074,8.9451543030,0,,Vadim Borisov  2026.
+563,0.987857318558,8.9378975225,0,,Vadim Borisov  2026.
+564,0.987881783793,8.9288706002,0,,Vadim Borisov  2026.
+565,0.987902668668,8.9211575530,0,,Vadim Borisov  2026.
+566,0.987928575934,8.9115804721,0,,Vadim Borisov  2026.
+567,0.987950093469,8.9036183653,0,,Vadim Borisov  2026.
+568,0.987974151631,8.8947077823,0,,Vadim Borisov  2026.
+569,0.987986061635,8.8902933158,0,,Vadim Borisov  2026.
+570,0.988006017347,8.8828918137,0,,Vadim Borisov  2026.
+571,0.988032310243,8.8731305225,0,,Vadim Borisov  2026.
+572,0.988045142899,8.8683625024,0,,Antoine Jay  2026.
+573,0.988070686374,8.8588641545,0,,Vadim Borisov  2026.
+574,0.988092294960,8.8508211009,0,,Vadim Borisov  2026.
+575,0.988115923665,8.8420178200,0,,Vadim Borisov  2026.
+576,0.988130804924,8.8364690855,0,,Vadim Borisov  2026.
+577,0.988154316960,8.8276951646,0,,Vadim Borisov  2026.
+578,0.988171078147,8.8214351536,0,,Vadim Borisov  2026.
+579,0.988191828516,8.8136791419,0,,Vadim Borisov  2026.
+580,0.988212020601,8.8061252980,0,,Vadim Borisov  2026.
+581,0.988230268501,8.7992932381,0,,Vadim Borisov  2026.
+582,0.988252598369,8.7909257118,0,,Vadim Borisov  2026.
+583,0.988273767504,8.7829858364,0,,Vadim Borisov  2026.
+584,0.988295659033,8.7747675168,0,,Vadim Borisov  2026.
+585,0.988315099230,8.7674630467,0,,Vadim Borisov  2026.
+586,0.988335239675,8.7598890914,0,,Vadim Borisov  2026.
+587,0.988354047704,8.7528103289,0,,Vadim Borisov  2026.
+588,0.988366287441,8.7482006164,0,,Vadim Borisov  2026.
+589,0.988387654486,8.7401476086,0,,Vadim Borisov  2026.
+590,0.988406779091,8.7329335032,0,,Vadim Borisov  2026.
+591,0.988426245029,8.7255845641,0,,Vadim Borisov  2026.
+592,0.988444409994,8.7187212349,0,,Vadim Borisov  2026.
+593,0.988464907163,8.7109702781,0,,Vadim Borisov  2026.
+594,0.988487370043,8.7024681251,0,,Vadim Borisov  2026.
+595,0.988506374099,8.6952686880,0,,Vadim Borisov  2026.
+596,0.988523934928,8.6886107362,0,,Vadim Borisov  2026.
+597,0.988541340514,8.6820066431,0,,Vadim Borisov  2026.
+598,0.988561489039,8.6743555831,0,,Vadim Borisov  2026.
+599,0.988577519876,8.6682633580,0,,Vadim Borisov  2026.
+600,0.988598475619,8.6602930994,0,,Vadim Borisov  2026.
+601,0.988616509489,8.6534283071,0,,Vadim Borisov  2026.
+602,0.988635075600,8.6463552607,0,,Vadim Borisov  2026.
+603,0.988654823117,8.6388258324,0,,Vadim Borisov  2026.
+604,0.988674947151,8.6311461377,0,,Vadim Borisov  2026.
+605,0.988693098838,8.6242133047,0,,Vadim Borisov  2026.
+606,0.988711156988,8.6173107044,0,,Vadim Borisov  2026.
+607,0.988725978320,8.6116412521,0,,Vadim Borisov  2026.
+608,0.988745983118,8.6039831423,0,,Vadim Borisov  2026.
+609,0.988760002889,8.5986121483,0,,Vadim Borisov  2026.
+610,0.988777012301,8.5920913448,0,,Antoine Jay  2026.
+611,0.988792083729,8.5863093886,0,,Vadim Borisov  2026.
+612,0.988809051590,8.5797952628,0,,Vadim Borisov  2026.
+613,0.988828383370,8.5723676183,0,,Vadim Borisov  2026.
+614,0.988846580873,8.5653699439,0,,Vadim Borisov  2026.
+615,0.988863800889,8.5587429233,0,,Vadim Borisov  2026.
+616,0.988878600041,8.5530434858,0,,Vadim Borisov  2026.
+617,0.988895538455,8.5465155475,0,,Vadim Borisov  2026.
+618,0.988915974965,8.5386328753,0,,Vadim Borisov  2026.
+619,0.988933033693,8.5320475297,0,,Vadim Borisov  2026.
+620,0.988941858292,8.5286389036,0,,Vadim Borisov  2026.
+621,0.988974379152,8.5160655707,0,,Vadim Borisov  2026.
+622,0.988994232275,8.5083808180,0,,Vadim Borisov  2026.
+623,0.989012303674,8.5013797407,0,,Vadim Borisov  2026.
+624,0.989027301421,8.4955650844,0,,Vadim Borisov  2026.
+625,0.989045689952,8.4884304186,0,,Vadim Borisov  2026.
+626,0.989062211858,8.4820149138,0,,Vadim Borisov  2026.
+627,0.989079441076,8.4753196230,0,,Vadim Borisov  2026.
+628,0.989097310509,8.4683699927,0,,Vadim Borisov  2026.
+629,0.989114702374,8.4616006531,0,,Vadim Borisov  2026.
+630,0.989134076554,8.4540534122,0,,Vadim Borisov  2026.
+631,0.989153718142,8.4463951682,0,,Vadim Borisov  2026.
+632,0.989172208200,8.4391796007,0,,Vadim Borisov  2026.
+633,0.989185793117,8.4338743120,0,,Vadim Borisov  2026.
+634,0.989199985482,8.4283282569,0,,Vadim Borisov  2026.
+635,0.989214052669,8.4228275410,0,,Vadim Borisov  2026.
+636,0.989239710497,8.4127853212,0,,Vadim Borisov  2026.
+637,0.989255049078,8.4067762646,0,,Vadim Borisov  2026.
+638,0.989267029909,8.4020796754,0,,Vadim Borisov  2026.
+639,0.989278239719,8.3976829715,0,,Vadim Borisov  2026.
+640,0.989296900072,8.3903589478,0,,Vadim Borisov  2026.
+641,0.989312359206,8.3842865633,0,,Vadim Borisov  2026.
+642,0.989327552870,8.3783141984,0,,Vadim Borisov  2026.
+643,0.989348098601,8.3702312999,0,,Vadim Borisov  2026.
+644,0.989365294920,8.3634601315,0,,Vadim Borisov  2026.
+645,0.989381948480,8.3568974862,0,,Vadim Borisov  2026.
+646,0.989397567759,8.3507377649,0,,Vadim Borisov  2026.
+647,0.989411939957,8.3450658625,0,,Vadim Borisov  2026.
+648,0.989430240959,8.3378379359,0,,Vadim Borisov  2026.
+649,0.989448403167,8.3306586695,0,,Vadim Borisov  2026.
+650,0.989459805995,8.3261481504,0,,Vadim Borisov  2026.
+651,0.989475576564,8.3199059200,0,,Vadim Borisov  2026.
+652,0.989491764910,8.3134934867,0,,Vadim Borisov  2026.
+653,0.989512105394,8.3054293634,0,,Vadim Borisov  2026.
+654,0.989528344422,8.2989857046,0,,Vadim Borisov  2026.
+655,0.989542249495,8.2934642100,0,,Vadim Borisov  2026.
+656,0.989555932200,8.2880274489,0,,Vadim Borisov  2026.
+657,0.989573056113,8.2812183457,0,,Vadim Borisov  2026.
+658,0.989586964016,8.2756839532,0,,Vadim Borisov  2026.
+659,0.989603101801,8.2692576103,0,,Vadim Borisov  2026.
+660,0.989619841144,8.2625864724,0,,Vadim Borisov  2026.
+661,0.989637558105,8.2555198925,0,,Vadim Borisov  2026.
+662,0.989651168679,8.2500871019,0,,Vadim Borisov  2026.
+663,0.989664808925,8.2446389006,0,,Vadim Borisov  2026.
+664,0.989677784330,8.2394529305,0,,Vadim Borisov  2026.
+665,0.989688051547,8.2353470623,0,,Vadim Borisov  2026.
+666,0.989699669241,8.2306986842,0,,Vadim Borisov  2026.
+667,0.989714165211,8.2248950150,0,,Vadim Borisov  2026.
+668,0.989728776214,8.2190411722,0,,Vadim Borisov  2026.
+669,0.989745724985,8.2122455198,0,,Vadim Borisov  2026.
+670,0.989764081467,8.2048791367,0,,Vadim Borisov  2026.
+671,0.989779715227,8.1986001879,0,,Vadim Borisov  2026.
+672,0.989789019302,8.1948611471,0,,Vadim Borisov  2026.
+673,0.989803373549,8.1890892613,0,,Vadim Borisov  2026.
+674,0.989817502119,8.1834041725,0,,Vadim Borisov  2026.
+675,0.989823827604,8.1808576366,0,,Vadim Borisov  2026.
+676,0.989844643745,8.1724718378,0,,Vadim Borisov  2026.
+677,0.989858259944,8.1669819147,0,,Vadim Borisov  2026.
+678,0.989876279667,8.1597108921,0,,Vadim Borisov  2026.
+679,0.989897062721,8.1513168562,0,,Vadim Borisov  2026.
+680,0.989910911868,8.1457185755,0,,Vadim Borisov  2026.
+681,0.989927792994,8.1388894966,0,,Vadim Borisov  2026.
+682,0.989943249223,8.1326318496,0,,Vadim Borisov  2026.
+683,0.989958827556,8.1263199242,0,,Vadim Borisov  2026.
+684,0.989973647168,8.1203108892,0,,Vadim Borisov  2026.
+685,0.989987205295,8.1148094879,0,,Vadim Borisov  2026.
+686,0.990002470377,8.1086110284,0,,Vadim Borisov  2026.
+687,0.990010211536,8.1054658946,0,,Vadim Borisov  2026.
+688,0.990013671924,8.1040595911,0,,Vadim Borisov  2026.
+689,0.990024037168,8.0998456992,0,,Vadim Borisov  2026.
+690,0.990030506977,8.0972143554,0,,Vadim Borisov  2026.
+691,0.990043944868,8.0917462984,0,,Vadim Borisov  2026.
+692,0.990049718243,8.0893959076,0,,Vadim Borisov  2026.
+693,0.990072345299,8.0801776911,0,,Vadim Borisov  2026.
+694,0.990088634318,8.0735351054,0,,Vadim Borisov  2026.
+695,0.990106128449,8.0663950290,0,,Vadim Borisov  2026.
+696,0.990130304460,8.0565174559,0,,Vadim Borisov  2026.
+697,0.990147693026,8.0494055791,0,,Vadim Borisov  2026.
+698,0.990159699663,8.0444912514,0,,Vadim Borisov  2026.
+699,0.990166433040,8.0417339682,0,,Vadim Borisov  2026.
+700,0.990174748139,8.0383276815,0,,Antoine Jay  2026.
+701,0.990184943872,8.0341490335,0,,Vadim Borisov  2026.
+702,0.990195401844,8.0298606644,0,,Vadim Borisov  2026.
+703,0.990213082887,8.0226052417,0,,Vadim Borisov  2026.
+704,0.990228769169,8.0161629086,0,,Vadim Borisov  2026.
+705,0.990243342508,8.0101730470,0,,Vadim Borisov  2026.
+706,0.990259225782,8.0036397104,0,,Vadim Borisov  2026.
+707,0.990275827160,7.9968053250,0,,Vadim Borisov  2026.
+708,0.990291736586,7.9902503498,0,,Vadim Borisov  2026.
+709,0.990310316017,7.9825885144,0,,Vadim Borisov  2026.
+710,0.990323680608,7.9770726676,0,,Vadim Borisov  2026.
+711,0.990338257877,7.9710519991,0,,Vadim Borisov  2026.
+712,0.990352801955,7.9650405331,0,,Vadim Borisov  2026.
+713,0.990370364121,7.9577755951,0,,Vadim Borisov  2026.
+714,0.990385665730,7.9514404051,0,,Vadim Borisov  2026.
+715,0.990398641544,7.9460642113,0,,Vadim Borisov  2026.
+716,0.990417893352,7.9380810557,0,,Vadim Borisov  2026.
+717,0.990434624511,7.9311366543,0,,Vadim Borisov  2026.
+718,0.990447521913,7.9257793580,0,,Vadim Borisov  2026.
+719,0.990458299310,7.9212999040,0,,Vadim Borisov  2026.
+720,0.990468538656,7.9170417495,0,,Vadim Borisov  2026.
+721,0.990482108021,7.9113952582,0,,Vadim Borisov  2026.
+722,0.990494212113,7.9063551158,0,,Vadim Borisov  2026.
+723,0.990502908620,7.9027319196,0,,Vadim Borisov  2026.
+724,0.990512597670,7.8986932587,0,,Vadim Borisov  2026.
+725,0.990523149151,7.8942927776,0,,Vadim Borisov  2026.
+726,0.990540140908,7.8872012605,0,,Vadim Borisov  2026.
+727,0.990553352631,7.8816829608,0,,Vadim Borisov  2026.
+728,0.990566700738,7.8761037944,0,,Vadim Borisov  2026.
+729,0.990579322271,7.8708247025,0,,Vadim Borisov  2026.
+730,0.990592968117,7.8651132195,0,,Vadim Borisov  2026.
+731,0.990606358544,7.8595046331,0,,Vadim Borisov  2026.
+732,0.990618004735,7.8546233848,0,,Vadim Borisov  2026.
+733,0.990632984323,7.8483405800,0,,Vadim Borisov  2026.
+734,0.990648129018,7.8419834401,0,,Vadim Borisov  2026.
+735,0.990662998771,7.8357367234,0,,Vadim Borisov  2026.
+736,0.990676266947,7.8301586411,0,,Vadim Borisov  2026.
+737,0.990689146923,7.8247399822,0,,Vadim Borisov  2026.
+738,0.990704149197,7.8184237586,0,,Vadim Borisov  2026.
+739,0.990711624349,7.8152746934,0,,Vadim Borisov  2026.
+740,0.990720484257,7.8115406368,0,,Vadim Borisov  2026.
+741,0.990733651589,7.8059879133,0,,Vadim Borisov  2026.
+742,0.990745806906,7.8008584744,0,,Vadim Borisov  2026.
+743,0.990758575358,7.7954666855,0,,Vadim Borisov  2026.
+744,0.990774025062,7.7889377133,0,,Vadim Borisov  2026.
+745,0.990782051710,7.7855435418,0,,Vadim Borisov  2026.
+746,0.990790378131,7.7820210527,0,,Vadim Borisov  2026.
+747,0.990797035418,7.7792035497,0,,Vadim Borisov  2026.
+748,0.990804797173,7.7759173317,0,,Vadim Borisov  2026.
+749,0.990818202818,7.7702383169,0,,Vadim Borisov  2026.
+750,0.990835380502,7.7629553234,0,,Vadim Borisov  2026.
+751,0.990845461889,7.7586778536,0,,Vadim Borisov  2026.
+752,0.990859046466,7.7529102922,0,,Vadim Borisov  2026.
+753,0.990870526139,7.7480330769,0,,Vadim Borisov  2026.
+754,0.990886705724,7.7411538871,0,,Vadim Borisov  2026.
+755,0.990898349353,7.7361995201,0,,Vadim Borisov  2026.
+756,0.990907210442,7.7324270104,0,,Vadim Borisov  2026.
+757,0.990918264831,7.7277181616,0,,Vadim Borisov  2026.
+758,0.990929772986,7.7228129898,0,,Vadim Borisov  2026.
+759,0.990943648459,7.7168946647,0,,Vadim Borisov  2026.
+760,0.990957015963,7.7111887346,0,,Vadim Borisov  2026.
+761,0.990973110537,7.7043131792,0,,Vadim Borisov  2026.
+762,0.990981540472,7.7007095004,0,,Vadim Borisov  2026.
+763,0.990993120765,7.6957563532,0,,Vadim Borisov  2026.
+764,0.991001594495,7.6921299431,0,,Antoine Jay  2026.
+765,0.991018476221,7.6849001842,0,,Vadim Borisov  2026.
+766,0.991031389568,7.6793653543,0,,Vadim Borisov  2026.
+767,0.991048684639,7.6719462423,0,,Vadim Borisov  2026.
+768,0.991061242943,7.6665546012,0,,Vadim Borisov  2026.
+769,0.991069194116,7.6631389844,0,,Vadim Borisov  2026.
+770,0.991083909917,7.6568134642,0,,Vadim Borisov  2026.
+771,0.991091075950,7.6537312960,0,,Vadim Borisov  2026.
+772,0.991101581414,7.6492105803,0,,Vadim Borisov  2026.
+773,0.991117205198,7.6424824307,0,,Antoine Jay  2026.
+774,0.991127041760,7.6382434398,0,,Vadim Borisov  2026.
+775,0.991136536163,7.6341496806,0,,Vadim Borisov  2026.
+776,0.991144413902,7.6307513309,0,,Vadim Borisov  2026.
+777,0.991155501617,7.6259656906,0,,Vadim Borisov  2026.
+778,0.991167370223,7.6208396945,0,,Vadim Borisov  2026.
+779,0.991178875233,7.6158674600,0,,Vadim Borisov  2026.
+780,0.991194012057,7.6093207082,0,,Vadim Borisov  2026.
+781,0.991201083340,7.6062604234,0,,Vadim Borisov  2026.
+782,0.991209798950,7.6024868277,0,,Vadim Borisov  2026.
+783,0.991220304697,7.5979356803,0,,Antoine Jay  2026.
+784,0.991230989074,7.5933043680,0,,Vadim Borisov  2026.
+785,0.991241878022,7.5885814901,0,,Antoine Jay  2026.
+786,0.991257165443,7.5819459212,0,,Vadim Borisov  2026.
+787,0.991267373576,7.5775118219,0,,Vadim Borisov  2026.
+788,0.991272793310,7.5751566073,0,,Vadim Borisov  2026.
+789,0.991284075853,7.5702512976,0,,Vadim Borisov  2026.
+790,0.991293705529,7.5660621037,0,,Vadim Borisov  2026.
+791,0.991307999772,7.5598394298,0,,Vadim Borisov  2026.
+792,0.991320695269,7.5543084607,0,,Vadim Borisov  2026.
+793,0.991333604185,7.5486803814,0,,Vadim Borisov  2026.
+794,0.991341921867,7.5450517950,0,,Vadim Borisov  2026.
+795,0.991355286689,7.5392177590,0,,Vadim Borisov  2026.
+796,0.991369224795,7.5331286868,0,,Vadim Borisov  2026.
+797,0.991379330778,7.5287106733,0,,Vadim Borisov  2026.
+798,0.991387365166,7.5251964551,0,,Vadim Borisov  2026.
+799,0.991401060903,7.5192022146,0,,Vadim Borisov  2026.
+800,0.991404179440,7.5178366542,0,,Vadim Borisov  2026.
+801,0.991418468317,7.5115766133,0,,Vadim Borisov  2026.
+802,0.991431778667,7.5057406008,0,,Vadim Borisov  2026.
+803,0.991444767445,7.5000412309,0,,Vadim Borisov  2026.
+804,0.991453129171,7.4963698941,0,,Vadim Borisov  2026.
+805,0.991465073238,7.4911225759,0,,Vadim Borisov  2026.
+806,0.991476869886,7.4859364326,0,,Vadim Borisov  2026.
+807,0.991488443317,7.4808449479,0,,Vadim Borisov  2026.
+808,0.991493591750,7.4785788968,0,,Vadim Borisov  2026.
+809,0.991501286838,7.4751906777,0,,Vadim Borisov  2026.
+810,0.991511025749,7.4709003537,0,,Vadim Borisov  2026.
+811,0.991520935913,7.4665320706,0,,Vadim Borisov  2026.
+812,0.991525670816,7.4644440840,0,,Vadim Borisov  2026.
+813,0.991537067447,7.4594160412,0,,Vadim Borisov  2026.
+814,0.991545502707,7.4556923448,0,,Vadim Borisov  2026.
+815,0.991554172552,7.4518631641,0,,Vadim Borisov  2026.
+816,0.991569043157,7.4452907550,0,,Vadim Borisov  2026.
+817,0.991578427313,7.4411402387,0,,Vadim Borisov  2026.
+818,0.991589784979,7.4361137779,0,,Vadim Borisov  2026.
+819,0.991600835303,7.4312200899,0,,Vadim Borisov  2026.
+820,0.991609155686,7.4275332533,0,,Vadim Borisov  2026.
+821,0.991617012447,7.4240501805,0,,Vadim Borisov  2026.
+822,0.991626753564,7.4197294741,0,,Vadim Borisov  2026.
+823,0.991637553206,7.4149363288,0,,Vadim Borisov  2026.
+824,0.991646545895,7.4109428012,0,,Vadim Borisov  2026.
+825,0.991657021732,7.4062879282,0,,Vadim Borisov  2026.
+826,0.991665588703,7.4024790844,0,,Vadim Borisov  2026.
+827,0.991679580456,7.3962542083,0,,Vadim Borisov  2026.
+828,0.991691295762,7.3910381044,0,,Antoine Jay  2026.
+829,0.991703411283,7.3856399561,0,,Vadim Borisov  2026.
+830,0.991715174895,7.3803948462,0,,Vadim Borisov  2026.
+831,0.991721232193,7.3776925972,0,,Vadim Borisov  2026.
+832,0.991732785529,7.3725357546,0,,Vadim Borisov  2026.
+833,0.991738372547,7.3700406966,0,,Vadim Borisov  2026.
+834,0.991751000789,7.3643980617,0,,Vadim Borisov  2026.
+835,0.991759846484,7.3604430076,0,,Vadim Borisov  2026.
+836,0.991769587303,7.3560852824,0,,Vadim Borisov  2026.
+837,0.991779994331,7.3514266785,0,,Vadim Borisov  2026.
+838,0.991786101813,7.3486913566,0,,Vadim Borisov  2026.
+839,0.991798498394,7.3431362573,0,,Vadim Borisov  2026.
+840,0.991804735003,7.3403399557,0,,Vadim Borisov  2026.
+841,0.991814159852,7.3361121350,0,,Vadim Borisov  2026.
+842,0.991823204093,7.3320527688,0,,Vadim Borisov  2026.
+843,0.991829183199,7.3293679128,0,,Vadim Borisov  2026.
+844,0.991839354374,7.3247984027,0,,Vadim Borisov  2026.
+845,0.991848011808,7.3209067223,0,,Vadim Borisov  2026.
+846,0.991856038841,7.3172965800,0,,Vadim Borisov  2026.
+847,0.991864500266,7.3134891519,0,,Vadim Borisov  2026.
+848,0.991872220990,7.3100132997,0,,Vadim Borisov  2026.
+849,0.991879946194,7.3065337846,0,,Vadim Borisov  2026.
+850,0.991888513269,7.3026731536,0,,Vadim Borisov  2026.
+851,0.991896793561,7.2989398272,0,,Antoine Jay  2026.
+852,0.991904228280,7.2955861244,0,,Antoine Jay  2026.
+853,0.991917853843,7.2894358309,0,,Vadim Borisov  2026.
+854,0.991931955131,7.2830653658,0,,Vadim Borisov  2026.
+855,0.991947768097,7.2759150263,0,,Vadim Borisov  2026.
+856,0.991957895664,7.2713318484,0,,Vadim Borisov  2026.
+857,0.991970514462,7.2656172533,0,,Vadim Borisov  2026.
+858,0.991978543893,7.2619786872,0,,Vadim Borisov  2026.
+859,0.991985873630,7.2586556062,0,,Vadim Borisov  2026.
+860,0.991995690744,7.2542024516,0,,Vadim Borisov  2026.
+861,0.992004176834,7.2503508724,0,,Vadim Borisov  2026.
+862,0.992014130573,7.2458305766,0,,Vadim Borisov  2026.
+863,0.992022882522,7.2418537317,0,,Vadim Borisov  2026.
+864,0.992031624444,7.2378792732,0,,Vadim Borisov  2026.
+865,0.992039470905,7.2343100808,0,,Vadim Borisov  2026.
+866,0.992046441101,7.2311380134,0,,Vadim Borisov  2026.
+867,0.992053956655,7.2277162075,0,,Antoine Jay  2026.
+868,0.992064125222,7.2230839272,0,,Vadim Borisov  2026.
+869,0.992072768098,7.2191443495,0,,Vadim Borisov  2026.
+870,0.992080846788,7.2154600031,0,,Vadim Borisov  2026.
+871,0.992089947162,7.2113074677,0,,Vadim Borisov  2026.
+872,0.992098604907,7.2073546966,0,,Antoine Jay  2026.
+873,0.992109574362,7.2023433944,0,,Vadim Borisov  2026.
+874,0.992120250931,7.1974625617,0,,Vadim Borisov  2026.
+875,0.992129165355,7.1933847765,0,,Vadim Borisov  2026.
+876,0.992140718186,7.1880966634,0,,Vadim Borisov  2026.
+877,0.992149602650,7.1840273163,0,,Antoine Jay  2026.
+878,0.992159941399,7.1792889752,0,,Vadim Borisov  2026.
+879,0.992167899596,7.1756395423,0,,Vadim Borisov  2026.
+880,0.992178361355,7.1708392268,0,,Vadim Borisov  2026.
+881,0.992187665040,7.1665675996,0,,Vadim Borisov  2026.
+882,0.992194344338,7.1634993521,0,,Vadim Borisov  2026.
+883,0.992199963194,7.1609172235,0,,Vadim Borisov  2026.
+884,0.992207169705,7.1576041364,0,,Vadim Borisov  2026.
+885,0.992218864117,7.1522245542,0,,Vadim Borisov  2026.
+886,0.992225381611,7.1492246743,0,,Vadim Borisov  2026.
+887,0.992236189682,7.1442471605,0,,Vadim Borisov  2026.
+888,0.992241658209,7.1417273881,0,,Antoine Jay  2026.
+889,0.992249368383,7.1381732126,0,,Vadim Borisov  2026.
+890,0.992255071734,7.1355429934,0,,Antoine Jay  2026.
+891,0.992264466541,7.1312082782,0,,Vadim Borisov  2026.
+892,0.992273557072,7.1270114575,0,,Vadim Borisov  2026.
+893,0.992285154852,7.1216535447,0,,Vadim Borisov  2026.
+894,0.992295054984,7.1170767322,0,,Antoine Jay  2026.
+895,0.992303384887,7.1132235642,0,,Vadim Borisov  2026.
+896,0.992314812268,7.1079342131,0,,Vadim Borisov  2026.
+897,0.992319855673,7.1055985444,0,,Vadim Borisov  2026.
+898,0.992326803301,7.1023797529,0,,Vadim Borisov  2026.
+899,0.992336026196,7.0981046015,0,,Vadim Borisov  2026.
+900,0.992349043615,7.0920661854,0,,Vadim Borisov  2026.
+901,0.992356769734,7.0884798351,0,,Vadim Borisov  2026.
+902,0.992360938585,7.0865439660,0,,Vadim Borisov  2026.
+903,0.992365624465,7.0843673784,0,,Vadim Borisov  2026.
+904,0.992373850870,7.0805446096,0,,Vadim Borisov  2026.
+905,0.992377049616,7.0790576140,0,,Vadim Borisov  2026.
+906,0.992385013796,7.0753539683,0,,Antoine Jay  2026.
+907,0.992390449327,7.0728251325,0,,Vadim Borisov  2026.
+908,0.992398228530,7.0692043568,0,,Vadim Borisov  2026.
+909,0.992406484574,7.0653596195,0,,Vadim Borisov  2026.
+910,0.992414806684,7.0614820083,0,,Antoine Jay  2026.
+911,0.992421242790,7.0584817102,0,,Vadim Borisov  2026.
+912,0.992427472004,7.0555766493,0,,Vadim Borisov  2026.
+913,0.992438855951,7.0502645463,0,,Vadim Borisov  2026.
+914,0.992460747935,7.0400378584,0,,Vadim Borisov  2026.
+915,0.992469042093,7.0361594374,0,,Vadim Borisov  2026.
+916,0.992475368949,7.0331995132,0,,Vadim Borisov  2026.
+917,0.992483128933,7.0295674286,0,,Vadim Borisov  2026.
+918,0.992493166455,7.0248665636,0,,Vadim Borisov  2026.
+919,0.992498122282,7.0225444505,0,,Vadim Borisov  2026.
+920,0.992508200184,7.0178199685,0,,Antoine Jay  2026.
+921,0.992517744117,7.0133428898,0,,Antoine Jay  2026.
+922,0.992524545607,7.0101505605,0,,Vadim Borisov  2026.
+923,0.992532613928,7.0063617581,0,,Vadim Borisov  2026.
+924,0.992542485887,7.0017232105,0,,Vadim Borisov  2026.
+925,0.992551177229,6.9976368681,0,,Antoine Jay  2026.
+926,0.992560483852,6.9932586096,0,,Vadim Borisov  2026.
+927,0.992571748432,6.9879555878,0,,Vadim Borisov  2026.
+928,0.992578413335,6.9848160677,0,,Vadim Borisov  2026.
+929,0.992585137131,6.9816473825,0,,Vadim Borisov  2026.
+930,0.992591333245,6.9787261075,0,,Vadim Borisov  2026.
+931,0.992600298533,6.9744970977,0,,Vadim Borisov  2026.
+932,0.992609200744,6.9702953157,0,,Vadim Borisov  2026.
+933,0.992617086674,6.9665711050,0,,Vadim Borisov  2026.
+934,0.992624914738,6.9628722617,0,,Vadim Borisov  2026.
+935,0.992631149730,6.9599247624,0,,Vadim Borisov  2026.
+936,0.992639471742,6.9559887192,0,,Vadim Borisov  2026.
+937,0.992648582040,6.9516772994,0,,Vadim Borisov  2026.
+938,0.992657079986,6.9476532734,0,,Vadim Borisov  2026.
+939,0.992666588754,6.9431478423,0,,Vadim Borisov  2026.
+940,0.992674966111,6.9391760828,0,,Vadim Borisov  2026.
+941,0.992684084203,6.9348505634,0,,Vadim Borisov  2026.
+942,0.992691575535,6.9312947504,0,,Vadim Borisov  2026.
+943,0.992696458600,6.9289759919,0,,Antoine Jay  2026.
+944,0.992702800839,6.9259631810,0,,Vadim Borisov  2026.
+945,0.992708267973,6.9233650320,0,,Vadim Borisov  2026.
+946,0.992715861521,6.9197547355,0,,Antoine Jay  2026.
+947,0.992722013226,6.9168285778,0,,Vadim Borisov  2026.
+948,0.992729410147,6.9133084810,0,,Vadim Borisov  2026.
+949,0.992736268973,6.9100428619,0,,Vadim Borisov  2026.
+950,0.992742917770,6.9068757751,0,,Vadim Borisov  2026.
+951,0.992746489210,6.9051739592,0,,Vadim Borisov  2026.
+952,0.992764719358,6.8964806563,0,,A. Canli  Certified local optimality of spherical codes: a census of Cohn's tabl
+953,0.992771320758,6.8933299951,0,,Vadim Borisov  2026.
+954,0.992777295260,6.8904772985,0,,Vadim Borisov  2026.
+955,0.992784214524,6.8871720289,0,,Vadim Borisov  2026.
+956,0.992797141407,6.8809927409,0,,Vadim Borisov  2026.
+957,0.992800700292,6.8792905586,0,,Vadim Borisov  2026.
+958,0.992810042596,6.8748202241,0,,Vadim Borisov  2026.
+959,0.992820236118,6.8699392755,0,,Antoine Jay  2026.
+960,0.992825878998,6.8672358191,0,,Vadim Borisov  2026.
+961,0.992831938529,6.8643315690,0,,Vadim Borisov  2026.
+962,0.992837782641,6.8615294073,0,,Vadim Borisov  2026.
+963,0.992845354027,6.8578973499,0,,Vadim Borisov  2026.
+964,0.992849776738,6.8557748522,0,,Vadim Borisov  2026.
+965,0.992859110044,6.8512935696,0,,Antoine Jay  2026.
+966,0.992866273693,6.8478520438,0,,Vadim Borisov  2026.
+967,0.992872515981,6.8448517496,0,,Vadim Borisov  2026.
+968,0.992875962273,6.8431947625,0,,Vadim Borisov  2026.
+969,0.992882633645,6.8399860124,0,,Vadim Borisov  2026.
+970,0.992891830656,6.8355600402,0,,Antoine Jay  2026.
+971,0.992896788973,6.8331727145,0,,Vadim Borisov  2026.
+972,0.992902664908,6.8303424999,0,,Vadim Borisov  2026.
+973,0.992910779257,6.8264322064,0,,Antoine Jay  2026.
+974,0.992922789095,6.8206405871,0,,Vadim Borisov  2026.
+975,0.992928779941,6.8177497336,0,,Vadim Borisov  2026.
+976,0.992934358264,6.8150568437,0,,Vadim Borisov  2026.
+977,0.992942064626,6.8113349173,0,,Vadim Borisov  2026.
+978,0.992947598660,6.8086609066,0,,Vadim Borisov  2026.
+979,0.992960469870,6.8024375720,0,,Antoine Jay  2026.
+980,0.992966663543,6.7994408604,0,,Vadim Borisov  2026.
+981,0.992973082893,6.7963335707,0,,Antoine Jay  2026.
+982,0.992980263823,6.7928559613,0,,Vadim Borisov  2026.
+983,0.992986614051,6.7897791706,0,,Vadim Borisov  2026.
+984,0.992995019399,6.7857045048,0,,Vadim Borisov  2026.
+985,0.993002590776,6.7820320376,0,,Vadim Borisov  2026.
+986,0.993010173205,6.7783522250,0,,Vadim Borisov  2026.
+987,0.993015465193,6.7757828029,0,,Vadim Borisov  2026.
+988,0.993022235579,6.7724941587,0,,Vadim Borisov  2026.
+989,0.993030580006,6.7684387524,0,,Vadim Borisov  2026.
+990,0.993035618327,6.7659889480,0,,Antoine Jay  2026.
+991,0.993043357653,6.7622241018,0,,Vadim Borisov  2026.
+992,0.993050272167,6.7588587252,0,,Vadim Borisov  2026.
+993,0.993054265702,6.7569142640,0,,Antoine Jay  2026.
+994,0.993059512490,6.7543587442,0,,Vadim Borisov  2026.
+995,0.993066670949,6.7508705658,0,,Vadim Borisov  2026.
+996,0.993072572268,6.7479936177,0,,Antoine Jay  2026.
+997,0.993080509593,6.7441221712,0,,Antoine Jay  2026.
+998,0.993087469595,6.7407255948,0,,Vadim Borisov  2026.
+999,0.993095138228,6.7369812230,0,,Vadim Borisov  2026.
+1000,0.993103336080,6.7329761567,0,,Antoine Jay  2026.
+1001,0.993111229583,6.7291175380,0,,Antoine Jay  2026.
+1002,0.993117661047,6.7259719858,0,,Vadim Borisov  2026.
+1003,0.993123492008,6.7231188662,0,,Vadim Borisov  2026.
+1004,0.993129113026,6.7203673315,0,,Antoine Jay  2026.
+1005,0.993139146379,6.7154531330,0,,Antoine Jay  2026.
+1006,0.993148159800,6.7110354289,0,,Vadim Borisov  2026.
+1007,0.993154641381,6.7078568531,0,,Vadim Borisov  2026.
+1008,0.993157819766,6.7062976210,0,,Antoine Jay  2026.
+1009,0.993163267595,6.7036242195,0,,Vadim Borisov  2026.
+1010,0.993168912077,6.7008531951,0,,Vadim Borisov  2026.
+1011,0.993174524725,6.6980966673,0,,Vadim Borisov  2026.
+1012,0.993180514957,6.6951534512,0,,Vadim Borisov  2026.
+1013,0.993188217568,6.6913669878,0,,Vadim Borisov  2026.
+1014,0.993192282819,6.6893677243,0,,Vadim Borisov  2026.
+1015,0.993198225985,6.6864438437,0,,Vadim Borisov  2026.
+1016,0.993203782683,6.6837089433,0,,Vadim Borisov  2026.
+1017,0.993212784172,6.6792762173,0,,Antoine Jay  2026.
+1018,0.993218002551,6.6767051182,0,,Vadim Borisov  2026.
+1019,0.993224874808,6.6733176479,0,,Vadim Borisov  2026.
+1020,0.993233083384,6.6692692350,0,,Vadim Borisov  2026.
+1021,0.993241028862,6.6653482488,0,,Vadim Borisov  2026.
+1022,0.993248664953,6.6615777759,0,,Antoine Jay  2026.
+1023,0.993254475953,6.6587070542,0,,Vadim Borisov  2026.
+1024,0.993261475281,6.6552476438,0,,Vadim Borisov  2026.

@@ -1,0 +1,130 @@
+"""Deterministic renders computed from the real coordinates.
+
+Each point gets a spherical cap of angular radius ``theta/2`` (``theta`` the
+configuration's minimum angle), so touching caps mark contacts.  Two
+orthographic views (looking down +z and -z) are drawn side by side.
+SVG is hand-written; PNG is rasterised per pixel with NumPy and encoded with
+zlib (no plotting library).  Same input -> byte-identical output.
+"""
+
+from __future__ import annotations
+
+import struct
+import zlib
+
+import numpy as np
+
+from .geometry import contact_graph, max_dot, normalize
+
+
+def _basis(view: np.ndarray):
+    v = view / np.linalg.norm(view)
+    a = np.array([1.0, 0.0, 0.0]) if abs(v[0]) < 0.9 else np.array([0.0, 1.0, 0.0])
+    u = np.cross(v, a)
+    u /= np.linalg.norm(u)
+    w = np.cross(v, u)
+    return v, u, w
+
+
+def _cap_circle(p: np.ndarray, rho: float, k: int = 96) -> np.ndarray:
+    a = np.array([1.0, 0.0, 0.0]) if abs(p[0]) < 0.9 else np.array([0.0, 1.0, 0.0])
+    e1 = np.cross(p, a)
+    e1 /= np.linalg.norm(e1)
+    e2 = np.cross(p, e1)
+    phi = np.linspace(0, 2 * np.pi, k + 1)
+    return np.cos(rho) * p + np.sin(rho) * (np.outer(np.cos(phi), e1) + np.outer(np.sin(phi), e2))
+
+
+def render_svg(X: np.ndarray, title: str = "", size: int = 360) -> str:
+    X = normalize(X)
+    theta = float(np.arccos(np.clip(max_dot(X), -1, 1)))
+    rho = theta / 2
+    edges = contact_graph(X, 1e-7)
+    R = size * 0.45
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{2 * size}" height="{size + 40}" '
+           f'viewBox="0 0 {2 * size} {size + 40}">',
+           f'<rect width="100%" height="100%" fill="#ffffff"/>',
+           f'<text x="{size}" y="22" text-anchor="middle" font-family="sans-serif" font-size="15">'
+           f'{title} N={len(X)} theta={np.degrees(theta):.8f} deg, caps of radius theta/2</text>']
+    for vi, view in enumerate([np.array([0, 0, 1.0]), np.array([0, 0, -1.0])]):
+        v, u, w = _basis(view)
+        cx, cy = size * vi + size / 2, 40 + size / 2
+
+        def proj(P):
+            return cx + R * (P @ u), cy - R * (P @ w)
+
+        out.append(f'<circle cx="{cx:.3f}" cy="{cy:.3f}" r="{R:.3f}" fill="#f4f6fa" stroke="#333" stroke-width="1"/>')
+        for i, p in enumerate(X):
+            C = _cap_circle(p, rho)
+            vis = C @ v >= 0
+            xs, ys = proj(C)
+            seg = []
+            for k in range(len(C)):
+                if vis[k]:
+                    seg.append(f"{xs[k]:.3f},{ys[k]:.3f}")
+                elif seg:
+                    out.append(f'<polyline points="{" ".join(seg)}" fill="none" stroke="#2a6fdb" stroke-width="1.2"/>')
+                    seg = []
+            if seg:
+                closed = vis.all()
+                tag = "polygon" if closed else "polyline"
+                fill = "#2a6fdb33" if closed else "none"
+                out.append(f'<{tag} points="{" ".join(seg)}" fill="{fill}" stroke="#2a6fdb" stroke-width="1.2"/>')
+        for a, b in edges:  # contact edges as great-circle arcs on the visible side
+            t = np.linspace(0, 1, 24)[:, None]
+            P = normalize((1 - t) * X[a] + t * X[b])
+            if np.all(P @ v >= 0):
+                xs, ys = proj(P)
+                out.append('<polyline points="' + " ".join(f"{x:.3f},{y:.3f}" for x, y in zip(xs, ys))
+                           + '" fill="none" stroke="#d33" stroke-width="0.8"/>')
+        for i, p in enumerate(X):
+            if p @ v >= 0:
+                x, y = proj(p[None, :])
+                out.append(f'<circle cx="{x[0]:.3f}" cy="{y[0]:.3f}" r="2.5" fill="#111"/>')
+                out.append(f'<text x="{x[0] + 4:.3f}" y="{y[0] - 4:.3f}" font-family="sans-serif" '
+                           f'font-size="9" fill="#555">{i}</text>')
+        out.append(f'<text x="{cx:.3f}" y="{size + 36}" text-anchor="middle" font-family="sans-serif" '
+                   f'font-size="12">view from {"+z" if vi == 0 else "-z"}</text>')
+    out.append("</svg>")
+    return "\n".join(out) + "\n"
+
+
+def _png_bytes(img: np.ndarray) -> bytes:
+    h, w, _ = img.shape
+    raw = b"".join(b"\x00" + img[y].tobytes() for y in range(h))
+
+    def chunk(tag, data):
+        return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data) & 0xFFFFFFFF)
+
+    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0))
+            + chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b""))
+
+
+def render_png(X: np.ndarray, size: int = 400) -> bytes:
+    """Two orthographic views; each pixel is coloured by whether its sphere
+    point lies in some cap of radius theta/2 (exact test ``<p, x_i> >= cos``)."""
+    X = normalize(X)
+    theta = float(np.arccos(np.clip(max_dot(X), -1, 1)))
+    c = np.cos(theta / 2)
+    img = np.full((size, 2 * size, 3), 255, dtype=np.uint8)
+    lin = (np.arange(size) + 0.5) / size * 2 - 1
+    gx, gy = np.meshgrid(lin / 0.95, -lin / 0.95)
+    r2 = gx ** 2 + gy ** 2
+    inside = r2 <= 1
+    gz = np.sqrt(np.clip(1 - r2, 0, 1))
+    for vi, sign in enumerate([1.0, -1.0]):
+        v, u, w = _basis(np.array([0, 0, sign]))
+        P = gx[..., None] * u + gy[..., None] * w + gz[..., None] * v
+        D = P.reshape(-1, 3) @ X.T
+        best = D.max(axis=1).reshape(size, size)
+        shade = (0.55 + 0.45 * gz)
+        base = np.stack([244 * shade, 246 * shade, 250 * shade], -1)
+        cap = np.stack([90 * shade + 60, 140 * shade + 60, 230 * shade], -1)
+        col = np.where((best >= c)[..., None], cap, base)
+        edge = np.abs(best - c) < 0.004
+        col[edge] = (20, 40, 120)
+        centre = best > np.cos(0.02)
+        col[centre] = (10, 10, 10)
+        tile = img[:, vi * size:(vi + 1) * size]
+        tile[inside] = np.clip(col[inside], 0, 255).astype(np.uint8)
+    return _png_bytes(img)
