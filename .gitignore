@@ -4,3 +4,6 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 results/scratch/
+
+# third-party reference coordinates are not redistributed
+results/reference/*.txt
