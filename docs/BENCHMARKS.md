@@ -86,3 +86,33 @@ median seconds→best (not recorded in B1) / gap of best run in degrees):
 | 30 | 1.0 / 0.745 / 666 / -s / 3.3e-11 | 1.0 / 0.989 / 236 / -s / 3.3e-11 | 1.0 / 0.617 / 218 / -s / 3.2e-11 | 0.7 / 0.333 / 10099 / -s / 3.6e-11 | 1.0 / 0.770 / 666 / -s / 3.4e-11 | 1.0 / 1.000 / 18089 / -s / 3.5e-11 |
 | 31 | 1.0 / 0.328 / 3091 / -s / 0.0e+00 | 0.0 / 0.000 / - / -s / 1.4e-01 | 0.5 / 0.004 / 3980 / -s / 0.0e+00 | 0.0 / 0.000 / - / -s / 8.4e-05 | 1.0 / 0.305 / 1823 / -s / 0.0e+00 | 0.0 / 0.000 / - / -s / 5.0e-04 |
 | 32 | 1.0 / 0.538 / 677 / -s / 0.0e+00 | 1.0 / 0.324 / 830 / -s / 0.0e+00 | 1.0 / 0.518 / 158 / -s / 0.0e+00 | 0.5 / 0.233 / 10096 / -s / 0.0e+00 | 1.0 / 0.510 / 677 / -s / 0.0e+00 | 0.6 / 0.600 / 18089 / -s / 0.0e+00 |
+
+## B2. Scalability, N = 64..1024
+
+Commands: `benchmarks/run_baselines.sh` (second and third part).
+N = 64–256: 3 seeds, 20 000 sweeps, cap 600 s per run. N = 512, 1024: 2 seeds,
+5 000 sweeps, cap 900 s. Reference: Cohn's table (N = 256, 512, 1024 entries
+are 2026 uploads credited to V. Borisov).
+
+| N | method | best θ (deg) | median | best known | gap of best | time/run (s) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 64 | bh | 26.2350433 | 26.2350433 | 26.2350433 | 0 (2/3 runs) | 5.0 |
+| 64 | lse | 26.2320722 | 26.2312441 | 26.2350433 | 3.0e-3 | 4.9 |
+| 64 | riesz | 26.1397670 | 26.1397670 | 26.2350433 | 9.5e-2 | 11.8 |
+| 128 | bh | 18.6147029 | 18.6147029 | 18.6349726 | 2.0e-2 | 13.7 |
+| 128 | lse | 18.6147029 | 18.6004625 | 18.6349726 | 2.0e-2 | 14.1 |
+| 128 | riesz | 18.6221852 | 18.6144614 | 18.6349726 | 1.3e-2 | 31.3 |
+| 256 | bh | 13.1919693 | 13.1891349 | 13.2400125 | 4.8e-2 | 71.8 |
+| 256 | lse | 13.1970876 | 13.1932698 | 13.2400125 | 4.3e-2 | 69.5 |
+| 256 | riesz | 13.2126412 | 13.1890950 | 13.2400125 | 2.7e-2 | 133.5 |
+| 512 | lse | 9.3458335 | 9.3454690 | 9.3701062 | 2.4e-2 | 136.5 |
+| 512 | riesz | 9.3429513 | 9.3415434 | 9.3701062 | 2.7e-2 | 176.2 |
+| 1024 | lse | 6.6326506 | 6.6302443 | 6.6552476 | 2.3e-2 | 854.8 |
+| 1024 | riesz | 6.6346620 | 6.6344350 | 6.6552476 | 2.1e-2 | 654.7 |
+
+Observations: the record is reached blind up to N = 64 (basin hopping, 2 of
+3 runs); from N = 128 on all baselines stay 0.01–0.05° below the best known
+values at these budgets. Time grows faster than the O(N²) sweep cost because
+the LP polish dominates (N = 1024: ~10–15 min per run for a handful of local
+solves). Large N is not solved by these baselines; it needs either far larger
+budgets or a cheaper polish (neighbour-list LP, sparse active sets).

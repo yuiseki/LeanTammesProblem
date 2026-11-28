@@ -2,3 +2,13 @@ N= 512 lse        seed=0 theta=9.34510452 succ=False t=140.51s sweeps=5000
 N= 512 lse        seed=1 theta=9.34583348 succ=False t=132.45s sweeps=5000
 N= 512 riesz      seed=0 theta=9.34295135 succ=False t=162.14s sweeps=5000
 N= 512 riesz      seed=1 theta=9.34013538 succ=False t=190.22s sweeps=5000
+N=1024 lse        seed=0 theta=6.62783804 succ=False t=900.44s sweeps=3943
+N=1024 lse        seed=1 theta=6.63265065 succ=False t=809.08s sweeps=5000
+N=1024 riesz      seed=0 theta=6.63420814 succ=False t=705.82s sweeps=5000
+N=1024 riesz      seed=1 theta=6.63466195 succ=False t=603.61s sweeps=5000
+| N | method | runs | best (deg) | median | std | best known | gap | success | p_hit/local | sweeps→best (med) | time/run (s) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 512 | lse | 2 | 9.3458335 | 9.3454690 | 3.64e-04 | 9.3701062 | 2.43e-02 | 0.00 | 0.000 |  | 136.48 |
+| 512 | riesz | 2 | 9.3429513 | 9.3415434 | 1.41e-03 | 9.3701062 | 2.72e-02 | 0.00 | 0.000 |  | 176.18 |
+| 1024 | lse | 2 | 6.6326506 | 6.6302443 | 2.41e-03 | 6.6552476 | 2.26e-02 | 0.00 | 0.000 |  | 854.76 |
+| 1024 | riesz | 2 | 6.6346620 | 6.6344350 | 2.27e-04 | 6.6552476 | 2.06e-02 | 0.00 | 0.000 |  | 654.72 |
