@@ -263,3 +263,33 @@ Analysis: supports G at N ≥ 512 (4 seeds only — confirmation at N = 2048..81
 with fresh seeds is E7b). Decision: the scalable pipeline
 (`optimization/scalable.py`) uses Riesz s = 3 → LSE t_rel = 0.02 → LSE
 continuation by default, pending E7b.
+
+## 2026-11-29 — E7b: global stage at N = 2048, 4096, 8192 (fresh seeds 100–102)
+
+No published best-known values exist beyond N = 1024, so the measure is the
+angle θ and its ratio to the Fejes Tóth upper bound θ_FT(N).
+`results/e7b_global_stage_large.jsonl`. Angles of the three seeds (degrees),
+mean θ/θ_FT, mean wall time per run (one core):
+
+| variant | N = 2048 | N = 4096 | N = 8192 |
+| --- | --- | --- | --- |
+| lse 0.02 | 4.6968–4.7008, 0.9743, 40 s | 3.3316–3.3321, 0.9770, 83 s | 2.3595–2.3611, 0.9787, 170 s |
+| lse 0.05 | 4.7019–4.7082, 0.9755 | 3.3339–3.3359, 0.9779 | 2.3625–2.3665, 0.9806 |
+| Riesz 3 → lse 0.02 | 4.7053–4.7085, 0.9759, 41 s | 3.3395–3.3420, **0.9795**, 88 s | 2.3652–2.3661, 0.9810, 202 s |
+| Riesz 3 → lse 0.05 | 4.7054–4.7092, **0.9760** | 3.3394–3.3412, 0.9794 | 2.3652–2.3663, 0.9811 |
+| Riesz 6 → lse 0.02 | 4.7063–4.7081, 0.9759 | 3.3387–3.3399, 0.9792 | 2.3652–2.3675, **0.9812** |
+| Fibonacci → lse 0.02 | 4.7040–4.7073, 0.9757 | 3.3317–3.3335, 0.9772 | 2.3655–2.3674, 0.9813 |
+| Fibonacci → Riesz 3 → lse 0.02 | 4.7058, 0.9757 | 3.3382–3.3388, 0.9789 | 2.3628–2.3635, 0.9800 |
+
+Observation: at every N every Riesz-stage run is above every LSE-0.02 run
+(e.g. N = 4096: worst Riesz 3 3.3395° > best LSE 3.3321°). Between s = 3 and
+s = 6, and LSE temperature 0.02 vs 0.05 after Riesz, the differences are
+within the seed spread. Fibonacci starts are competitive at 8192 but not at
+4096 (N-dependent). Wall time grows roughly as N^1.1–1.2 (2048 → 8192:
+40 → 190 s), versus O(N²) memory and >N² time for the dense pipeline.
+θ/θ_FT rises slowly with N (0.974 → 0.981), consistent with the hexagonal
+limit where θ/θ_FT → 1.
+
+Decision: hypothesis G is **accepted for N ≥ 512** (E7 + E7b, 7 sizes, 3–4
+seeds each, complete separation from the LSE-only stage at every size ≥ 512).
+Default of `solve_any`: Riesz s = 3 → LSE t_rel = 0.02 → LSE continuation.
