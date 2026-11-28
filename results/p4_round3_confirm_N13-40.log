@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<home>/tammes-discovery/.venv/bin/tammes", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<home>/tammes-discovery/src/tammes/cli.py", line 159, in main
+    rc = a.f(a)
+         ^^^^^^
+  File "<home>/tammes-discovery/src/tammes/cli.py", line 45, in cmd_benchmark
+    ns = list(range(a.n_min, a.n_max + 1)) if not a.ns else [int(x) for x in a.ns.split(",")]
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>/tammes-discovery/src/tammes/cli.py", line 45, in <listcomp>
+    ns = list(range(a.n_min, a.n_max + 1)) if not a.ns else [int(x) for x in a.ns.split(",")]
+                                                             ^^^^^^
+ValueError: invalid literal for int() with base 10: ''

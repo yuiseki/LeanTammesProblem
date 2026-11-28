@@ -137,3 +137,30 @@ Analysis:
 
 Decision: keep lse/bh/slsqp as baselines; keep A/B/D/E code for now (used by
 E3/E4) and move the rejected variants to `experiments/` after E3.
+
+## 2026-11-28 — E3: P4 round 2, temperature portfolio (A2)
+
+Setup as E2 (same N, seeds 0–9, 20 000 sweeps) →
+`results/p4_round2_temperature.json`. Table: `python benchmarks/success_table.py results/p4_round1_hardN.json results/p4_round2_temperature.json`.
+
+| method | 13 | 19 | 21 | 25 | 26 | 28 | 29 | 31 | total /80 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| lse (t = 1e-3) | 10 | 10 | 10 | 5 | 7 | 6 | 10 | 10 | 68 |
+| lse t = 3e-3 | 10 | 10 | 0 | 10 | 10 | 8 | 10 | 10 | 68 |
+| lse t = 1e-2 | 10 | 10 | 0 | 9 | 10 | 8 | 0 | 0 | 47 |
+| lse t = 3e-2 | 10 | 10 | 0 | 10 | 0 | 0 | 0 | 0 | 30 |
+| lse_mix (t ~ logU[1e-3, 3e-2] per start) | 10 | 10 | 7 | 10 | 8 | 7 | 8 | 10 | 70 |
+| bh_mix (basin hopping, lse_mix local) | 10 | 10 | 6 | 10 | 10 | 10 | 8 | 10 | **74** |
+| slsqp (best baseline in E2) | 10 | 10 | 10 | 6 | 10 | 10 | 10 | 5 | 71 |
+
+Observation: the temperature is a basin selector: N = 21 is solved only at
+t = 1e-3 (0/10 at every t ≥ 3e-3), N = 25 better at larger t. The portfolio
+removes the all-or-nothing failures and has the highest total, but pays on
+the N that t = 1e-3 alone solved (21: 6–7/10, 29: 8/10).
+
+Analysis and caution: the hard N were *selected* because lse failed on
+seeds 0–9 in B1, and E2/E3 reuse those seeds. Any method that differs from
+lse is favoured by that selection (regression to the mean). The 74 vs 67–71
+difference is therefore **not** accepted yet. Decision: confirmatory run E5
+on fresh seeds (100–119) and all N = 13..40 (including N not used for
+selection).
