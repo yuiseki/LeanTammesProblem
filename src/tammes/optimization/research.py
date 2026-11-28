@@ -66,7 +66,20 @@ def lse_portfolio(X0, counter: Counter, t_min: float = 1e-3, t_max: float = 3e-2
     return _lbfgs_on_sphere(lambda Y: lse_value_grad(Y, t, counter), X0, maxiter, 1e-12)
 
 
+def solver_portfolio(X0, counter: Counter, p_slsqp: float = 0.2):
+    """Hypothesis A3 (E5): methods fail on different N one level above the
+    temperature, so mix local *solvers*: SLSQP on a fraction ``p_slsqp`` of
+    starts, the LSE temperature portfolio otherwise (deterministic choice
+    from the start, like ``lse_portfolio``)."""
+    from .local import slsqp
+    u = _start_uniform(X0[::-1])  # independent of the temperature draw
+    if u < p_slsqp:
+        return slsqp(X0, counter)
+    return lse_portfolio(X0, counter)
+
+
 EXTRA_LOCAL = {
+    "solver_mix": solver_portfolio,
     "lse_mix": lse_portfolio,
     "lse_t3e-3": lambda X0, c: _lbfgs_on_sphere(lambda Y: lse_value_grad(Y, 3e-3, c), X0, 3000, 1e-12),
     "lse_t1e-2": lambda X0, c: _lbfgs_on_sphere(lambda Y: lse_value_grad(Y, 1e-2, c), X0, 3000, 1e-12),

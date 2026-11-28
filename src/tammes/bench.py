@@ -35,6 +35,8 @@ DEFAULTS = {
     "lse_t1e-2": {"starts": 10**9},
     "lse_t3e-2": {"starts": 10**9},
     "bh_mix": {"hops": 10**9},
+    "solver_mix": {"starts": 10**9},
+    "bh_solver_mix": {"hops": 10**9},
 }
 
 
