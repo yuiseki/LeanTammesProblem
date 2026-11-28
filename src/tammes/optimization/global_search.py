@@ -82,7 +82,7 @@ def basin_hopping(n, rng, counter, hops: int = 100, init: str = "random", local:
         f = max_dot_counted(X)
         trace.offer(X, f, counter)
         for _ in range(hops):
-            s = sigma if sigma is not None else 0.5 * math.acos(min(1.0, f))
+            s = sigma if sigma is not None else 0.5 * math.acos(max(-1.0, min(1.0, f)))
             Y = local_solve(perturb(X, rng, s, frac), counter, local, polish, local_kw)
             g = max_dot_counted(Y)
             trace.offer(Y, g, counter)

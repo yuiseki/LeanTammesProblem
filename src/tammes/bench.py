@@ -39,18 +39,18 @@ def run_one(n, method, seed, max_sweeps, params=None, max_time=None):
     X, trace, counter = optimize(n, method, seed=seed, max_sweeps=max_sweeps, max_time=max_time, **kw)
     dt = time.perf_counter() - t
     md = float(trace.best_f)
-    deg = float(np.degrees(np.arccos(min(1.0, md))))
+    deg = float(np.degrees(np.arccos(np.clip(md, -1.0, 1.0))))
     # sweeps needed to first reach the best-known value (within 1e-6 deg)
     best = best_known_deg(n)
     hit = None
     if best is not None:
         for sw, f in trace.history:
-            if np.degrees(np.arccos(min(1.0, f))) >= best - 1e-6:
+            if np.degrees(np.arccos(np.clip(f, -1.0, 1.0))) >= best - 1e-6:
                 hit = sw
                 break
     p_hit = None
     if best is not None and trace.local_optima:
-        p_hit = float(np.mean([np.degrees(np.arccos(min(1.0, f))) >= best - 1e-6 for f in trace.local_optima]))
+        p_hit = float(np.mean([np.degrees(np.arccos(np.clip(f, -1.0, 1.0))) >= best - 1e-6 for f in trace.local_optima]))
     return {"n": n, "method": method, "seed": seed, "theta_deg": deg, "p_hit_local": p_hit, "max_dot": md, "time_s": dt,
             "counts": counter.as_dict(), "n_local": len(trace.local_optima), "sweeps_to_best": hit,
             "success": success(deg, best), "points": X.tolist()}
