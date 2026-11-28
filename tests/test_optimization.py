@@ -45,7 +45,7 @@ def test_sa_runs():
     assert min_angle_deg(X) > 70
 
 
-@pytest.mark.parametrize("method", ["lse_cont", "riesz_cont", "lse_short", "bh_rr", "bh_patch", "bh_mixed", "pop"])
+@pytest.mark.parametrize("method", ["lse_cont", "riesz_cont", "lse_short", "bh_rr", "bh_patch", "bh_mixed", "pop", "lse_mix", "bh_mix"])
 def test_research_methods_run(method):
     X, trace, c = optimize(13, method, seed=0, max_sweeps=3000)
     assert np.allclose(np.linalg.norm(X, axis=1), 1)

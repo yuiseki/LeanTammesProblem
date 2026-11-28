@@ -48,7 +48,29 @@ def lse_short_then_slp(X0, counter: Counter, t: float = 1e-2, maxiter: int = 200
     return _lbfgs_on_sphere(lambda Y: lse_value_grad(Y, t, counter), X0, maxiter, 1e-8)
 
 
+# ---------------------------------------------------------------- A2: temperature portfolio
+def _start_uniform(X0: np.ndarray) -> float:
+    """A deterministic number in [0, 1) derived from the start configuration
+    (so the portfolio is reproducible from the run seed without threading an
+    extra generator through the local-solver interface)."""
+    v = abs(float(np.sum(X0 * np.arange(1, X0.size + 1).reshape(X0.shape)))) * 1e6
+    return v - math.floor(v)
+
+
+def lse_portfolio(X0, counter: Counter, t_min: float = 1e-3, t_max: float = 3e-2, maxiter: int = 3000):
+    """LSE at a temperature drawn log-uniformly in [t_min, t_max] per start.
+    Motivation (E2): different temperatures select different basins, and
+    each fixed temperature fails on a different set of N."""
+    u = _start_uniform(X0)
+    t = t_min * (t_max / t_min) ** u
+    return _lbfgs_on_sphere(lambda Y: lse_value_grad(Y, t, counter), X0, maxiter, 1e-12)
+
+
 EXTRA_LOCAL = {
+    "lse_mix": lse_portfolio,
+    "lse_t3e-3": lambda X0, c: _lbfgs_on_sphere(lambda Y: lse_value_grad(Y, 3e-3, c), X0, 3000, 1e-12),
+    "lse_t1e-2": lambda X0, c: _lbfgs_on_sphere(lambda Y: lse_value_grad(Y, 1e-2, c), X0, 3000, 1e-12),
+    "lse_t3e-2": lambda X0, c: _lbfgs_on_sphere(lambda Y: lse_value_grad(Y, 3e-2, c), X0, 3000, 1e-12),
     "lse_cont": lse_continuation,
     "riesz_cont": riesz_continuation,
     "lse_short": lse_short_then_slp,

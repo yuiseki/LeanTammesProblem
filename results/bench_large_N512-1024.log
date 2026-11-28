@@ -1,0 +1,4 @@
+N= 512 lse        seed=0 theta=9.34510452 succ=False t=140.51s sweeps=5000
+N= 512 lse        seed=1 theta=9.34583348 succ=False t=132.45s sweeps=5000
+N= 512 riesz      seed=0 theta=9.34295135 succ=False t=162.14s sweeps=5000
+N= 512 riesz      seed=1 theta=9.34013538 succ=False t=190.22s sweeps=5000

@@ -42,6 +42,8 @@ def optimize(n: int, method: str = "bh", seed: int = 0, max_sweeps: int | None =
         basin_hopping(n, rng, counter, trace=trace, **kw)
     elif method in STRUCTURED_MOVES:
         basin_hopping_structured(n, rng, counter, move=STRUCTURED_MOVES[method], trace=trace, **kw)
+    elif method == "bh_mix":
+        basin_hopping(n, rng, counter, trace=trace, **{"local": "lse_mix", **kw})
     elif method == "pop":
         population_search(n, rng, counter, trace=trace, **kw)
     elif method == "sa":

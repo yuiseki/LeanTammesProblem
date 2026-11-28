@@ -30,6 +30,11 @@ DEFAULTS = {
     "bh_patch": {"local": "lse"},
     "bh_mixed": {"local": "lse"},
     "pop": {"local": "lse"},
+    "lse_mix": {"starts": 10**9},
+    "lse_t3e-3": {"starts": 10**9},
+    "lse_t1e-2": {"starts": 10**9},
+    "lse_t3e-2": {"starts": 10**9},
+    "bh_mix": {"hops": 10**9},
 }
 
 
