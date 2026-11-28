@@ -86,6 +86,9 @@ def cmd_certify(a):
     out.write_text(json.dumps(cert) + "\n")
     if a.lean:
         Path(a.lean).write_text(to_lean(cert))
+        from .certificates.lean_export import to_lean_standalone
+
+        Path(str(a.lean).replace(".lean", "_standalone.lean")).write_text(to_lean_standalone(cert))
     print(json.dumps(res), "->", out)
     return 0 if res["valid"] else 1
 

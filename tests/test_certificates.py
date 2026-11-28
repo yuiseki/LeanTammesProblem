@@ -54,3 +54,12 @@ def test_roundtrip_n13_and_mutations():
     bad["cos_bound"]["num"] -= 10 ** 6  # claim too strong
     assert not V.verify(bad)["valid"]
     assert "tammesCert13Vecs" in to_lean(cert)
+
+
+def test_lean_standalone_export_shape():
+    from tammes.certificates.lean_export import to_lean_standalone
+    cert = {"schema": "tammes-cert/1", "n": 4, "vectors": [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]],
+            "cos_bound": {"num": -1, "den": 3}}
+    src = to_lean_standalone(cert)
+    assert "theorem pairs_ok : allPairs pairOK V = true := by decide" in src
+    assert "native_decide" not in src
