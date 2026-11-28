@@ -130,7 +130,7 @@ Single pass (global stage + polish, no hopping), mean over seeds:
 | --- | --- | --- | --- | --- |
 | 512 | random → Riesz 3 → LSE → continuation | 0.018 | 8 s | E7 |
 | 1024 | same | 0.019 | 19 s | E7 |
-| 626–947 (12 held-out N) | same | 0.024 | – | E8 |
+| 626–947 (9 held-out N) | same | 0.024 | – | E8 |
 | 2048 | icosahedral → Riesz 3 → LSE → continuation | θ/θ_FT 0.9766 | 42 s | E12 |
 | 4096 | same | 0.9794 | 102 s | E12 |
 | 8192 | same | 0.9825 | 171 s | E12 |
