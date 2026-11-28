@@ -9,8 +9,9 @@ from pathlib import Path
 
 import numpy as np
 
-from .geometry import contact_graph, max_dot, normalize, rattlers
-from .known import PROVEN_OPTIMAL, best_known_deg, upper_bound_deg
+from .geometry import normalize
+from .known import PROVEN_OPTIMAL, best_known_deg, fejes_toth_bound_deg, upper_bound_deg
+from .sparse import max_dot_sparse, pairs_above
 
 SCHEMA = "tammes-result/1"
 
@@ -34,11 +35,13 @@ def software() -> dict:
 def summarize(X: np.ndarray) -> dict:
     X = normalize(X)
     n = len(X)
-    md = max_dot(X)
+    md = max_dot_sparse(X)  # neighbour lists: equal to the dense value (tests), O(N log N)
     deg = float(np.degrees(np.arccos(np.clip(md, -1, 1))))
     best = best_known_deg(n)
     ub, ub_src = upper_bound_deg(n)
-    contacts = contact_graph(X, 1e-8)
+    ci, cj, _ = pairs_above(X, md - 1e-8)
+    contacts = list(zip(ci.tolist(), cj.tolist()))
+    deg_count = np.bincount(np.r_[ci, cj].astype(int), minlength=n)
     return {
         "n": n,
         "max_dot": md,
@@ -50,7 +53,8 @@ def summarize(X: np.ndarray) -> dict:
         "upper_bound_deg": ub,
         "upper_bound_source": ub_src,
         "contacts_1e-8": len(contacts),
-        "rattlers_1e-8": rattlers(X, 1e-8),
+        "rattlers_1e-8": [int(k) for k in np.flatnonzero(deg_count == 0)],
+        "ratio_to_fejes_toth": deg / fejes_toth_bound_deg(n) if n >= 3 else None,
     }
 
 

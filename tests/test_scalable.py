@@ -28,3 +28,16 @@ def test_patch_perturb_moves_only_k_points():
     X /= np.linalg.norm(X, axis=1, keepdims=True)
     Y = patch_perturb(X, rng, k=10, sigma=0.1)
     assert int(np.sum(np.any(np.abs(Y - X) > 1e-12, axis=1))) == 10
+
+
+def test_cli_solve_writes_json_and_svg(tmp_path):
+    import json
+    from tammes.cli import main
+    out = tmp_path / "s.json"
+    with pytest.raises(SystemExit) as e:
+        main(["solve", "--n", "40", "--out", str(out)])
+    assert e.value.code == 0
+    d = json.loads(out.read_text())
+    assert d["n"] == 40 and len(d["points"]) == 40 and d["provenance"] == "blind"
+    assert 0.9 < d["ratio_to_fejes_toth"] < 1.0
+    assert out.with_suffix(".svg").read_text().startswith("<svg")

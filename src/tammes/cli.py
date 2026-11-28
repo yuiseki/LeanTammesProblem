@@ -1,4 +1,4 @@
-"""Command-line interface: ``tammes optimize|benchmark|compare|verify|render|certify``."""
+"""Command-line interface: ``tammes optimize|solve|benchmark|compare|verify|render|certify``."""
 
 from __future__ import annotations
 
@@ -37,6 +37,24 @@ def cmd_optimize(a):
     save(res, out)
     print(f"N={a.n} theta={res['theta_deg']:.10f} deg (best known {res['best_known_deg']}) "
           f"max_dot={res['max_dot']:.15f} sweeps={counter.sweeps} time={res['time_s']:.2f}s -> {out}")
+
+
+def cmd_solve(a):
+    """The scalable any-N pipeline (blind, time-bounded); writes JSON and SVG."""
+    from .optimization.scalable import solve_any
+    from .results import make_result, save
+    from .visualization import render_svg
+
+    X, info = solve_any(a.n, seed=a.seed, max_time=a.max_time, hop=a.max_time is not None)
+    res = make_result(X, method="solve_any", seed=a.seed, config={"n": a.n, "max_time": a.max_time},
+                      time_s=info["time"], extra={"solve_info": info})
+    out = a.out or f"results/solve_n{a.n}.json"
+    save(res, out)
+    if not a.no_svg:
+        Path(out).with_suffix(".svg").write_text(render_svg(X, title="solve_any"))
+    bk = res["best_known_deg"]
+    print(f"N={a.n} theta={res['theta_deg']:.10f} deg (best known {bk}; theta/Fejes-Toth "
+          f"{res['ratio_to_fejes_toth']}) time={info['time']:.1f}s -> {out}")
 
 
 def cmd_benchmark(a):
@@ -118,6 +136,14 @@ def main(argv=None):
     o.add_argument("--param", action="append", help="key=value (JSON value), e.g. hops=50")
     o.add_argument("--out")
     o.set_defaults(f=cmd_optimize)
+
+    so = sub.add_parser("solve", help="scalable pipeline for any N (neighbour lists, patch hopping)")
+    so.add_argument("--n", type=int, required=True)
+    so.add_argument("--seed", type=int, default=0)
+    so.add_argument("--max-time", type=float, default=None, help="total seconds; enables patch hopping")
+    so.add_argument("--no-svg", action="store_true")
+    so.add_argument("--out")
+    so.set_defaults(f=cmd_solve)
 
     for name, f in (("benchmark", cmd_benchmark), ("compare", cmd_compare)):
         b = sub.add_parser(name)
