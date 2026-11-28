@@ -86,3 +86,54 @@ positions, so the 127 classes over-count geometrically distinct optima (all
 48.7447° classes have rattlers). Decision: P5 continues with other local
 solvers and structured moves; the census is the baseline of "local optima
 seen".
+
+## 2026-11-28 — E2: P4 round 1, hypotheses A–E on the hard N
+
+Setup: N ∈ {13, 19, 21, 25, 26, 28, 29, 31} (lowest basin-hit rates in B1),
+10 seeds, 20 000 sweeps, blind, every method with SLP polish.
+`NS=13,19,21,25,26,28,29,31 ./benchmarks/run_p4.sh` →
+`results/p4_round1_hardN.json`.
+
+Successes out of 10 (record reached within 1e-6°):
+
+| method | hypothesis | 13 | 19 | 21 | 25 | 26 | 28 | 29 | 31 | total /80 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| lse | baseline | 10 | 10 | 10 | 5 | 7 | 6 | 10 | 10 | 68 |
+| slsqp | baseline | 10 | 10 | 10 | 6 | 10 | 10 | 10 | 5 | **71** |
+| riesz (s=12) | baseline | 0 | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 10 |
+| bh | baseline | 10 | 10 | 10 | 4 | 9 | 4 | 10 | 10 | 67 |
+| lse_cont (t 0.1→1e-4) | A | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 | 20 |
+| riesz_cont (s 2→512) | A | 0 | 10 | 0 | 0 | 0 | 0 | 10 | 10 | 30 |
+| lse_short (t=1e-2, 200 it) → SLP | B | 10 | 10 | 0 | 10 | 10 | 8 | 0 | 0 | 48 |
+| bh_rr (remove–reinsert at deepest hole) | D | 0 | 3 | 4 | 0 | 0 | 0 | 4 | 3 | 14 |
+| bh_patch (perturb a 4-point neighbourhood) | D | 10 | 10 | 10 | 4 | 6 | 8 | 10 | 10 | 68 |
+| bh_mixed (rr / patch / gauss) | D | 10 | 10 | 10 | 2 | 7 | 5 | 9 | 10 | 63 |
+| pop (population, plane crossover, signature dedup) | E | 10 | 10 | 10 | 3 | 8 | 8 | 9 | 10 | 68 |
+
+Median seconds to the record (where reached) are of the same order for lse,
+bh, bh_patch, pop (0.1–1.5 s); slsqp is slower on the hard N (2–13 s).
+
+Analysis:
+
+* **A (continuation) rejected in this form.** Starting at a large temperature
+  or small s makes the surrogate nearly convex in effect: all starts fall into
+  one basin (all-or-nothing columns, like Riesz s = 12). Continuation removes
+  the diversity that multistart relies on. When that one basin is the record
+  it is the fastest method (N = 19, 31), otherwise it never succeeds.
+* **B (contact-aware early switch) is N-dependent, not better.** Stopping the
+  surrogate early at t = 1e-2 and handing over to the LP active-set polish
+  solved N = 25 and 26 in every seed (the baselines: 4–7) but never solved
+  21, 29, 31. Same mechanism as A: the temperature selects the basin.
+* **D remove–reinsert rejected** (14/80): reinserting at the deepest hole
+  followed by a full local solve mostly returns to worse optima; the patch
+  move is neutral (68 vs bh 67).
+* **E population neutral** (68/80): no gain over plain multistart at this
+  budget.
+* New hypothesis **A2**: since each temperature fails on a different set of
+  N, a *portfolio* of temperatures across multistart starts should combine
+  their strengths. Implemented as `lse_mix` (t log-uniform in [1e-3, 3e-2] per
+  start) and `bh_mix`; tested in E3 together with fixed t = 3e-3, 1e-2, 3e-2.
+* C (cross-N transfer) is not in round 1; tested separately (E4).
+
+Decision: keep lse/bh/slsqp as baselines; keep A/B/D/E code for now (used by
+E3/E4) and move the rejected variants to `experiments/` after E3.
