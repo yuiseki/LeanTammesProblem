@@ -2,7 +2,8 @@
 
 ``solve_any(n, ...)``:
 
-1. **global stage**: random start -> truncated Riesz s-energy (s = 3 by
+1. **global stage**: random start (icosahedral single-crystal start for
+   N >= 2000, E12) -> truncated Riesz s-energy (s = 3 by
    default; E7: low-s energy before the max-min surrogate gives better basins
    at N >= 512) -> sparse LSE at relative temperature;
 2. **polish**: LP-free LSE continuation (E6: as good as the SLP polish and
@@ -87,13 +88,18 @@ def patch_hopping(X, counter: Counter, rng: np.random.Generator, k: int = 30, si
     return X
 
 
+ICOSAHEDRAL_FROM_N = 2000  # E12: icosahedral start better at every N >= 2048 tried, mixed at <= 1500
+
+
 def solve_any(n: int, seed: int = 0, max_time: float | None = None, riesz_s: float | None = 3.0,
-              t_rel: float = 0.02, hop: bool = True, lp_polish: bool = False, k: int = 30):
+              t_rel: float = 0.02, hop: bool = True, lp_polish: bool = False, k: int = 30,
+              init: str | None = None):
     """Blind solver for any N >= 2 (time-bounded).  Returns ``(X, info)``."""
     rng = np.random.default_rng(seed)
     t0 = time.perf_counter()
     counter = Counter(max_time=max_time)
-    X = make_init("random", n, rng)
+    init = init or ("icosahedral" if n >= ICOSAHEDRAL_FROM_N else "random")
+    X = make_init(init, n, rng)
     if n <= 3:
         from .local import lse_lbfgs, slp_polish
         X = slp_polish(lse_lbfgs(X, Counter()), Counter())
@@ -105,5 +111,5 @@ def solve_any(n: int, seed: int = 0, max_time: float | None = None, riesz_s: flo
     if hop and max_time is not None and counter.elapsed() < max_time:
         X = patch_hopping(X, counter, rng, k=k, t_rel=t_rel, history=hist)
     X = polish(X, Counter(), lp_polish)  # final full polish
-    return X, {"stage_deg": stage, "hops": len(hist), "accepted": int(sum(g < f for _, g, f in hist)),
+    return X, {"init": init, "stage_deg": stage, "hops": len(hist), "accepted": int(sum(g < f for _, g, f in hist)),
                "time": time.perf_counter() - t0}

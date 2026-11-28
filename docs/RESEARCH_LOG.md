@@ -435,3 +435,50 @@ Bug found while rendering: the PNG renderer still used the dense
 neighbour-list version, and the PNG is skipped for N > 5000 (caps of about
 one pixel carry no information). Fully visible caps are now drawn as exact
 SVG ellipses (the orthographic image of a circle), 3× smaller files.
+
+## 2026-11-29 — E12: single-crystal (icosahedral) start, hypothesis I
+
+Initialiser `icosahedral` (`initialization.py`): the Caspar–Klug geodesic
+grid (h, k) with the smallest `10 T + 2 ≥ N` (`T = h² + hk + k²`; exactly 12
+five-coordinated points), surplus points deleted uniformly at random
+(< 2 % at N = 1024..8192; N = 8192 happens to be a Caspar–Klug number,
+T = 819, no deletion), random rotation. Generic in N; it encodes only the
+topological fact that a triangulated sphere needs 12 disclinations.
+Tests check point counts and the 12 disclinations.
+
+Setup: N = 761, 1024, 1500, 2048, 3000, 4096, 6000, 8192 (1500, 3000, 6000
+never used before), seeds 300–302, same polish → `results/e12_icosahedral.jsonl`.
+Range of θ over the seeds (degrees):
+
+| N | random → Riesz 3 → lse | icosahedral → lse | icosahedral → Riesz 3 → lse |
+| --- | --- | --- | --- |
+| 761 | 7.6787–7.6868 | 7.6809–7.6826 | 7.6784–7.6824 |
+| 1024 | 6.6314–6.6343 | 6.6314–6.6410 | 6.6324–6.6412 |
+| 1500 | 5.4930–5.4964 | 5.4930–5.4994 | 5.4949–5.4962 |
+| 2048 | 4.7062–4.7094 | 4.7054–4.7084 | **4.7100–4.7109** |
+| 3000 | 3.8926–3.8983 | 3.8979–3.9004 | **3.8984–3.8989** |
+| 4096 | 3.3369–3.3389 | 3.3383–3.3402 | **3.3393–3.3407** |
+| 6000 | 2.7603–2.7618 | 2.7622–2.7627 | **2.7623–2.7633** |
+| 8192 | 2.3638–2.3685 | 2.3679–2.3684 | **2.3690–2.3695** |
+
+Observation: at every N ≥ 2048 every icosahedral→Riesz run is above every
+random→Riesz run (5 sizes, 3 seeds each); at N ≤ 1500 the ranges overlap and
+at 761 the random start is slightly better. The gain is small (θ/θ_FT
++0.0005 to +0.0013) and the icosahedral runs are also faster (fewer L-BFGS
+iterations: 171 vs 234 s at 8192).
+
+**Mechanism (E12b, `experiments/scaling/defects.py 3000 300`, SVGs in
+`results/figures/n3000_*`).** The icosahedral start has 20 non-hexagonal
+points; after optimisation it has ~200 (116 five-, 80 seven-, 12
+eight-coordinated) — about as many as the random start (130/102/8). So the
+max-min optimisation *creates* dislocations from a perfect lattice: the
+icosahedral lattice is strained (strain grows with N) and dislocations
+relieve it, as in the "scars" of large-N Thomson ground states. What differs
+is the arrangement: from the icosahedral start the defects form 12 short
+scars around the disclinations; from random they form long grain-boundary
+loops. The hypothesis "fewer defects = better" is **wrong**; "scars rather
+than grain boundaries" is consistent with the data.
+
+Decision: **I accepted for N ≥ 2000** (threshold from this data; the
+cross-over between 1500 and 2048 is not resolved). `solve_any` uses the
+icosahedral start from N = 2000 on.
