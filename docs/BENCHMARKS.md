@@ -116,3 +116,33 @@ values at these budgets. Time grows faster than the O(N²) sweep cost because
 the LP polish dominates (N = 1024: ~10–15 min per run for a handful of local
 solves). Large N is not solved by these baselines; it needs either far larger
 budgets or a cheaper polish (neighbour-list LP, sparse active sets).
+
+## B3. Scalable any-N pipeline (`tammes solve`), N = 64..32 768
+
+Neighbour-list implementation (`src/tammes/sparse.py`,
+`src/tammes/optimization/scalable.py`); one core per run; blind. Details and
+per-seed values in `RESEARCH_LOG.md` E6–E12. Gap = best known − θ (Cohn's
+table, available up to N = 1024); beyond that θ/θ_FT (Fejes Tóth bound).
+
+Single pass (global stage + polish, no hopping), mean over seeds:
+
+| N | pipeline | gap (deg) or θ/θ_FT | time / run | source |
+| --- | --- | --- | --- | --- |
+| 512 | random → Riesz 3 → LSE → continuation | 0.018 | 8 s | E7 |
+| 1024 | same | 0.019 | 19 s | E7 |
+| 626–947 (12 held-out N) | same | 0.024 | – | E8 |
+| 2048 | icosahedral → Riesz 3 → LSE → continuation | θ/θ_FT 0.9766 | 42 s | E12 |
+| 4096 | same | 0.9794 | 102 s | E12 |
+| 8192 | same | 0.9825 | 171 s | E12 |
+| 16 384 | random → Riesz 3 → … (before E12) | 0.9831 | 589 s | E11 |
+| 32 768 | same | 0.9837 | 1166 s | E11 |
+
+Dense pipeline for comparison (B2): N = 1024 gap 0.021–0.023 in 650–850 s.
+
+With patch hopping at equal time (E9; 60/120/240 s): N = 128 gap 0.017,
+N = 256 0.029, N = 512 0.008 (best run 0.0029).
+
+Complexity: every evaluation is O(N log N) (KD-tree neighbour lists); the
+number of L-BFGS iterations is roughly constant, so wall time grows about
+linearly (2048 → 8192: ×4.1; 16 384 → 32 768: ×2.0). No N × N array is
+formed anywhere in `tammes solve`.
