@@ -293,3 +293,42 @@ limit where θ/θ_FT → 1.
 Decision: hypothesis G is **accepted for N ≥ 512** (E7 + E7b, 7 sizes, 3–4
 seeds each, complete separation from the LSE-only stage at every size ≥ 512).
 Default of `solve_any`: Riesz s = 3 → LSE t_rel = 0.02 → LSE continuation.
+
+## 2026-11-29 — E5: confirmation of the temperature portfolio (A2) on fresh seeds
+
+Setup: N = 13..40, seeds 100–119 (not used before), 20 000 sweeps, blind,
+methods lse, bh, slsqp, lse t = 3e-3, lse_mix, bh_mix (10 workers) →
+`results/p4_round3_confirm_N13-40.json`; table by
+`python benchmarks/success_table.py results/p4_round3_confirm_N13-40.json`.
+(A first launch failed at once because macOS `seq -s,` leaves a trailing
+comma; the CLI now ignores empty list items.)
+
+Successes (record within 1e-6°), split into the N selected for E2/E3
+({13, 19, 21, 25, 26, 28, 29, 31}) and the 20 held-out N:
+
+| method | selected /160 | held-out /400 | total /560 | mean s / run |
+| --- | --- | --- | --- | --- |
+| lse (t = 1e-3) | 129 | 337 | 466 | 2.7 |
+| bh | 130 | 339 | 469 | 2.8 |
+| lse t = 3e-3 | 133 | 326 | 459 | 4.2 |
+| lse_mix | 142 | 360 | 502 | 4.8 |
+| bh_mix | 143 | 362 | 505 | 4.9 |
+| slsqp | **146** | **380** | **526** | 44.7 |
+
+Per-N failures (successes < 10/20): lse/bh fail at 33 (0–2), 35 (4–5),
+39 (0), 25/26/28 (8–13); the portfolio fixes 33 (20/20) and 39 (13–15/20) and
+25 (19–20) but not 35 (0–2) and loses on 21 and 34 (bh_mix 15 and 11 vs lse 20
+and 16); slsqp fails mostly at 31, 33, 35 (12, 9, 12).
+
+Analysis:
+
+* **A2 accepted** against lse/bh: +36 successes on fresh seeds, and the gain
+  holds on the held-out N (+23), so it is not a selection artefact.
+* SLSQP has the most successes at equal *sweeps* but is 9× slower in wall
+  time (each SLSQP iteration builds a dense Jacobian of all pairs); at equal
+  time the portfolio would get ~9× the starts. The fair comparison is by
+  time; not run here.
+* The methods fail on *different* N (slsqp: 31/33/35; bh_mix: 21/34/35) —
+  the same pattern as the temperatures in E3, one level up. Hypothesis
+  **A3**: a portfolio over local solvers (LSE temperatures + SLSQP), not
+  just temperatures. N = 35 defeats all of them (best 12/20, slsqp).
