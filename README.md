@@ -20,6 +20,26 @@ start, scalability to thousands of points and generalisation to N not used
 for tuning. No configuration is hard-coded; numerical results are not
 claimed optimal. See `docs/RESEARCH_LOG.md` (from "Mission reset").
 
+## Lean: `T(18) ≤ 50.6542°`
+
+The Lean 4 project at the repository root (Lean and Mathlib v4.35.0) proves
+`LeanTammesProblem.tammes18_upper`: any 18 unit vectors in ℝ³ pairwise at angle
+at least `b°` satisfy `b ≤ 50.6542`, improving Robinson's (1961) `50.68095°`.
+The proof checks a degree-8 Bachoc–Vallentin three-point SDP certificate in the
+kernel by `decide` (`LeanTammesProblem/Tammes18/`, ported from LeanGeodesy).
+
+- `Challenge.lean`: the statement, with Mathlib definitions only (it is Leaps in
+  Bounds' `RadicalUpperBound 18 [(253271, 1)] 5000` unfolded);
+- `Solution.lean`: the proved theorem; `comparator.json` lists it for
+  [Comparator](https://github.com/leanprover/comparator), with the axioms
+  `propext`, `Classical.choice` and `Quot.sound` only;
+- `formalization.yaml`: metadata for the [Palomar](https://palomar-registry.org)
+  registry, submitted through https://submit.palomar-registry.org/.
+
+```bash
+lake exe cache get && lake build
+```
+
 ## Install
 
 ```bash

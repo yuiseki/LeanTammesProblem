@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Tammes problem for 18 points: T(18) <= 50.6542 degrees"
+  description: >-
+    A Lean 4 proof that 18 points on the unit sphere of R^3 cannot all be pairwise at angular
+    distance more than 50.6542 degrees, improving Robinson's (1961) upper bound of 50.68095
+    degrees. The proof checks a degree-8 Bachoc-Vallentin three-point semidefinite programming
+    certificate with exact rational arithmetic in the Lean kernel (by decide), which shows that
+    every 18 points pairwise at angle theta satisfy theta < arccos(317/500), about 50.65414
+    degrees, and then bounds arccos(317/500) <= 50.6542 degrees with Taylor and pi estimates.
+  authors:
+    - name: "yuiseki"
+      github: "yuiseki"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - name: "yuiseki"
+      github: "yuiseki"
+
+classification:
+  arxiv: ["math.MG", "math.OC"]
+  msc2020: ["52C17", "90C22"]
+
+sources:
+  - title: "Upper bound T(18) <= 50.6542 degrees from a degree-8 three-point SDP certificate"
+    type: original-proof
+    relationship: other
+    note: >-
+      The certificate (dual SDP solution, rounded to rationals) was computed for this project and
+      is checked in Lean; the bound is new as far as the Leaps in Bounds record
+      (leapsinbounds.org/constants/tammes-18) shows.
+  - title: "New upper bounds for kissing numbers from semidefinite programming"
+    authors: ["Christine Bachoc", "Frank Vallentin"]
+    id: "https://doi.org/10.1090/S0894-0347-07-00589-9"
+    type: article
+    location: "Journal of the American Mathematical Society 21 (2008) 909-924, arXiv:math/0608426"
+    relationship: background
+    note: "The three-point semidefinite programming method whose certificate is checked here."
+  - title: "Arrangement of 24 points on a sphere"
+    authors: ["Raphael M. Robinson"]
+    id: "https://doi.org/10.1007/BF01396539"
+    type: article
+    location: "Mathematische Annalen 144 (1961) 17-48"
+    relationship: background
+    note: "Theorem Ba gives the previously best upper bound for 18 points, about 50.68095 degrees."
+
+related_formalizations:
+  - id: "https://github.com/yuiseki/LeanGeodesy/blob/d8cacc962844ec7fbfcf4e5a5a8ade8e2329ef28/LeanGeodesy/Spherical/Tammes18LeapsInBounds.lean"
+    relationship: adapts
+    note: >-
+      The same proof in the authors' LeanGeodesy library (Lean v4.34.0), ported here to Lean
+      v4.35.0 with the module system.
+
+status:
+  scope: >-
+    Formalizes exactly the upper bound T(18) <= 253271/5000 degrees, stated with Mathlib's
+    EuclideanSpace, norm and InnerProductGeometry.angle, in the form of Leaps in Bounds'
+    RadicalUpperBound 18 [(253271, 1)] 5000 with its definitions unfolded. No lower bound and no
+    other number of points is claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: agent
+      models: ["claude-opus-5-5"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Claude Opus 5.5 (in Claude Code) wrote the Lean proof, the SDP rounding and export scripts,
+        and this port, directed by the author; Lean kernel checks by decide.
+      cost:
+        wall_time: "about two days"
+        spend_usd: "subscription-based"
+        hardware: "local machine"
+      prompting_notes: "n/a"
+  spend_usd: "subscription-based"
+  notes: >-
+    The SDP was solved numerically, its solution rounded to exact rationals by scripts, and the
+    resulting certificate exported to Lean, where every positivity and polynomial identity check
+    is done in the kernel by decide (no native_decide).
+
+fidelity:
+  divergences: "none known"
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    The Challenge statement was compared by hand with Leaps in Bounds'
+    formal/LeapsInBounds/Statements/Tammes.lean and Radical.lean; a copy of their definitions
+    checks the match by definitional equality in the LeanGeodesy version.
+
+alignment:
+  namespace: "LeanTammesProblem"
+  statements:
+    - source: "Upper bound T(18) <= 50.6542 degrees"
+      lean: "LeanTammesProblem.tammes18_upper"
+      module: "Challenge"
+      status: "proved"
+      note: "Proved in Solution by LeanTammesProblem.Tammes18.upper."
+
+acknowledgements: "Mathlib; the Leaps in Bounds project for the statement of the Tammes bounds."

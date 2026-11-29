@@ -11,3 +11,6 @@ results/reference/*.txt
 # large renders are regenerated deterministically with `tammes render`
 results/large/*.svg
 results/large/*.png
+
+# Lean build output
+.lake/
